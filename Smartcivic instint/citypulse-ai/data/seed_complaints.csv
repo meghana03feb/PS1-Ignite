@@ -1,0 +1,601 @@
+record_id,officer_id,caller_id,raw_text,category,lat,lon,landmark_hint,created_at,is_sample,true_cluster_id,true_severity,true_category,is_heldout
+REC-0170,Officer B,CALL-1171,Damaged carriageway near Central Bus Station exit ramp,pothole,17.725120,83.306593,,2026-10-31T18:06:46Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0136,Officer C,CALL-1137,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.745111,83.334869,,2026-11-02T06:13:46Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0232,Officer A,CALL-1233,Peeling signboard paint opposite Beach Road Plaza pavilion,cosmetic,17.718843,83.332719,,2026-11-02T12:24:25Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0161,Citizen Portal,CALL-1162,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744134,83.335583,,2026-11-03T12:01:12Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,false
+REC-0198,Officer A,CALL-1199,Choked nala drain pooling muddy water opp Jagadamba Junction,drainage_block,17.711890,83.302415,,2026-11-03T18:08:17Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0165,Officer A,CALL-1166,Bumpy broken road surface opposite Central Bus Station entrance,pothole,17.724254,83.305561,,2026-11-04T20:28:51Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0243,Officer B,CALL-1244,Bent park bench frame beside Beach Road Plaza walkway,cosmetic,17.718146,83.332452,,2026-11-05T04:41:50Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0202,Citizen Portal,CALL-1203,Foul gutter overflow spreading by Jagadamba Junction footpath,drainage_block,17.711898,83.301569,,2026-11-05T09:59:26Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0141,Officer C,CALL-1142,Foul smelling rubbish overflow near MVP Market Circle gate,garbage_overflow,17.744619,83.334687,,2026-11-05T20:20:33Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0155,Citizen Portal,CALL-1156,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.745155,83.334328,,2026-11-05T23:49:02Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0211,Officer C,CALL-1212,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.771294,83.368306,,2026-11-06T09:20:46Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0183,Citizen Portal,CALL-1184,Multiple potholes filled with gravel outside Central Bus Station,pothole,17.724541,83.306233,,2026-11-06T18:53:00Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0236,Officer C,CALL-1237,Rusty railing along promenade near Beach Road Plaza,cosmetic,17.719044,83.332031,,2026-11-07T22:09:54Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0149,Citizen Portal,CALL-1150,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744822,83.335715,,2026-11-08T09:55:15Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0231,Citizen Portal,CALL-1232,Bent park bench frame beside Beach Road Plaza walkway,cosmetic,17.717893,83.333355,,2026-11-09T21:24:17Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0163,Citizen Portal,CALL-1164,Multiple potholes filled with gravel outside Central Bus Station,pothole,17.723577,83.306289,,2026-11-10T22:57:40Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0221,Officer C,CALL-1222,Lamp posts dead on sharp curve near Bheemili Road Bend,streetlight_off,17.772771,83.368149,,2026-11-10T23:38:23Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0185,Officer C,CALL-1186,Damaged carriageway near Central Bus Station exit ramp,pothole,17.724589,83.306935,,2026-11-11T01:27:11Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0146,Officer A,CALL-1147,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.744482,83.334338,,2026-11-11T06:28:04Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0188,Officer C,CALL-1189,Clogged sewer backing dirty water near Jagadamba Junction curb,drainage_block,17.711379,83.301623,,2026-11-11T07:27:00Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0207,Officer B,CALL-1208,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711436,83.301279,,2026-11-11T13:41:54Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0168,Officer C,CALL-1169,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.724535,83.307076,,2026-11-12T22:15:17Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0174,Officer B,CALL-1175,Cracked asphalt and potholes slowing buses at Central Bus Station,pothole,17.724780,83.307203,,2026-11-13T14:32:20Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0192,Officer B,CALL-1193,Blocked storm drain overflowing again at Jagadamba Junction,drainage_block,17.711700,83.301627,,2026-11-13T20:42:48Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0193,Officer C,CALL-1194,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711944,83.302906,,2026-11-14T19:06:28Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0180,Officer B,CALL-1181,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.723808,83.305789,,2026-11-15T16:15:15Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0206,Officer A,CALL-1207,Choked nala drain pooling muddy water opp Jagadamba Junction,drainage_block,17.711678,83.302682,,2026-11-15T16:41:09Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0159,Citizen Portal,CALL-1160,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744897,83.335858,,2026-11-15T17:20:34Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,false
+REC-0210,Citizen Portal,CALL-1211,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.772582,83.368606,,2026-11-16T01:31:33Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0142,Officer B,CALL-1143,Foul smelling rubbish overflow near MVP Market Circle gate,garbage_overflow,17.744519,83.334486,,2026-11-16T04:37:00Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0152,Officer A,CALL-1153,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.744972,83.335913,,2026-11-16T06:12:14Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0151,Citizen Portal,CALL-1152,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744493,83.335235,,2026-11-16T16:21:00Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0238,Officer B,CALL-1239,Peeling signboard paint opposite Beach Road Plaza pavilion,cosmetic,17.718146,83.332462,,2026-11-16T20:17:41Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0177,Officer A,CALL-1178,Cracked asphalt and potholes slowing buses at Central Bus Station,pothole,17.724223,83.305961,,2026-11-16T20:28:00Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0212,Officer C,CALL-1213,"Dark road stretch, streetlights off at Bheemili Road Bend",streetlight_off,17.772467,83.368080,,2026-11-17T08:39:31Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0140,Officer C,CALL-1141,"Sanitation pickup missed, dustbin overflowing at MVP Market Circle",garbage_overflow,17.744628,83.335207,,2026-11-17T20:58:23Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0166,Citizen Portal,CALL-1167,Cracked asphalt and potholes slowing buses at Central Bus Station,pothole,17.725034,83.306059,,2026-11-17T22:29:17Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0234,Officer A,CALL-1235,Bent park bench frame beside Beach Road Plaza walkway,cosmetic,17.718391,83.332146,,2026-11-18T08:32:51Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0171,Officer B,CALL-1172,Cracked asphalt and potholes slowing buses at Central Bus Station,pothole,17.723887,83.305758,,2026-11-18T12:15:08Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0208,Officer B,CALL-1209,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.771350,83.368347,,2026-11-18T17:17:42Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0135,Officer C,CALL-1136,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.745311,83.334887,,2026-11-19T00:49:34Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0156,Citizen Portal,CALL-1157,Foul smelling rubbish overflow near MVP Market Circle gate,garbage_overflow,17.744772,83.335515,,2026-11-19T05:30:08Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0214,Officer A,CALL-1215,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.772315,83.368721,,2026-11-19T09:01:24Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0147,Officer B,CALL-1148,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744630,83.335826,,2026-11-20T04:01:29Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0203,Officer B,CALL-1204,Clogged sewer backing dirty water near Jagadamba Junction curb,drainage_block,17.711534,83.302968,,2026-11-20T15:48:42Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0201,Officer B,CALL-1202,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711205,83.301961,,2026-11-21T08:20:26Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0154,Citizen Portal,CALL-1155,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.744314,83.334104,,2026-11-21T09:09:58Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0182,Officer B,CALL-1183,Damaged carriageway near Central Bus Station exit ramp,pothole,17.723524,83.306706,,2026-11-21T12:48:39Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0227,Officer B,CALL-1228,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771889,83.368555,,2026-11-21T19:35:17Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0158,Officer B,CALL-1159,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.744724,83.335581,,2026-11-24T04:51:13Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,false
+REC-0233,Officer A,CALL-1234,Rusty railing along promenade near Beach Road Plaza,cosmetic,17.718961,83.332311,,2026-11-24T22:14:09Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0225,Officer A,CALL-1226,Lamp posts dead on sharp curve near Bheemili Road Bend,streetlight_off,17.771294,83.368665,,2026-11-25T19:54:47Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0179,Officer C,CALL-1180,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.725038,83.306553,,2026-11-26T17:59:35Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0187,Citizen Portal,CALL-1188,Blocked storm drain overflowing again at Jagadamba Junction,drainage_block,17.712520,83.302651,,2026-11-26T19:58:50Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0237,Officer A,CALL-1238,Chipped curb stone along Beach Road Plaza jogging track,cosmetic,17.717849,83.332101,,2026-11-26T20:45:08Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0224,Officer B,CALL-1225,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771408,83.368365,,2026-11-27T16:00:10Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0197,Officer C,CALL-1198,Choked nala drain pooling muddy water opp Jagadamba Junction,drainage_block,17.712322,83.301636,,2026-11-27T19:27:29Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0219,Officer B,CALL-1220,"Dark road stretch, streetlights off at Bheemili Road Bend",streetlight_off,17.771499,83.367490,,2026-11-29T04:56:30Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0190,Officer C,CALL-1191,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711090,83.302326,,2026-11-30T01:10:59Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0160,Citizen Portal,CALL-1161,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.744191,83.335419,,2026-11-30T13:05:32Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,false
+REC-0226,Officer A,CALL-1227,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.771856,83.368910,,2026-11-30T14:06:37Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0218,Officer C,CALL-1219,Lamp posts dead on sharp curve near Bheemili Road Bend,streetlight_off,17.771601,83.367361,,2026-11-30T16:11:05Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0205,Citizen Portal,CALL-1206,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711430,83.302068,,2026-11-30T21:58:28Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0134,Officer A,CALL-1135,"Sanitation pickup missed, dustbin overflowing at MVP Market Circle",garbage_overflow,17.744936,83.335831,,2026-12-01T10:16:39Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0138,Officer B,CALL-1139,Foul smelling rubbish overflow near MVP Market Circle gate,garbage_overflow,17.744245,83.334541,,2026-12-02T02:31:14Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0143,Officer C,CALL-1144,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.745088,83.335790,,2026-12-02T09:55:34Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0178,Officer C,CALL-1179,Bumpy broken road surface opposite Central Bus Station entrance,pothole,17.724029,83.307056,,2026-12-02T20:25:16Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0137,Citizen Portal,CALL-1138,"Sanitation pickup missed, dustbin overflowing at MVP Market Circle",garbage_overflow,17.745541,83.335191,,2026-12-04T02:52:44Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0235,Officer A,CALL-1236,Rusty railing along promenade near Beach Road Plaza,cosmetic,17.717545,83.332995,,2026-12-04T11:36:03Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0184,Officer C,CALL-1185,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.723669,83.306140,,2026-12-04T14:15:01Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0228,Citizen Portal,CALL-1229,Chipped curb stone along Beach Road Plaza jogging track,cosmetic,17.717851,83.333038,,2026-12-04T19:05:36Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0217,Officer A,CALL-1218,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771468,83.368163,,2026-12-05T06:18:46Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0145,Citizen Portal,CALL-1146,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.744971,83.334212,,2026-12-05T07:34:00Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0215,Officer B,CALL-1216,"Dark road stretch, streetlights off at Bheemili Road Bend",streetlight_off,17.771380,83.368124,,2026-12-05T09:01:28Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0209,Citizen Portal,CALL-1210,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.772363,83.368183,,2026-12-06T01:28:59Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0191,Officer A,CALL-1192,Blocked storm drain overflowing again at Jagadamba Junction,drainage_block,17.711403,83.302761,,2026-12-06T02:41:36Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0189,Officer C,CALL-1190,Sewage backup smelling strongly near Jagadamba Junction signal,drainage_block,17.711946,83.303049,,2026-12-06T03:12:13Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0144,Citizen Portal,CALL-1145,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.744050,83.335527,,2026-12-06T06:03:25Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0200,Officer A,CALL-1201,Blocked storm drain overflowing again at Jagadamba Junction,drainage_block,17.712239,83.302827,,2026-12-06T06:06:19Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0162,Citizen Portal,CALL-1163,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.723451,83.306645,,2026-12-06T12:29:53Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0194,Officer B,CALL-1195,Foul gutter overflow spreading by Jagadamba Junction footpath,drainage_block,17.712695,83.302084,,2026-12-06T15:23:39Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0216,Officer A,CALL-1217,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771604,83.368758,,2026-12-07T01:13:17Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0220,Officer A,CALL-1221,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771962,83.368373,,2026-12-07T01:27:08Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0186,Officer B,CALL-1187,Clogged sewer backing dirty water near Jagadamba Junction curb,drainage_block,17.712404,83.301607,,2026-12-07T15:50:50Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0181,Citizen Portal,CALL-1182,Bumpy broken road surface opposite Central Bus Station entrance,pothole,17.724301,83.305486,,2026-12-07T23:25:08Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0244,Citizen Portal,CALL-1245,Faded paint on pedestrian zebra crossing at Beach Road Plaza,cosmetic,17.718017,83.332926,,2026-12-08T17:28:48Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0169,Citizen Portal,CALL-1170,Cracked asphalt and potholes slowing buses at Central Bus Station,pothole,17.724411,83.305554,,2026-12-08T21:13:10Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0173,Officer C,CALL-1174,Damaged carriageway near Central Bus Station exit ramp,pothole,17.724040,83.305819,,2026-12-10T15:12:41Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0148,Officer A,CALL-1149,Garbage heap overflowing again behind MVP Market Circle stalls,garbage_overflow,17.744582,83.334565,,2026-12-11T14:15:53Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0150,Citizen Portal,CALL-1151,Waste mound blocking parking bay opposite MVP Market Circle,garbage_overflow,17.744126,83.335422,,2026-12-11T20:00:40Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0229,Citizen Portal,CALL-1230,Bent park bench frame beside Beach Road Plaza walkway,cosmetic,17.717961,83.332963,,2026-12-12T03:05:22Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0379,Citizen Portal,CALL-1380,No electricity in houses along east lane nr Central Bus Station,power_cut,17.722796,83.306301,,2026-12-12T18:26:58Z,true,GT-BG-CENT-POWE,0.55,power_cut,false
+REC-0533,Officer B,CALL-1534,Frequent voltage drop and power outage at Beach Road Plaza,power_cut,17.717062,83.334443,,2026-12-12T18:31:47Z,true,GT-BG-BEAC-POWE,0.55,power_cut,false
+REC-0213,Officer C,CALL-1214,"Pitch black turn near Bheemili Road Bend, risky for bikes",streetlight_off,17.771234,83.367582,,2026-12-12T19:33:59Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0304,Officer B,CALL-1305,No electricity in houses along east lane nr City General Hospital,power_cut,17.718559,83.309664,,2026-12-12T20:09:31Z,true,GT-BG-CITY-POWE,0.55,power_cut,false
+REC-0545,Officer A,CALL-1546,Blocked side drain overflowing mildly near Pendurthi Chowk,drainage_block,17.811514,83.223964,,2026-12-12T20:13:58Z,true,GT-BG-PEND-DRAI,0.48,drainage_block,false
+REC-0560,Citizen Portal,CALL-1561,No electricity in houses along east lane nr Gajuwaka Industrial Gate,power_cut,17.684337,83.214121,,2026-12-12T20:52:21Z,true,GT-BG-GAJU-POWE,0.55,power_cut,false
+REC-0392,Officer C,CALL-1393,Rough cracked tarmac patch outside Main Bakery,pothole,17.733557,83.318293,,2026-12-12T22:04:22Z,true,GT-BG-MAIN-POTH,0.42,pothole,false
+REC-0442,Officer A,CALL-1443,Rough cracked tarmac patch outside Andhra University Gate,pothole,17.728739,83.320471,,2026-12-12T23:25:46Z,true,GT-BG-ANDH-POTH,0.42,pothole,false
+REC-0536,Officer B,CALL-1537,Wide pothole jolting two-wheelers near Mvp Market Circle,pothole,17.742949,83.336071,,2026-12-13T00:34:19Z,true,GT-BG-MVP -POTH,0.42,pothole,false
+REC-0242,Citizen Portal,CALL-1243,Faded paint on pedestrian zebra crossing at Beach Road Plaza,cosmetic,17.717695,83.332428,,2026-12-13T01:56:24Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0471,Officer A,CALL-1472,Dark footpath with pole light out opp Main Bakery,streetlight_off,17.735301,83.319491,,2026-12-13T03:09:58Z,true,GT-BG-MAIN-STRE,0.34,streetlight_off,false
+REC-0502,Officer B,CALL-1503,Wide pothole jolting two-wheelers near St Marys School,pothole,17.740948,83.324521,,2026-12-13T04:03:05Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0463,Citizen Portal,CALL-1464,Wide pothole jolting two-wheelers near Mvp Market Circle,pothole,17.744135,83.333473,,2026-12-13T05:15:19Z,true,GT-BG-MVP -POTH,0.42,pothole,false
+REC-0260,Citizen Portal,CALL-1261,Dustbin overflowing onto curb opposite Bheemili Road Bend,garbage_overflow,17.770995,83.368888,,2026-12-13T06:07:23Z,true,GT-BG-BHEE-GARB,0.38,garbage_overflow,false
+REC-0355,Officer B,CALL-1356,Heavy traffic congestion jamming junction nr Bheemili Road Bend,traffic_block,17.771115,83.367985,,2026-12-13T07:59:06Z,true,GT-BG-BHEE-TRAF,0.50,traffic_block,false
+REC-0419,Citizen Portal,CALL-1420,Dirty wall signage needs repaint near Dwarka Nagar Lane,cosmetic,17.725675,83.305261,,2026-12-13T07:59:24Z,true,GT-BG-DWAR-COSM,0.16,cosmetic,false
+REC-0449,Citizen Portal,CALL-1450,Rough cracked tarmac patch outside Siripuram Circle,pothole,17.721516,83.318080,,2026-12-13T08:05:46Z,true,GT-BG-SIRI-POTH,0.42,pothole,false
+REC-0256,Officer A,CALL-1257,Plastic waste choking storm drain grate at Gajuwaka Industrial Gate,drainage_block,17.683514,83.213460,,2026-12-13T08:18:00Z,true,GT-BG-GAJU-DRAI,0.48,drainage_block,false
+REC-0413,Officer A,CALL-1414,Uncollected household trash bags stacked nr Beach Road Plaza,garbage_overflow,17.717857,83.333778,,2026-12-13T08:59:24Z,true,GT-BG-BEAC-GARB,0.38,garbage_overflow,false
+REC-0568,Officer B,CALL-1569,Dirty wall signage needs repaint near Seethammadhara Park,cosmetic,17.740139,83.311555,,2026-12-13T12:54:40Z,true,GT-BG-SEET-COSM,0.16,cosmetic,false
+REC-0528,Officer B,CALL-1529,Wide pothole jolting two-wheelers near Main Bakery,pothole,17.735447,83.318989,,2026-12-13T13:06:20Z,true,GT-BG-MAIN-POTH,0.42,pothole,false
+REC-0494,Officer C,CALL-1495,Stagnant rainwater flooding side street nr St Marys School,waterlogging,17.742859,83.324035,,2026-12-13T13:27:17Z,true,GT-BG-ST M-WATE,0.60,waterlogging,false
+REC-0344,Citizen Portal,CALL-1345,No electricity in houses along east lane nr Kgh Main Gate,power_cut,17.716652,83.307472,,2026-12-13T14:00:11Z,true,GT-BG-KGH -POWE,0.55,power_cut,false
+REC-0529,Officer C,CALL-1530,Rough cracked tarmac patch outside Bheemili Road Bend,pothole,17.772171,83.369114,,2026-12-13T14:09:10Z,true,GT-BG-BHEE-POTH,0.42,pothole,false
+REC-0426,Officer B,CALL-1427,Dustbin overflowing onto curb opposite Mvp Market Circle,garbage_overflow,17.744763,83.333034,,2026-12-13T14:29:28Z,true,GT-BG-MVP -GARB,0.38,garbage_overflow,false
+REC-0559,Officer A,CALL-1560,Uncollected household trash bags stacked nr Beach Road Plaza,garbage_overflow,17.719123,83.331026,,2026-12-13T14:36:06Z,true,GT-BG-BEAC-GARB,0.38,garbage_overflow,false
+REC-0318,Citizen Portal,CALL-1319,Dustbin overflowing onto curb opposite Kgh Main Gate,garbage_overflow,17.715818,83.306902,,2026-12-13T15:26:02Z,true,GT-BG-KGH -GARB,0.38,garbage_overflow,false
+REC-0389,Officer A,CALL-1390,Loose decorative bollard on walkway at Mvp Market Circle,cosmetic,17.744051,83.336640,,2026-12-13T16:02:56Z,true,GT-BG-MVP -COSM,0.16,cosmetic,false
+REC-0245,Officer C,CALL-1246,Rusty railing along promenade near Beach Road Plaza,cosmetic,17.719162,83.332303,,2026-12-13T16:38:16Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0548,Citizen Portal,CALL-1549,Heavy traffic congestion jamming junction nr Siripuram Circle,traffic_block,17.723342,83.318078,,2026-12-13T17:21:07Z,true,GT-BG-SIRI-TRAF,0.50,traffic_block,false
+REC-0266,Officer A,CALL-1267,Heavy traffic congestion jamming junction nr Mvp Market Circle,traffic_block,17.744408,83.335766,,2026-12-13T17:49:22Z,true,GT-BG-MVP -TRAF,0.50,traffic_block,false
+REC-0345,Citizen Portal,CALL-1346,Dustbin overflowing onto curb opposite St Marys School,garbage_overflow,17.741873,83.323285,,2026-12-13T18:15:58Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0399,Officer C,CALL-1400,Blocked side drain overflowing mildly near Jagadamba Junction,drainage_block,17.710534,83.303098,,2026-12-13T19:07:08Z,true,GT-BG-JAGA-DRAI,0.48,drainage_block,false
+REC-0580,Officer C,CALL-1581,Plastic waste choking storm drain grate at St Marys School,drainage_block,17.741322,83.322984,,2026-12-13T19:10:36Z,true,GT-BG-ST M-DRAI,0.48,drainage_block,false
+REC-0371,Officer B,CALL-1372,Rough cracked tarmac patch outside Madhurawada Depot,pothole,17.794674,83.355894,,2026-12-13T19:35:41Z,true,GT-BG-MADH-POTH,0.42,pothole,false
+REC-0443,Citizen Portal,CALL-1444,Stagnant rainwater flooding side street nr Central Bus Station,waterlogging,17.724882,83.308547,,2026-12-13T20:55:50Z,true,GT-BG-CENT-WATE,0.60,waterlogging,false
+REC-0223,Officer C,CALL-1224,Flickering and dead street light poles along Bheemili Road Bend,streetlight_off,17.772752,83.367727,,2026-12-13T21:32:21Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0366,Officer C,CALL-1367,Two streetlights fused on residential lane nr Bheemili Road Bend,streetlight_off,17.772811,83.366782,,2026-12-13T22:09:06Z,true,GT-BG-BHEE-STRE,0.34,streetlight_off,false
+REC-0365,Citizen Portal,CALL-1366,Dustbin overflowing onto curb opposite Gajuwaka Industrial Gate,garbage_overflow,17.686641,83.214997,,2026-12-13T22:10:46Z,true,GT-BG-GAJU-GARB,0.38,garbage_overflow,false
+REC-0418,Officer B,CALL-1419,Plastic waste choking storm drain grate at Jagadamba Junction,drainage_block,17.713748,83.303024,,2026-12-13T22:48:30Z,true,GT-BG-JAGA-DRAI,0.48,drainage_block,false
+REC-0598,Officer A,CALL-1599,Frequent voltage drop and power outage at Pendurthi Chowk,power_cut,17.813309,83.226573,,2026-12-13T22:53:59Z,true,GT-BG-PEND-POWE,0.55,power_cut,false
+REC-0388,Citizen Portal,CALL-1389,Wide pothole jolting two-wheelers near Bheemili Road Bend,pothole,17.770262,83.369209,,2026-12-13T23:07:23Z,true,GT-BG-BHEE-POTH,0.42,pothole,false
+REC-0591,Officer C,CALL-1592,Rough cracked tarmac patch outside St Marys School,pothole,17.742361,83.322929,,2026-12-13T23:14:40Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0172,Citizen Portal,CALL-1173,Multiple potholes filled with gravel outside Central Bus Station,pothole,17.724444,83.306641,,2026-12-13T23:29:02Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0503,Officer A,CALL-1504,Dirty wall signage needs repaint near Railway Crossing North,cosmetic,17.736855,83.300005,,2026-12-13T23:33:19Z,true,GT-BG-RAIL-COSM,0.16,cosmetic,false
+REC-0513,Officer B,CALL-1514,Waterlogged bus stop lane near Jagadamba Junction,waterlogging,17.713756,83.302549,,2026-12-13T23:44:21Z,true,GT-BG-JAGA-WATE,0.60,waterlogging,false
+REC-0421,Officer B,CALL-1422,Burst supply pipe spraying clean water opp Bheemili Road Bend,pipe_burst,17.772058,83.369073,,2026-12-14T04:07:07Z,true,GT-BG-BHEE-PIPE,0.72,pipe_burst,false
+REC-0262,Officer A,CALL-1263,Wide pothole jolting two-wheelers near Gajuwaka Industrial Gate,pothole,17.683230,83.215268,,2026-12-14T04:37:10Z,true,GT-BG-GAJU-POTH,0.42,pothole,false
+REC-0585,Officer A,CALL-1586,Delivery trucks blocking left lane opp Beach Road Plaza,traffic_block,17.718091,83.334156,,2026-12-14T04:58:53Z,true,GT-BG-BEAC-TRAF,0.50,traffic_block,false
+REC-0446,Officer C,CALL-1447,Wide pothole jolting two-wheelers near Jagadamba Junction,pothole,17.710306,83.301534,,2026-12-14T06:03:30Z,true,GT-BG-JAGA-POTH,0.42,pothole,false
+REC-0535,Officer C,CALL-1536,Loose decorative bollard on walkway at Main Bakery,cosmetic,17.735948,83.318617,,2026-12-14T06:09:47Z,true,GT-BG-MAIN-COSM,0.16,cosmetic,false
+REC-0279,Officer C,CALL-1280,Heavy traffic congestion jamming junction nr Pendurthi Chowk,traffic_block,17.812844,83.226299,,2026-12-14T06:34:39Z,true,GT-BG-PEND-TRAF,0.50,traffic_block,false
+REC-0498,Officer A,CALL-1499,Plastic waste choking storm drain grate at Andhra University Gate,drainage_block,17.727751,83.320461,,2026-12-14T06:36:12Z,true,GT-BG-ANDH-DRAI,0.48,drainage_block,false
+REC-0423,Officer A,CALL-1424,Uncollected household trash bags stacked nr Mvp Market Circle,garbage_overflow,17.743549,83.333268,,2026-12-14T06:36:41Z,true,GT-BG-MVP -GARB,0.38,garbage_overflow,false
+REC-0537,Citizen Portal,CALL-1538,No electricity in houses along east lane nr Siripuram Circle,power_cut,17.723798,83.318297,,2026-12-14T07:00:06Z,true,GT-BG-SIRI-POWE,0.55,power_cut,false
+REC-0372,Officer C,CALL-1373,Two streetlights fused on residential lane nr Madhurawada Depot,streetlight_off,17.794176,83.357108,,2026-12-14T07:41:48Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0241,Citizen Portal,CALL-1242,Chipped curb stone along Beach Road Plaza jogging track,cosmetic,17.718337,83.333412,,2026-12-14T07:49:21Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0459,Citizen Portal,CALL-1460,Rough cracked tarmac patch outside Railway Crossing North,pothole,17.738855,83.298061,,2026-12-14T07:56:00Z,true,GT-BG-RAIL-POTH,0.42,pothole,false
+REC-0431,Citizen Portal,CALL-1432,Two streetlights fused on residential lane nr Railway Crossing North,streetlight_off,17.736861,83.299223,,2026-12-14T09:54:34Z,true,GT-BG-RAIL-STRE,0.34,streetlight_off,false
+REC-0293,Officer C,CALL-1294,Wide pothole jolting two-wheelers near Madhurawada Depot,pothole,17.796037,83.354312,,2026-12-14T10:13:47Z,true,GT-BG-MADH-POTH,0.42,pothole,false
+REC-0352,Officer B,CALL-1353,Burst supply pipe spraying clean water opp Railway Crossing North,pipe_burst,17.735491,83.297962,,2026-12-14T10:22:54Z,true,GT-BG-RAIL-PIPE,0.72,pipe_burst,false
+REC-0253,Officer C,CALL-1254,Rough cracked tarmac patch outside Bheemili Road Bend,pothole,17.769978,83.367583,,2026-12-14T10:36:06Z,true,GT-BG-BHEE-POTH,0.42,pothole,false
+REC-0596,Citizen Portal,CALL-1597,Dustbin overflowing onto curb opposite Dwarka Nagar Lane,garbage_overflow,17.728177,83.306163,,2026-12-14T12:09:33Z,true,GT-BG-DWAR-GARB,0.38,garbage_overflow,false
+REC-0557,Officer A,CALL-1558,Dustbin overflowing onto curb opposite St Marys School,garbage_overflow,17.740385,83.323526,,2026-12-14T13:59:58Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0416,Officer C,CALL-1417,Water pipe leak soaking sidewalk nr Central Bus Station,pipe_burst,17.723241,83.306470,,2026-12-14T14:07:09Z,true,GT-BG-CENT-PIPE,0.72,pipe_burst,false
+REC-0437,Citizen Portal,CALL-1438,Waterlogged bus stop lane near Siripuram Circle,waterlogging,17.723079,83.317958,,2026-12-14T14:44:55Z,true,GT-BG-SIRI-WATE,0.60,waterlogging,false
+REC-0405,Citizen Portal,CALL-1406,Rough cracked tarmac patch outside Mvp Market Circle,pothole,17.746096,83.335875,,2026-12-14T15:49:05Z,true,GT-BG-MVP -POTH,0.42,pothole,false
+REC-0588,Officer A,CALL-1589,Uncollected household trash bags stacked nr Railway Crossing North,garbage_overflow,17.736720,83.299748,,2026-12-14T16:08:28Z,true,GT-BG-RAIL-GARB,0.38,garbage_overflow,false
+REC-0280,Officer A,CALL-1281,Stagnant rainwater flooding side street nr Gajuwaka Industrial Gate,waterlogging,17.685329,83.212791,,2026-12-14T16:10:13Z,true,GT-BG-GAJU-WATE,0.60,waterlogging,false
+REC-0249,Officer B,CALL-1250,Delivery trucks blocking left lane opp Andhra University Gate,traffic_block,17.729667,83.320428,,2026-12-14T17:26:14Z,true,GT-BG-ANDH-TRAF,0.50,traffic_block,false
+REC-0553,Officer B,CALL-1554,Dustbin overflowing onto curb opposite Seethammadhara Park,garbage_overflow,17.736989,83.312082,,2026-12-14T18:34:15Z,true,GT-BG-SEET-GARB,0.38,garbage_overflow,false
+REC-0374,Officer A,CALL-1375,Two streetlights fused on residential lane nr Madhurawada Depot,streetlight_off,17.797134,83.355782,,2026-12-14T18:40:37Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0546,Officer A,CALL-1547,Blocked side drain overflowing mildly near Kgh Main Gate,drainage_block,17.716070,83.307905,,2026-12-14T19:22:57Z,true,GT-BG-KGH -DRAI,0.48,drainage_block,false
+REC-0462,Officer C,CALL-1463,Two streetlights fused on residential lane nr Andhra University Gate,streetlight_off,17.728976,83.322565,,2026-12-14T21:17:05Z,true,GT-BG-ANDH-STRE,0.34,streetlight_off,false
+REC-0375,Officer B,CALL-1376,Delivery trucks blocking left lane opp Andhra University Gate,traffic_block,17.731367,83.321089,,2026-12-14T23:36:33Z,true,GT-BG-ANDH-TRAF,0.50,traffic_block,false
+REC-0311,Officer A,CALL-1312,Uncollected household trash bags stacked nr City General Hospital,garbage_overflow,17.717183,83.308603,,2026-12-15T00:52:31Z,true,GT-BG-CITY-GARB,0.38,garbage_overflow,false
+REC-0250,Officer B,CALL-1251,Dirty wall signage needs repaint near Mvp Market Circle,cosmetic,17.744793,83.336968,,2026-12-15T01:41:26Z,true,GT-BG-MVP -COSM,0.16,cosmetic,false
+REC-0409,Citizen Portal,CALL-1410,Plastic waste choking storm drain grate at Central Bus Station,drainage_block,17.722811,83.307575,,2026-12-15T02:05:03Z,true,GT-BG-CENT-DRAI,0.48,drainage_block,false
+REC-0434,Citizen Portal,CALL-1435,Stagnant rainwater flooding side street nr Central Bus Station,waterlogging,17.726059,83.305875,,2026-12-15T02:26:27Z,true,GT-BG-CENT-WATE,0.60,waterlogging,false
+REC-0511,Citizen Portal,CALL-1512,Heavy traffic congestion jamming junction nr Kgh Main Gate,traffic_block,17.716084,83.307872,,2026-12-15T05:17:21Z,true,GT-BG-KGH -TRAF,0.50,traffic_block,false
+REC-0445,Citizen Portal,CALL-1446,Dustbin overflowing onto curb opposite Madhurawada Depot,garbage_overflow,17.797104,83.355584,,2026-12-15T05:20:06Z,true,GT-BG-MADH-GARB,0.38,garbage_overflow,false
+REC-0510,Citizen Portal,CALL-1511,Delivery trucks blocking left lane opp Harbor Highway Junction,traffic_block,17.704909,83.290341,,2026-12-15T06:17:22Z,true,GT-BG-HARB-TRAF,0.50,traffic_block,false
+REC-0269,Citizen Portal,CALL-1270,Dustbin overflowing onto curb opposite Central Bus Station,garbage_overflow,17.724319,83.304861,,2026-12-15T06:54:47Z,true,GT-BG-CENT-GARB,0.38,garbage_overflow,false
+REC-0195,Officer A,CALL-1196,Clogged sewer backing dirty water near Jagadamba Junction curb,drainage_block,17.711532,83.303026,,2026-12-15T07:03:44Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0196,Officer A,CALL-1197,Choked nala drain pooling muddy water opp Jagadamba Junction,drainage_block,17.711021,83.301915,,2026-12-15T07:26:02Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0524,Officer A,CALL-1525,Dustbin overflowing onto curb opposite Gajuwaka Industrial Gate,garbage_overflow,17.685197,83.212385,,2026-12-15T09:57:42Z,true,GT-BG-GAJU-GARB,0.38,garbage_overflow,false
+REC-0296,Officer B,CALL-1297,Stagnant rainwater flooding side street nr Pendurthi Chowk,waterlogging,17.813058,83.224254,,2026-12-15T11:17:33Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0455,Officer B,CALL-1456,Dark footpath with pole light out opp Main Bakery,streetlight_off,17.732569,83.319630,,2026-12-15T11:53:59Z,true,GT-BG-MAIN-STRE,0.34,streetlight_off,false
+REC-0432,Citizen Portal,CALL-1433,Ankle deep water pooling by entrance of Madhurawada Depot,waterlogging,17.795626,83.354423,,2026-12-15T12:12:28Z,true,GT-BG-MADH-WATE,0.60,waterlogging,false
+REC-0349,Citizen Portal,CALL-1350,Heavy traffic congestion jamming junction nr City General Hospital,traffic_block,17.716015,83.311308,,2026-12-15T13:19:50Z,true,GT-BG-CITY-TRAF,0.50,traffic_block,false
+REC-0153,Citizen Portal,CALL-1154,Uncollected trash pile rotting along MVP Market Circle back lane,garbage_overflow,17.743914,83.334649,,2026-12-15T13:27:25Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0330,Citizen Portal,CALL-1331,Dirty wall signage needs repaint near Andhra University Gate,cosmetic,17.729827,83.322257,,2026-12-15T14:00:25Z,true,GT-BG-ANDH-COSM,0.16,cosmetic,false
+REC-0320,Officer C,CALL-1321,Two streetlights fused on residential lane nr Beach Road Plaza,streetlight_off,17.718216,83.333447,,2026-12-15T14:19:41Z,true,GT-BG-BEAC-STRE,0.34,streetlight_off,false
+REC-0495,Officer B,CALL-1496,Dirty wall signage needs repaint near Railway Crossing North,cosmetic,17.738218,83.297157,,2026-12-15T15:07:15Z,true,GT-BG-RAIL-COSM,0.16,cosmetic,false
+REC-0563,Officer B,CALL-1564,Dark footpath with pole light out opp Harbor Highway Junction,streetlight_off,17.706271,83.289818,,2026-12-15T16:43:30Z,true,GT-BG-HARB-STRE,0.34,streetlight_off,false
+REC-0497,Officer C,CALL-1498,Blocked side drain overflowing mildly near City General Hospital,drainage_block,17.715270,83.310323,,2026-12-15T19:07:06Z,true,GT-BG-CITY-DRAI,0.48,drainage_block,false
+REC-0334,Officer C,CALL-1335,Burst supply pipe spraying clean water opp Kgh Main Gate,pipe_burst,17.715005,83.308329,,2026-12-15T19:44:58Z,true,GT-BG-KGH -PIPE,0.72,pipe_burst,false
+REC-0470,Officer B,CALL-1471,Plastic waste choking storm drain grate at Gajuwaka Industrial Gate,drainage_block,17.683470,83.214929,,2026-12-15T20:08:24Z,true,GT-BG-GAJU-DRAI,0.48,drainage_block,false
+REC-0387,Officer B,CALL-1388,Rough cracked tarmac patch outside St Marys School,pothole,17.740284,83.325862,,2026-12-15T22:21:16Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0402,Officer A,CALL-1403,Underground wtr main cracked near Bheemili Road Bend,pipe_burst,17.772861,83.366243,,2026-12-15T22:33:29Z,true,GT-BG-BHEE-PIPE,0.72,pipe_burst,false
+REC-0305,Officer A,CALL-1306,Dark footpath with pole light out opp Gajuwaka Industrial Gate,streetlight_off,17.683758,83.215794,,2026-12-15T22:54:14Z,true,GT-BG-GAJU-STRE,0.34,streetlight_off,false
+REC-0474,Officer B,CALL-1475,Wide pothole jolting two-wheelers near St Marys School,pothole,17.742013,83.323020,,2026-12-15T23:19:30Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0539,Officer B,CALL-1540,Faded lane markings on approach road nr Seethammadhara Park,cosmetic,17.738049,83.310892,,2026-12-16T02:50:40Z,true,GT-BG-SEET-COSM,0.16,cosmetic,false
+REC-0417,Officer B,CALL-1418,Heavy traffic congestion jamming junction nr Madhurawada Depot,traffic_block,17.795239,83.356812,,2026-12-16T03:22:44Z,true,GT-BG-MADH-TRAF,0.50,traffic_block,false
+REC-0465,Citizen Portal,CALL-1466,Faded lane markings on approach road nr Andhra University Gate,cosmetic,17.728790,83.320672,,2026-12-16T03:45:00Z,true,GT-BG-ANDH-COSM,0.16,cosmetic,false
+REC-0307,Citizen Portal,CALL-1308,Two streetlights fused on residential lane nr City General Hospital,streetlight_off,17.717840,83.308570,,2026-12-16T04:22:29Z,true,GT-BG-CITY-STRE,0.34,streetlight_off,false
+REC-0440,Officer A,CALL-1441,Loose decorative bollard on walkway at Beach Road Plaza,cosmetic,17.717701,83.330892,,2026-12-16T04:55:49Z,true,GT-BG-BEAC-COSM,0.16,cosmetic,false
+REC-0302,Officer C,CALL-1303,Blocked side drain overflowing mildly near Bheemili Road Bend,drainage_block,17.770156,83.368633,,2026-12-16T05:23:05Z,true,GT-BG-BHEE-DRAI,0.48,drainage_block,false
+REC-0504,Officer A,CALL-1505,Loose decorative bollard on walkway at Gajuwaka Industrial Gate,cosmetic,17.686727,83.215413,,2026-12-16T06:05:08Z,true,GT-BG-GAJU-COSM,0.16,cosmetic,false
+REC-0332,Officer C,CALL-1333,Waterlogged bus stop lane near Seethammadhara Park,waterlogging,17.738093,83.311272,,2026-12-16T06:34:02Z,true,GT-BG-SEET-WATE,0.60,waterlogging,false
+REC-0512,Officer B,CALL-1513,Dark footpath with pole light out opp Dwarka Nagar Lane,streetlight_off,17.728074,83.304111,,2026-12-16T07:06:48Z,true,GT-BG-DWAR-STRE,0.34,streetlight_off,false
+REC-0350,Citizen Portal,CALL-1351,Underground wtr main cracked near Dwarka Nagar Lane,pipe_burst,17.729702,83.306198,,2026-12-16T07:39:35Z,true,GT-BG-DWAR-PIPE,0.72,pipe_burst,false
+REC-0264,Officer A,CALL-1265,Uncollected household trash bags stacked nr St Marys School,garbage_overflow,17.741833,83.325068,,2026-12-16T08:20:29Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0579,Officer A,CALL-1580,Faded lane markings on approach road nr Andhra University Gate,cosmetic,17.730304,83.322089,,2026-12-16T08:39:12Z,true,GT-BG-ANDH-COSM,0.16,cosmetic,false
+REC-0441,Officer B,CALL-1442,Rough cracked tarmac patch outside Seethammadhara Park,pothole,17.737434,83.312289,,2026-12-16T08:59:55Z,true,GT-BG-SEET-POTH,0.42,pothole,false
+REC-0299,Officer C,CALL-1300,Faded lane markings on approach road nr Madhurawada Depot,cosmetic,17.794128,83.356573,,2026-12-16T10:16:59Z,true,GT-BG-MADH-COSM,0.16,cosmetic,false
+REC-0496,Citizen Portal,CALL-1497,Burst supply pipe spraying clean water opp Seethammadhara Park,pipe_burst,17.739575,83.312603,,2026-12-16T11:08:19Z,true,GT-BG-SEET-PIPE,0.72,pipe_burst,false
+REC-0376,Citizen Portal,CALL-1377,Frequent voltage drop and power outage at Central Bus Station,power_cut,17.725219,83.308076,,2026-12-16T13:04:23Z,true,GT-BG-CENT-POWE,0.55,power_cut,false
+REC-0484,Officer C,CALL-1485,Stagnant rainwater flooding side street nr Jagadamba Junction,waterlogging,17.712562,83.304117,,2026-12-16T13:09:04Z,true,GT-BG-JAGA-WATE,0.60,waterlogging,false
+REC-0458,Citizen Portal,CALL-1459,Two streetlights fused on residential lane nr Siripuram Circle,streetlight_off,17.722524,83.316433,,2026-12-16T13:48:28Z,true,GT-BG-SIRI-STRE,0.34,streetlight_off,false
+REC-0261,Officer C,CALL-1262,Delivery trucks blocking left lane opp Railway Crossing North,traffic_block,17.736393,83.296291,,2026-12-16T14:03:04Z,true,GT-BG-RAIL-TRAF,0.50,traffic_block,false
+REC-0270,Officer C,CALL-1271,Blocked side drain overflowing mildly near Gajuwaka Industrial Gate,drainage_block,17.684231,83.214816,,2026-12-16T14:10:54Z,true,GT-BG-GAJU-DRAI,0.48,drainage_block,false
+REC-0400,Officer B,CALL-1401,Dirty wall signage needs repaint near St Marys School,cosmetic,17.742012,83.323882,,2026-12-16T14:17:49Z,true,GT-BG-ST M-COSM,0.16,cosmetic,false
+REC-0339,Citizen Portal,CALL-1340,Two streetlights fused on residential lane nr Pendurthi Chowk,streetlight_off,17.812779,83.224750,,2026-12-16T15:59:10Z,true,GT-BG-PEND-STRE,0.34,streetlight_off,false
+REC-0424,Officer A,CALL-1425,Stagnant rainwater flooding side street nr Mvp Market Circle,waterlogging,17.744595,83.336845,,2026-12-16T17:06:00Z,true,GT-BG-MVP -WATE,0.60,waterlogging,false
+REC-0239,Citizen Portal,CALL-1240,Faded paint on pedestrian zebra crossing at Beach Road Plaza,cosmetic,17.718487,83.332117,,2026-12-16T17:30:20Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0454,Officer C,CALL-1455,Wide pothole jolting two-wheelers near Main Bakery,pothole,17.733800,83.319148,,2026-12-16T18:16:06Z,true,GT-BG-MAIN-POTH,0.42,pothole,false
+REC-0448,Officer C,CALL-1449,Uncollected household trash bags stacked nr City General Hospital,garbage_overflow,17.715466,83.308112,,2026-12-16T18:51:06Z,true,GT-BG-CITY-GARB,0.38,garbage_overflow,false
+REC-0414,Citizen Portal,CALL-1415,Wide pothole jolting two-wheelers near Dwarka Nagar Lane,pothole,17.727833,83.305786,,2026-12-16T19:15:01Z,true,GT-BG-DWAR-POTH,0.42,pothole,false
+REC-0467,Officer A,CALL-1468,Ankle deep water pooling by entrance of Central Bus Station,waterlogging,17.723819,83.304554,,2026-12-16T19:16:48Z,true,GT-BG-CENT-WATE,0.60,waterlogging,false
+REC-0430,Citizen Portal,CALL-1431,No electricity in houses along east lane nr Railway Crossing North,power_cut,17.737359,83.300183,,2026-12-16T22:47:42Z,true,GT-BG-RAIL-POWE,0.55,power_cut,false
+REC-0222,Citizen Portal,CALL-1223,"Dark road stretch, streetlights off at Bheemili Road Bend",streetlight_off,17.771303,83.367758,,2026-12-16T23:54:42Z,true,GT-CHRON-BHEEM-STRE,0.40,streetlight_off,false
+REC-0492,Officer C,CALL-1493,Dustbin overflowing onto curb opposite Railway Crossing North,garbage_overflow,17.738252,83.296128,,2026-12-17T00:58:01Z,true,GT-BG-RAIL-GARB,0.38,garbage_overflow,false
+REC-0284,Officer A,CALL-1285,Uncollected household trash bags stacked nr Gajuwaka Industrial Gate,garbage_overflow,17.684863,83.212537,,2026-12-17T01:33:40Z,true,GT-BG-GAJU-GARB,0.38,garbage_overflow,false
+REC-0526,Officer C,CALL-1527,Waterlogged bus stop lane near Kgh Main Gate,waterlogging,17.714528,83.308732,,2026-12-17T01:43:50Z,true,GT-BG-KGH -WATE,0.60,waterlogging,false
+REC-0590,Officer A,CALL-1591,Asphalt subsiding slowly along corner nr Pendurthi Chowk,sinking_road,17.812634,83.225569,,2026-12-17T01:48:02Z,true,GT-BG-PEND-SINK,0.78,sinking_road,false
+REC-0403,Officer A,CALL-1404,Waterlogged bus stop lane near Kgh Main Gate,waterlogging,17.715327,83.306894,,2026-12-17T02:22:53Z,true,GT-BG-KGH -WATE,0.60,waterlogging,false
+REC-0532,Officer C,CALL-1533,Dark footpath with pole light out opp City General Hospital,streetlight_off,17.717765,83.309251,,2026-12-17T02:28:05Z,true,GT-BG-CITY-STRE,0.34,streetlight_off,false
+REC-0468,Citizen Portal,CALL-1469,Rough cracked tarmac patch outside Beach Road Plaza,pothole,17.719347,83.334332,,2026-12-17T02:36:31Z,true,GT-BG-BEAC-POTH,0.42,pothole,false
+REC-0429,Officer B,CALL-1430,Water pipe leak soaking sidewalk nr Madhurawada Depot,pipe_burst,17.794546,83.357058,,2026-12-17T02:46:31Z,true,GT-BG-MADH-PIPE,0.72,pipe_burst,false
+REC-0367,Officer C,CALL-1368,Burst supply pipe spraying clean water opp Seethammadhara Park,pipe_burst,17.738968,83.311344,,2026-12-17T02:56:41Z,true,GT-BG-SEET-PIPE,0.72,pipe_burst,false
+REC-0485,Citizen Portal,CALL-1486,Wide pothole jolting two-wheelers near Andhra University Gate,pothole,17.729952,83.322820,,2026-12-17T03:00:03Z,true,GT-BG-ANDH-POTH,0.42,pothole,false
+REC-0257,Officer B,CALL-1258,Loose decorative bollard on walkway at Beach Road Plaza,cosmetic,17.720502,83.333133,,2026-12-17T03:02:34Z,true,GT-BG-BEAC-COSM,0.16,cosmetic,false
+REC-0290,Officer C,CALL-1291,Uncollected household trash bags stacked nr Railway Crossing North,garbage_overflow,17.736487,83.297779,,2026-12-17T03:41:08Z,true,GT-BG-RAIL-GARB,0.38,garbage_overflow,false
+REC-0369,Officer C,CALL-1370,Rough cracked tarmac patch outside St Marys School,pothole,17.739503,83.326108,,2026-12-17T03:53:57Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0453,Citizen Portal,CALL-1454,Wide pothole jolting two-wheelers near Railway Crossing North,pothole,17.738054,83.299401,,2026-12-17T04:38:23Z,true,GT-BG-RAIL-POTH,0.42,pothole,false
+REC-0351,Officer B,CALL-1352,Plastic waste choking storm drain grate at Pendurthi Chowk,drainage_block,17.813359,83.226488,,2026-12-17T05:27:46Z,true,GT-BG-PEND-DRAI,0.48,drainage_block,false
+REC-0368,Officer A,CALL-1369,Stagnant rainwater flooding side street nr Jagadamba Junction,waterlogging,17.710707,83.303195,,2026-12-17T05:48:33Z,true,GT-BG-JAGA-WATE,0.60,waterlogging,false
+REC-0500,Officer B,CALL-1501,Uncollected household trash bags stacked nr Andhra University Gate,garbage_overflow,17.728993,83.322581,,2026-12-17T06:25:08Z,true,GT-BG-ANDH-GARB,0.38,garbage_overflow,false
+REC-0383,Citizen Portal,CALL-1384,Dark footpath with pole light out opp Bheemili Road Bend,streetlight_off,17.771616,83.369666,,2026-12-17T07:24:20Z,true,GT-BG-BHEE-STRE,0.34,streetlight_off,false
+REC-0488,Officer C,CALL-1489,Stagnant rainwater flooding side street nr Pendurthi Chowk,waterlogging,17.810999,83.224483,,2026-12-17T07:25:33Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0444,Officer A,CALL-1445,Dustbin overflowing onto curb opposite Central Bus Station,garbage_overflow,17.723943,83.305402,,2026-12-17T07:26:38Z,true,GT-BG-CENT-GARB,0.38,garbage_overflow,false
+REC-0385,Officer C,CALL-1386,Dirty wall signage needs repaint near Siripuram Circle,cosmetic,17.721839,83.318133,,2026-12-17T08:30:38Z,true,GT-BG-SIRI-COSM,0.16,cosmetic,false
+REC-0584,Citizen Portal,CALL-1585,Ankle deep water pooling by entrance of Central Bus Station,waterlogging,17.724981,83.305169,,2026-12-17T09:14:39Z,true,GT-BG-CENT-WATE,0.60,waterlogging,false
+REC-0427,Officer C,CALL-1428,Plastic waste choking storm drain grate at Beach Road Plaza,drainage_block,17.718712,83.331421,,2026-12-17T09:41:26Z,true,GT-BG-BEAC-DRAI,0.48,drainage_block,false
+REC-0380,Officer C,CALL-1381,Ankle deep water pooling by entrance of Seethammadhara Park,waterlogging,17.739908,83.310787,,2026-12-17T09:48:57Z,true,GT-BG-SEET-WATE,0.60,waterlogging,false
+REC-0386,Officer B,CALL-1387,Wide pothole jolting two-wheelers near St Marys School,pothole,17.741084,83.326351,,2026-12-17T10:18:56Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0411,Officer B,CALL-1412,Faded lane markings on approach road nr Gajuwaka Industrial Gate,cosmetic,17.685887,83.215994,,2026-12-17T10:50:31Z,true,GT-BG-GAJU-COSM,0.16,cosmetic,false
+REC-0294,Citizen Portal,CALL-1295,Wide pothole jolting two-wheelers near Dwarka Nagar Lane,pothole,17.727869,83.306935,,2026-12-17T12:00:39Z,true,GT-BG-DWAR-POTH,0.42,pothole,false
+REC-0523,Officer C,CALL-1524,No electricity in houses along east lane nr Railway Crossing North,power_cut,17.738585,83.299894,,2026-12-17T12:14:24Z,true,GT-BG-RAIL-POWE,0.55,power_cut,false
+REC-0589,Officer A,CALL-1590,Dark footpath with pole light out opp Bheemili Road Bend,streetlight_off,17.770110,83.367327,,2026-12-17T13:02:04Z,true,GT-BG-BHEE-STRE,0.34,streetlight_off,false
+REC-0324,Officer B,CALL-1325,Rough cracked tarmac patch outside St Marys School,pothole,17.740773,83.324334,,2026-12-17T14:04:03Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0363,Citizen Portal,CALL-1364,Heavy traffic congestion jamming junction nr Madhurawada Depot,traffic_block,17.795625,83.354407,,2026-12-17T14:13:24Z,true,GT-BG-MADH-TRAF,0.50,traffic_block,false
+REC-0204,Officer B,CALL-1205,Blocked storm drain overflowing again at Jagadamba Junction,drainage_block,17.711442,83.301821,,2026-12-17T14:37:35Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0519,Officer B,CALL-1520,Wide pothole jolting two-wheelers near Bheemili Road Bend,pothole,17.771794,83.369242,,2026-12-17T15:02:33Z,true,GT-BG-BHEE-POTH,0.42,pothole,false
+REC-0295,Officer A,CALL-1296,Two streetlights fused on residential lane nr Madhurawada Depot,streetlight_off,17.795059,83.356805,,2026-12-17T15:14:21Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0326,Officer A,CALL-1327,Uncollected household trash bags stacked nr City General Hospital,garbage_overflow,17.718224,83.309877,,2026-12-17T15:59:42Z,true,GT-BG-CITY-GARB,0.38,garbage_overflow,false
+REC-0435,Officer C,CALL-1436,Wide pothole jolting two-wheelers near Beach Road Plaza,pothole,17.718445,83.332591,,2026-12-17T16:22:37Z,true,GT-BG-BEAC-POTH,0.42,pothole,false
+REC-0393,Officer C,CALL-1394,Plastic waste choking storm drain grate at Bheemili Road Bend,drainage_block,17.772606,83.367468,,2026-12-17T16:44:27Z,true,GT-BG-BHEE-DRAI,0.48,drainage_block,false
+REC-0378,Citizen Portal,CALL-1379,Two streetlights fused on residential lane nr Dwarka Nagar Lane,streetlight_off,17.726968,83.305731,,2026-12-17T17:18:51Z,true,GT-BG-DWAR-STRE,0.34,streetlight_off,false
+REC-0357,Officer C,CALL-1358,Dirty wall signage needs repaint near Mvp Market Circle,cosmetic,17.743308,83.335906,,2026-12-17T18:13:11Z,true,GT-BG-MVP -COSM,0.16,cosmetic,false
+REC-0289,Citizen Portal,CALL-1290,Burst supply pipe spraying clean water opp Railway Crossing North,pipe_burst,17.737317,83.298760,,2026-12-17T18:22:34Z,true,GT-BG-RAIL-PIPE,0.72,pipe_burst,false
+REC-0391,Officer C,CALL-1392,Blocked side drain overflowing mildly near Harbor Highway Junction,drainage_block,17.706858,83.289475,,2026-12-17T18:51:20Z,true,GT-BG-HARB-DRAI,0.48,drainage_block,false
+REC-0157,Officer B,CALL-1158,"Sanitation pickup missed, dustbin overflowing at MVP Market Circle",garbage_overflow,17.744438,83.334611,,2026-12-17T19:09:37Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,false
+REC-0259,Officer A,CALL-1260,Wide pothole jolting two-wheelers near Railway Crossing North,pothole,17.738622,83.297586,,2026-12-17T19:30:59Z,true,GT-BG-RAIL-POTH,0.42,pothole,false
+REC-0382,Citizen Portal,CALL-1383,Uncollected household trash bags stacked nr Jagadamba Junction,garbage_overflow,17.711299,83.300395,,2026-12-17T20:23:01Z,true,GT-BG-JAGA-GARB,0.38,garbage_overflow,false
+REC-0433,Officer A,CALL-1434,Plastic waste choking storm drain grate at Harbor Highway Junction,drainage_block,17.706389,83.291179,,2026-12-17T20:32:53Z,true,GT-BG-HARB-DRAI,0.48,drainage_block,false
+REC-0287,Officer C,CALL-1288,Two streetlights fused on residential lane nr Dwarka Nagar Lane,streetlight_off,17.727432,83.307024,,2026-12-17T20:57:05Z,true,GT-BG-DWAR-STRE,0.34,streetlight_off,false
+REC-0176,Officer A,CALL-1177,Multiple potholes filled with gravel outside Central Bus Station,pothole,17.723734,83.307030,,2026-12-17T20:58:49Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0575,Officer A,CALL-1576,Ankle deep water pooling by entrance of City General Hospital,waterlogging,17.715397,83.308212,,2026-12-17T21:53:04Z,true,GT-BG-CITY-WATE,0.60,waterlogging,false
+REC-0316,Officer C,CALL-1317,Dustbin overflowing onto curb opposite Mvp Market Circle,garbage_overflow,17.745144,83.334630,,2026-12-17T22:23:54Z,true,GT-BG-MVP -GARB,0.38,garbage_overflow,false
+REC-0552,Officer A,CALL-1553,Rough cracked tarmac patch outside Beach Road Plaza,pothole,17.716474,83.332815,,2026-12-17T22:46:19Z,true,GT-BG-BEAC-POTH,0.42,pothole,false
+REC-0199,Officer B,CALL-1200,Clogged sewer backing dirty water near Jagadamba Junction curb,drainage_block,17.712074,83.301610,,2026-12-17T23:19:24Z,true,GT-CHRON-JAGAD-DRAI,0.56,drainage_block,false
+REC-0593,Officer C,CALL-1594,Rough cracked tarmac patch outside Seethammadhara Park,pothole,17.738325,83.310732,,2026-12-17T23:41:06Z,true,GT-BG-SEET-POTH,0.42,pothole,false
+REC-0373,Officer A,CALL-1374,Waterlogged bus stop lane near Pendurthi Chowk,waterlogging,17.810386,83.225108,,2026-12-17T23:45:47Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0348,Officer B,CALL-1349,Dustbin overflowing onto curb opposite Andhra University Gate,garbage_overflow,17.728453,83.322813,,2026-12-18T01:33:22Z,true,GT-BG-ANDH-GARB,0.38,garbage_overflow,false
+REC-0406,Officer C,CALL-1407,Rough cracked tarmac patch outside Pendurthi Chowk,pothole,17.811501,83.225146,,2026-12-18T02:45:37Z,true,GT-BG-PEND-POTH,0.42,pothole,false
+REC-0478,Officer C,CALL-1479,Vehicles crawling in slow traffic jam at St Marys School,traffic_block,17.741475,83.325692,,2026-12-18T03:55:00Z,true,GT-BG-ST M-TRAF,0.50,traffic_block,false
+REC-0364,Officer B,CALL-1365,Two streetlights fused on residential lane nr Andhra University Gate,streetlight_off,17.730641,83.322261,,2026-12-18T03:59:35Z,true,GT-BG-ANDH-STRE,0.34,streetlight_off,false
+REC-0246,Officer C,CALL-1247,Vehicles crawling in slow traffic jam at Jagadamba Junction,traffic_block,17.713541,83.301756,,2026-12-18T04:05:16Z,true,GT-BG-JAGA-TRAF,0.50,traffic_block,false
+REC-0599,Officer C,CALL-1600,Dustbin overflowing onto curb opposite Mvp Market Circle,garbage_overflow,17.745360,83.334034,,2026-12-18T04:10:49Z,true,GT-BG-MVP -GARB,0.38,garbage_overflow,false
+REC-0300,Officer A,CALL-1301,Delivery trucks blocking left lane opp Central Bus Station,traffic_block,17.723200,83.306442,,2026-12-18T05:15:59Z,true,GT-BG-CENT-TRAF,0.50,traffic_block,false
+REC-0298,Officer C,CALL-1299,Uncollected household trash bags stacked nr Andhra University Gate,garbage_overflow,17.729552,83.319528,,2026-12-18T05:59:13Z,true,GT-BG-ANDH-GARB,0.38,garbage_overflow,false
+REC-0397,Officer C,CALL-1398,Blocked side drain overflowing mildly near Madhurawada Depot,drainage_block,17.796834,83.356060,,2026-12-18T06:30:24Z,true,GT-BG-MADH-DRAI,0.48,drainage_block,false
+REC-0551,Officer B,CALL-1552,Dustbin overflowing onto curb opposite Gajuwaka Industrial Gate,garbage_overflow,17.686148,83.213854,,2026-12-18T06:40:48Z,true,GT-BG-GAJU-GARB,0.38,garbage_overflow,false
+REC-0506,Officer A,CALL-1507,Blocked side drain overflowing mildly near City General Hospital,drainage_block,17.715508,83.308294,,2026-12-18T06:54:23Z,true,GT-BG-CITY-DRAI,0.48,drainage_block,false
+REC-0452,Officer C,CALL-1453,Two streetlights fused on residential lane nr Gajuwaka Industrial Gate,streetlight_off,17.686957,83.215695,,2026-12-18T06:59:08Z,true,GT-BG-GAJU-STRE,0.34,streetlight_off,false
+REC-0341,Officer A,CALL-1342,Vehicles crawling in slow traffic jam at Railway Crossing North,traffic_block,17.736251,83.298427,,2026-12-18T07:10:35Z,true,GT-BG-RAIL-TRAF,0.50,traffic_block,false
+REC-0595,Officer C,CALL-1596,Faded lane markings on approach road nr St Marys School,cosmetic,17.742413,83.326170,,2026-12-18T07:22:30Z,true,GT-BG-ST M-COSM,0.16,cosmetic,false
+REC-0251,Officer C,CALL-1252,Dirty wall signage needs repaint near St Marys School,cosmetic,17.740274,83.323499,,2026-12-18T07:55:22Z,true,GT-BG-ST M-COSM,0.16,cosmetic,false
+REC-0571,Citizen Portal,CALL-1572,Two streetlights fused on residential lane nr Siripuram Circle,streetlight_off,17.722713,83.317512,,2026-12-18T08:32:46Z,true,GT-BG-SIRI-STRE,0.34,streetlight_off,false
+REC-0333,Citizen Portal,CALL-1334,Dark footpath with pole light out opp Central Bus Station,streetlight_off,17.724120,83.308502,,2026-12-18T08:51:00Z,true,GT-BG-CENT-STRE,0.34,streetlight_off,false
+REC-0521,Citizen Portal,CALL-1522,Two streetlights fused on residential lane nr Dwarka Nagar Lane,streetlight_off,17.728392,83.305437,,2026-12-18T09:26:28Z,true,GT-BG-DWAR-STRE,0.34,streetlight_off,false
+REC-0276,Officer C,CALL-1277,Faded lane markings on approach road nr Andhra University Gate,cosmetic,17.730029,83.321859,,2026-12-18T10:03:56Z,true,GT-BG-ANDH-COSM,0.16,cosmetic,false
+REC-0578,Officer C,CALL-1579,Delivery trucks blocking left lane opp Bheemili Road Bend,traffic_block,17.772737,83.369118,,2026-12-18T11:05:18Z,true,GT-BG-BHEE-TRAF,0.50,traffic_block,false
+REC-0475,Citizen Portal,CALL-1476,No electricity in houses along east lane nr Beach Road Plaza,power_cut,17.717325,83.332383,,2026-12-18T11:23:04Z,true,GT-BG-BEAC-POWE,0.55,power_cut,false
+REC-0271,Officer A,CALL-1272,Blocked side drain overflowing mildly near Main Bakery,drainage_block,17.736184,83.318581,,2026-12-18T11:24:26Z,true,GT-BG-MAIN-DRAI,0.48,drainage_block,false
+REC-0489,Officer B,CALL-1490,Waterlogged bus stop lane near Central Bus Station,waterlogging,17.723460,83.306881,,2026-12-18T11:40:31Z,true,GT-BG-CENT-WATE,0.60,waterlogging,false
+REC-0412,Citizen Portal,CALL-1413,Rough cracked tarmac patch outside Main Bakery,pothole,17.732421,83.319042,,2026-12-18T11:55:16Z,true,GT-BG-MAIN-POTH,0.42,pothole,false
+REC-0587,Citizen Portal,CALL-1588,Dustbin overflowing onto curb opposite Harbor Highway Junction,garbage_overflow,17.705775,83.288750,,2026-12-18T12:06:06Z,true,GT-BG-HARB-GARB,0.38,garbage_overflow,false
+REC-0516,Officer B,CALL-1517,Two streetlights fused on residential lane nr Madhurawada Depot,streetlight_off,17.794004,83.357353,,2026-12-18T12:42:11Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0283,Officer C,CALL-1284,No electricity in houses along east lane nr Main Bakery,power_cut,17.734176,83.317550,,2026-12-18T12:57:00Z,true,GT-BG-MAIN-POWE,0.55,power_cut,false
+REC-0323,Citizen Portal,CALL-1324,Wide pothole jolting two-wheelers near Jagadamba Junction,pothole,17.711651,83.302669,,2026-12-18T12:57:06Z,true,GT-BG-JAGA-POTH,0.42,pothole,false
+REC-0252,Officer B,CALL-1253,No electricity in houses along east lane nr Railway Crossing North,power_cut,17.738539,83.297304,,2026-12-18T13:59:13Z,true,GT-BG-RAIL-POWE,0.55,power_cut,false
+REC-0518,Citizen Portal,CALL-1519,Rough cracked tarmac patch outside Seethammadhara Park,pothole,17.737445,83.310042,,2026-12-18T14:00:14Z,true,GT-BG-SEET-POTH,0.42,pothole,false
+REC-0583,Officer B,CALL-1584,Dustbin overflowing onto curb opposite St Marys School,garbage_overflow,17.740047,83.322728,,2026-12-18T14:21:00Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0274,Citizen Portal,CALL-1275,Wide pothole jolting two-wheelers near St Marys School,pothole,17.739161,83.325407,,2026-12-18T14:23:29Z,true,GT-BG-ST M-POTH,0.42,pothole,false
+REC-0436,Officer A,CALL-1437,Rough cracked tarmac patch outside Andhra University Gate,pothole,17.731065,83.321663,,2026-12-18T14:59:03Z,true,GT-BG-ANDH-POTH,0.42,pothole,false
+REC-0358,Citizen Portal,CALL-1359,Loose decorative bollard on walkway at Jagadamba Junction,cosmetic,17.711862,83.304233,,2026-12-18T16:14:27Z,true,GT-BG-JAGA-COSM,0.16,cosmetic,false
+REC-0282,Officer B,CALL-1283,Two streetlights fused on residential lane nr Main Bakery,streetlight_off,17.735310,83.317357,,2026-12-18T17:30:43Z,true,GT-BG-MAIN-STRE,0.34,streetlight_off,false
+REC-0461,Officer C,CALL-1462,Two streetlights fused on residential lane nr Madhurawada Depot,streetlight_off,17.794599,83.356125,,2026-12-18T18:07:17Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0499,Citizen Portal,CALL-1500,Frequent voltage drop and power outage at Kgh Main Gate,power_cut,17.716631,83.305868,,2026-12-18T18:14:49Z,true,GT-BG-KGH -POWE,0.55,power_cut,false
+REC-0600,Officer A,CALL-1601,Frequent voltage drop and power outage at Mvp Market Circle,power_cut,17.743806,83.336135,,2026-12-18T18:25:56Z,true,GT-BG-MVP -POWE,0.55,power_cut,false
+REC-0476,Officer B,CALL-1477,Dustbin overflowing onto curb opposite Seethammadhara Park,garbage_overflow,17.739180,83.312891,,2026-12-18T18:45:28Z,true,GT-BG-SEET-GARB,0.38,garbage_overflow,false
+REC-0540,Officer C,CALL-1541,Uncollected household trash bags stacked nr Jagadamba Junction,garbage_overflow,17.713029,83.300445,,2026-12-18T19:23:16Z,true,GT-BG-JAGA-GARB,0.38,garbage_overflow,false
+REC-0479,Citizen Portal,CALL-1480,Dirty wall signage needs repaint near Andhra University Gate,cosmetic,17.730679,83.321231,,2026-12-18T20:25:15Z,true,GT-BG-ANDH-COSM,0.16,cosmetic,false
+REC-0482,Officer B,CALL-1483,Dark footpath with pole light out opp Railway Crossing North,streetlight_off,17.736803,83.298413,,2026-12-18T21:36:05Z,true,GT-BG-RAIL-STRE,0.34,streetlight_off,false
+REC-0315,Citizen Portal,CALL-1316,Uncollected household trash bags stacked nr Gajuwaka Industrial Gate,garbage_overflow,17.684089,83.214786,,2026-12-18T22:02:29Z,true,GT-BG-GAJU-GARB,0.38,garbage_overflow,false
+REC-0410,Officer B,CALL-1411,Dark footpath with pole light out opp Seethammadhara Park,streetlight_off,17.739902,83.309625,,2026-12-18T23:31:58Z,true,GT-BG-SEET-STRE,0.34,streetlight_off,false
+REC-0574,Officer A,CALL-1575,Two streetlights fused on residential lane nr Siripuram Circle,streetlight_off,17.723594,83.318420,,2026-12-18T23:34:40Z,true,GT-BG-SIRI-STRE,0.34,streetlight_off,false
+REC-0572,Citizen Portal,CALL-1573,Uncollected household trash bags stacked nr Dwarka Nagar Lane,garbage_overflow,17.728741,83.304293,,2026-12-18T23:36:15Z,true,GT-BG-DWAR-GARB,0.38,garbage_overflow,false
+REC-0401,Citizen Portal,CALL-1402,Wide pothole jolting two-wheelers near Andhra University Gate,pothole,17.727441,83.322128,,2026-12-19T00:01:00Z,true,GT-BG-ANDH-POTH,0.42,pothole,false
+REC-0564,Citizen Portal,CALL-1565,Ground caving in slightly beside drain at St Marys School,sinking_road,17.742354,83.322797,,2026-12-19T00:01:30Z,true,GT-BG-ST M-SINK,0.78,sinking_road,false
+REC-0547,Officer A,CALL-1548,Wide pothole jolting two-wheelers near Central Bus Station,pothole,17.725733,83.308004,,2026-12-19T00:20:54Z,true,GT-BG-CENT-POTH,0.42,pothole,false
+REC-0360,Officer A,CALL-1361,Dark footpath with pole light out opp Madhurawada Depot,streetlight_off,17.796270,83.355874,,2026-12-19T00:45:20Z,true,GT-BG-MADH-STRE,0.34,streetlight_off,false
+REC-0581,Citizen Portal,CALL-1582,Rough cracked tarmac patch outside Bheemili Road Bend,pothole,17.772807,83.369955,,2026-12-19T01:01:41Z,true,GT-BG-BHEE-POTH,0.42,pothole,false
+REC-0340,Officer A,CALL-1341,Wide pothole jolting two-wheelers near Railway Crossing North,pothole,17.737652,83.299811,,2026-12-19T02:45:53Z,true,GT-BG-RAIL-POTH,0.42,pothole,false
+REC-0309,Officer C,CALL-1310,Faded lane markings on approach road nr Pendurthi Chowk,cosmetic,17.811147,83.223830,,2026-12-19T02:50:31Z,true,GT-BG-PEND-COSM,0.16,cosmetic,false
+REC-0554,Citizen Portal,CALL-1555,Faded lane markings on approach road nr Bheemili Road Bend,cosmetic,17.773902,83.367867,,2026-12-19T03:29:33Z,true,GT-BG-BHEE-COSM,0.16,cosmetic,false
+REC-0247,Officer C,CALL-1248,Uncollected household trash bags stacked nr Seethammadhara Park,garbage_overflow,17.739543,83.312068,,2026-12-19T03:31:45Z,true,GT-BG-SEET-GARB,0.38,garbage_overflow,false
+REC-0556,Officer B,CALL-1557,Wide pothole jolting two-wheelers near Siripuram Circle,pothole,17.723333,83.316550,,2026-12-19T03:53:41Z,true,GT-BG-SIRI-POTH,0.42,pothole,false
+REC-0167,Officer C,CALL-1168,Tar peeling and deep pothole inside Central Bus Station bay,pothole,17.724842,83.307031,,2026-12-19T04:27:05Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0558,Officer B,CALL-1559,Underground wtr main cracked near Beach Road Plaza,pipe_burst,17.719597,83.331139,,2026-12-19T04:31:27Z,true,GT-BG-BEAC-PIPE,0.72,pipe_burst,false
+REC-0491,Citizen Portal,CALL-1492,Small road cavity and sinking patch opp Beach Road Plaza,sinking_road,17.719115,83.331189,,2026-12-19T05:31:26Z,true,GT-BG-BEAC-SINK,0.78,sinking_road,false
+REC-0353,Officer C,CALL-1354,Two streetlights fused on residential lane nr Harbor Highway Junction,streetlight_off,17.704700,83.291211,,2026-12-19T06:37:38Z,true,GT-BG-HARB-STRE,0.34,streetlight_off,false
+REC-0425,Officer A,CALL-1426,Dustbin overflowing onto curb opposite Bheemili Road Bend,garbage_overflow,17.770007,83.368273,,2026-12-19T09:45:18Z,true,GT-BG-BHEE-GARB,0.38,garbage_overflow,false
+REC-0308,Officer B,CALL-1309,Rough cracked tarmac patch outside City General Hospital,pothole,17.715188,83.308543,,2026-12-19T10:49:47Z,true,GT-BG-CITY-POTH,0.42,pothole,false
+REC-0404,Citizen Portal,CALL-1405,Stagnant rainwater flooding side street nr Pendurthi Chowk,waterlogging,17.811251,83.224613,,2026-12-19T10:54:56Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0268,Officer B,CALL-1269,Rough cracked tarmac patch outside Main Bakery,pothole,17.734461,83.317531,,2026-12-19T11:57:24Z,true,GT-BG-MAIN-POTH,0.42,pothole,false
+REC-0230,Citizen Portal,CALL-1231,Rusty railing along promenade near Beach Road Plaza,cosmetic,17.718590,83.333709,,2026-12-19T12:34:32Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0473,Officer C,CALL-1474,Two streetlights fused on residential lane nr Andhra University Gate,streetlight_off,17.727835,83.322216,,2026-12-19T13:07:16Z,true,GT-BG-ANDH-STRE,0.34,streetlight_off,false
+REC-0555,Officer B,CALL-1556,Dark footpath with pole light out opp Pendurthi Chowk,streetlight_off,17.811302,83.225620,,2026-12-19T13:07:43Z,true,GT-BG-PEND-STRE,0.34,streetlight_off,false
+REC-0508,Officer C,CALL-1509,Dustbin overflowing onto curb opposite Seethammadhara Park,garbage_overflow,17.738417,83.310481,,2026-12-19T14:27:08Z,true,GT-BG-SEET-GARB,0.38,garbage_overflow,false
+REC-0278,Officer A,CALL-1279,Dirty wall signage needs repaint near Dwarka Nagar Lane,cosmetic,17.728896,83.305586,,2026-12-19T14:40:06Z,true,GT-BG-DWAR-COSM,0.16,cosmetic,false
+REC-0281,Officer C,CALL-1282,Heavy traffic congestion jamming junction nr Siripuram Circle,traffic_block,17.723565,83.319719,,2026-12-19T15:29:53Z,true,GT-BG-SIRI-TRAF,0.50,traffic_block,false
+REC-0481,Officer B,CALL-1482,Vehicles crawling in slow traffic jam at City General Hospital,traffic_block,17.717293,83.309779,,2026-12-19T16:21:41Z,true,GT-BG-CITY-TRAF,0.50,traffic_block,false
+REC-0258,Citizen Portal,CALL-1259,Dirty wall signage needs repaint near City General Hospital,cosmetic,17.717720,83.307270,,2026-12-19T17:07:31Z,true,GT-BG-CITY-COSM,0.16,cosmetic,false
+REC-0420,Officer B,CALL-1421,Asphalt subsiding slowly along corner nr Pendurthi Chowk,sinking_road,17.811544,83.223635,,2026-12-19T17:40:36Z,true,GT-BG-PEND-SINK,0.78,sinking_road,false
+REC-0457,Officer A,CALL-1458,Stagnant rainwater flooding side street nr Railway Crossing North,waterlogging,17.738063,83.299032,,2026-12-19T17:42:33Z,true,GT-BG-RAIL-WATE,0.60,waterlogging,false
+REC-0336,Citizen Portal,CALL-1337,Ankle deep water pooling by entrance of Jagadamba Junction,waterlogging,17.712787,83.302979,,2026-12-19T18:41:39Z,true,GT-BG-JAGA-WATE,0.60,waterlogging,false
+REC-0273,Citizen Portal,CALL-1274,Uncollected household trash bags stacked nr Bheemili Road Bend,garbage_overflow,17.770779,83.369191,,2026-12-19T18:52:19Z,true,GT-BG-BHEE-GARB,0.38,garbage_overflow,false
+REC-0346,Officer C,CALL-1347,Rough cracked tarmac patch outside Madhurawada Depot,pothole,17.795098,83.354375,,2026-12-19T19:57:29Z,true,GT-BG-MADH-POTH,0.42,pothole,false
+REC-0292,Citizen Portal,CALL-1293,Vehicles crawling in slow traffic jam at Dwarka Nagar Lane,traffic_block,17.726377,83.306223,,2026-12-19T20:09:39Z,true,GT-BG-DWAR-TRAF,0.50,traffic_block,false
+REC-0493,Officer C,CALL-1494,Heavy traffic congestion jamming junction nr Bheemili Road Bend,traffic_block,17.771192,83.369700,,2026-12-19T20:12:16Z,true,GT-BG-BHEE-TRAF,0.50,traffic_block,false
+REC-0317,Officer B,CALL-1318,Waterlogged bus stop lane near St Marys School,waterlogging,17.742127,83.322779,,2026-12-19T21:13:38Z,true,GT-BG-ST M-WATE,0.60,waterlogging,false
+REC-0594,Citizen Portal,CALL-1595,Dark footpath with pole light out opp Main Bakery,streetlight_off,17.734688,83.317464,,2026-12-19T22:21:25Z,true,GT-BG-MAIN-STRE,0.34,streetlight_off,false
+REC-0381,Officer C,CALL-1382,Dirty wall signage needs repaint near Siripuram Circle,cosmetic,17.720701,83.318220,,2026-12-19T22:40:40Z,true,GT-BG-SIRI-COSM,0.16,cosmetic,false
+REC-0342,Officer A,CALL-1343,Vehicles crawling in slow traffic jam at Railway Crossing North,traffic_block,17.736690,83.298942,,2026-12-19T22:45:13Z,true,GT-BG-RAIL-TRAF,0.50,traffic_block,false
+REC-0477,Officer A,CALL-1478,Plastic waste choking storm drain grate at Dwarka Nagar Lane,drainage_block,17.728799,83.305229,,2026-12-19T22:50:11Z,true,GT-BG-DWAR-DRAI,0.48,drainage_block,false
+REC-0248,Officer A,CALL-1249,Faded lane markings on approach road nr Jagadamba Junction,cosmetic,17.713532,83.301946,,2026-12-19T23:45:43Z,true,GT-BG-JAGA-COSM,0.16,cosmetic,false
+REC-0456,Officer C,CALL-1457,Heavy traffic congestion jamming junction nr Pendurthi Chowk,traffic_block,17.811649,83.224144,,2026-12-20T01:05:38Z,true,GT-BG-PEND-TRAF,0.50,traffic_block,false
+REC-0582,Officer A,CALL-1583,Rough cracked tarmac patch outside Siripuram Circle,pothole,17.721799,83.318234,,2026-12-20T01:10:45Z,true,GT-BG-SIRI-POTH,0.42,pothole,false
+REC-0517,Officer A,CALL-1518,Water pipe leak soaking sidewalk nr Andhra University Gate,pipe_burst,17.730057,83.321562,,2026-12-20T02:42:23Z,true,GT-BG-ANDH-PIPE,0.72,pipe_burst,false
+REC-0394,Officer B,CALL-1395,Uncollected household trash bags stacked nr St Marys School,garbage_overflow,17.741763,83.325807,,2026-12-20T03:53:06Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0275,Officer B,CALL-1276,Blocked side drain overflowing mildly near Dwarka Nagar Lane,drainage_block,17.727338,83.306369,,2026-12-20T04:27:14Z,true,GT-BG-DWAR-DRAI,0.48,drainage_block,false
+REC-0327,Officer A,CALL-1328,Two streetlights fused on residential lane nr Andhra University Gate,streetlight_off,17.728095,83.319812,,2026-12-20T04:45:02Z,true,GT-BG-ANDH-STRE,0.34,streetlight_off,false
+REC-0570,Officer A,CALL-1571,Uncollected household trash bags stacked nr City General Hospital,garbage_overflow,17.715752,83.309584,,2026-12-20T05:44:05Z,true,GT-BG-CITY-GARB,0.38,garbage_overflow,false
+REC-0164,Citizen Portal,CALL-1165,Damaged carriageway near Central Bus Station exit ramp,pothole,17.724525,83.307172,,2026-12-20T06:28:25Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0450,Officer A,CALL-1451,Dustbin overflowing onto curb opposite Seethammadhara Park,garbage_overflow,17.738663,83.309982,,2026-12-20T06:28:30Z,true,GT-BG-SEET-GARB,0.38,garbage_overflow,false
+REC-0240,Officer A,CALL-1241,Peeling signboard paint opposite Beach Road Plaza pavilion,cosmetic,17.718771,83.333291,,2026-12-20T06:34:06Z,true,GT-CHRON-BEACH-COSM,0.16,cosmetic,false
+REC-0325,Citizen Portal,CALL-1326,Frequent voltage drop and power outage at Railway Crossing North,power_cut,17.735974,83.298763,,2026-12-20T07:53:05Z,true,GT-BG-RAIL-POWE,0.55,power_cut,false
+REC-0314,Citizen Portal,CALL-1315,Vehicles crawling in slow traffic jam at Jagadamba Junction,traffic_block,17.712020,83.301130,,2026-12-20T08:13:08Z,true,GT-BG-JAGA-TRAF,0.50,traffic_block,false
+REC-0569,Officer C,CALL-1570,Loose decorative bollard on walkway at St Marys School,cosmetic,17.742181,83.326011,,2026-12-20T08:29:59Z,true,GT-BG-ST M-COSM,0.16,cosmetic,false
+REC-0313,Citizen Portal,CALL-1314,No electricity in houses along east lane nr Kgh Main Gate,power_cut,17.713998,83.308489,,2026-12-20T08:36:41Z,true,GT-BG-KGH -POWE,0.55,power_cut,false
+REC-0398,Officer A,CALL-1399,Two streetlights fused on residential lane nr Jagadamba Junction,streetlight_off,17.711706,83.303554,,2026-12-20T08:54:19Z,true,GT-BG-JAGA-STRE,0.34,streetlight_off,false
+REC-0319,Officer A,CALL-1320,Dark footpath with pole light out opp Main Bakery,streetlight_off,17.735643,83.319127,,2026-12-20T09:01:52Z,true,GT-BG-MAIN-STRE,0.34,streetlight_off,false
+REC-0415,Officer B,CALL-1416,Heavy traffic congestion jamming junction nr Central Bus Station,traffic_block,17.724319,83.305067,,2026-12-20T09:22:32Z,true,GT-BG-CENT-TRAF,0.50,traffic_block,false
+REC-0561,Officer B,CALL-1562,Stagnant rainwater flooding side street nr Jagadamba Junction,waterlogging,17.711153,83.302241,,2026-12-20T09:47:12Z,true,GT-BG-JAGA-WATE,0.60,waterlogging,false
+REC-0175,Citizen Portal,CALL-1176,Damaged carriageway near Central Bus Station exit ramp,pothole,17.724717,83.306425,,2026-12-20T10:34:10Z,true,GT-CHRON-CENTR-POTH,0.48,pothole,false
+REC-0469,Officer B,CALL-1470,Burst supply pipe spraying clean water opp Madhurawada Depot,pipe_burst,17.796032,83.356439,,2026-12-20T12:19:50Z,true,GT-BG-MADH-PIPE,0.72,pipe_burst,false
+REC-0407,Officer A,CALL-1408,Frequent voltage drop and power outage at Main Bakery,power_cut,17.734197,83.318724,,2026-12-20T13:18:45Z,true,GT-BG-MAIN-POWE,0.55,power_cut,false
+REC-0286,Officer A,CALL-1287,Loose decorative bollard on walkway at Dwarka Nagar Lane,cosmetic,17.726715,83.304292,,2026-12-20T13:52:16Z,true,GT-BG-DWAR-COSM,0.16,cosmetic,false
+REC-0472,Citizen Portal,CALL-1473,Frequent voltage drop and power outage at Railway Crossing North,power_cut,17.736948,83.299413,,2026-12-20T15:57:18Z,true,GT-BG-RAIL-POWE,0.55,power_cut,false
+REC-0576,Officer B,CALL-1577,Plastic waste choking storm drain grate at Harbor Highway Junction,drainage_block,17.705878,83.290101,,2026-12-20T16:16:14Z,true,GT-BG-HARB-DRAI,0.48,drainage_block,false
+REC-0265,Officer B,CALL-1266,Wide pothole jolting two-wheelers near Madhurawada Depot,pothole,17.797408,83.355859,,2026-12-20T16:21:11Z,true,GT-BG-MADH-POTH,0.42,pothole,false
+REC-0288,Officer B,CALL-1289,Rough cracked tarmac patch outside Beach Road Plaza,pothole,17.719002,83.332748,,2026-12-20T16:32:26Z,true,GT-BG-BEAC-POTH,0.42,pothole,false
+REC-0359,Officer B,CALL-1360,Wide pothole jolting two-wheelers near Central Bus Station,pothole,17.723006,83.307083,,2026-12-20T16:38:11Z,true,GT-BG-CENT-POTH,0.42,pothole,false
+REC-0562,Officer B,CALL-1563,Rough cracked tarmac patch outside Pendurthi Chowk,pothole,17.814066,83.225009,,2026-12-20T17:14:57Z,true,GT-BG-PEND-POTH,0.42,pothole,false
+REC-0347,Officer B,CALL-1348,Uncollected household trash bags stacked nr Harbor Highway Junction,garbage_overflow,17.704750,83.289457,,2026-12-20T17:21:54Z,true,GT-BG-HARB-GARB,0.38,garbage_overflow,false
+REC-0310,Officer B,CALL-1311,Two streetlights fused on residential lane nr Harbor Highway Junction,streetlight_off,17.704472,83.291161,,2026-12-20T19:30:53Z,true,GT-BG-HARB-STRE,0.34,streetlight_off,false
+REC-0377,Citizen Portal,CALL-1378,Dustbin overflowing onto curb opposite Beach Road Plaza,garbage_overflow,17.716880,83.331966,,2026-12-20T19:48:25Z,true,GT-BG-BEAC-GARB,0.38,garbage_overflow,false
+REC-0396,Officer B,CALL-1397,Plastic waste choking storm drain grate at Pendurthi Chowk,drainage_block,17.813508,83.225960,,2026-12-20T21:14:41Z,true,GT-BG-PEND-DRAI,0.48,drainage_block,false
+REC-0522,Officer A,CALL-1523,Delivery trucks blocking left lane opp Central Bus Station,traffic_block,17.723520,83.304913,,2026-12-20T23:25:58Z,true,GT-BG-CENT-TRAF,0.50,traffic_block,false
+REC-0395,Citizen Portal,CALL-1396,Rough cracked tarmac patch outside Madhurawada Depot,pothole,17.793791,83.355186,,2026-12-20T23:28:08Z,true,GT-BG-MADH-POTH,0.42,pothole,false
+REC-0329,Citizen Portal,CALL-1330,Rough cracked tarmac patch outside Central Bus Station,pothole,17.722536,83.305918,,2026-12-20T23:33:58Z,true,GT-BG-CENT-POTH,0.42,pothole,false
+REC-0483,Officer B,CALL-1484,Waterlogged bus stop lane near Bheemili Road Bend,waterlogging,17.773817,83.366938,,2026-12-21T00:00:36Z,true,GT-BG-BHEE-WATE,0.60,waterlogging,false
+REC-0480,Officer C,CALL-1481,Delivery trucks blocking left lane opp St Marys School,traffic_block,17.740128,83.325728,,2026-12-21T00:10:46Z,true,GT-BG-ST M-TRAF,0.50,traffic_block,false
+REC-0486,Officer A,CALL-1487,Plastic waste choking storm drain grate at Andhra University Gate,drainage_block,17.729144,83.320039,,2026-12-21T01:26:34Z,true,GT-BG-ANDH-DRAI,0.48,drainage_block,false
+REC-0312,Officer B,CALL-1313,Dirty wall signage needs repaint near Madhurawada Depot,cosmetic,17.796399,83.357019,,2026-12-21T02:38:30Z,true,GT-BG-MADH-COSM,0.16,cosmetic,false
+REC-0362,Officer C,CALL-1363,Dark footpath with pole light out opp Seethammadhara Park,streetlight_off,17.738522,83.313305,,2026-12-21T03:15:06Z,true,GT-BG-SEET-STRE,0.34,streetlight_off,false
+REC-0597,Officer C,CALL-1598,Burst supply pipe spraying clean water opp Pendurthi Chowk,pipe_burst,17.812668,83.223534,,2026-12-21T03:25:33Z,true,GT-BG-PEND-PIPE,0.72,pipe_burst,false
+REC-0565,Citizen Portal,CALL-1566,Delivery trucks blocking left lane opp St Marys School,traffic_block,17.740746,83.325292,,2026-12-21T03:46:40Z,true,GT-BG-ST M-TRAF,0.50,traffic_block,false
+REC-0451,Citizen Portal,CALL-1452,Wide pothole jolting two-wheelers near Siripuram Circle,pothole,17.721409,83.319372,,2026-12-21T04:33:02Z,true,GT-BG-SIRI-POTH,0.42,pothole,false
+REC-0297,Officer A,CALL-1298,Dustbin overflowing onto curb opposite St Marys School,garbage_overflow,17.740966,83.325442,,2026-12-21T04:53:15Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0322,Citizen Portal,CALL-1323,Blocked side drain overflowing mildly near Main Bakery,drainage_block,17.735194,83.318725,,2026-12-21T05:41:24Z,true,GT-BG-MAIN-DRAI,0.48,drainage_block,false
+REC-0272,Officer B,CALL-1273,Stagnant rainwater flooding side street nr Kgh Main Gate,waterlogging,17.716487,83.306740,,2026-12-21T05:58:26Z,true,GT-BG-KGH -WATE,0.60,waterlogging,false
+REC-0592,Citizen Portal,CALL-1593,Dark footpath with pole light out opp Andhra University Gate,streetlight_off,17.730600,83.321777,,2026-12-21T07:02:50Z,true,GT-BG-ANDH-STRE,0.34,streetlight_off,false
+REC-0361,Officer A,CALL-1362,Dark footpath with pole light out opp Beach Road Plaza,streetlight_off,17.719538,83.333856,,2026-12-21T07:45:35Z,true,GT-BG-BEAC-STRE,0.34,streetlight_off,false
+REC-0541,Officer A,CALL-1542,Dark footpath with pole light out opp Kgh Main Gate,streetlight_off,17.715715,83.309687,,2026-12-21T08:54:04Z,true,GT-BG-KGH -STRE,0.34,streetlight_off,false
+REC-0507,Officer A,CALL-1508,Faded lane markings on approach road nr Madhurawada Depot,cosmetic,17.796897,83.355891,,2026-12-21T09:50:38Z,true,GT-BG-MADH-COSM,0.16,cosmetic,false
+REC-0567,Officer A,CALL-1568,Uncollected household trash bags stacked nr Harbor Highway Junction,garbage_overflow,17.704875,83.291259,,2026-12-21T11:00:00Z,true,GT-BG-HARB-GARB,0.38,garbage_overflow,false
+REC-0354,Officer C,CALL-1355,Wide pothole jolting two-wheelers near Siripuram Circle,pothole,17.721742,83.316740,,2026-12-21T11:31:18Z,true,GT-BG-SIRI-POTH,0.42,pothole,false
+REC-0542,Officer C,CALL-1543,Dustbin overflowing onto curb opposite St Marys School,garbage_overflow,17.739852,83.324895,,2026-12-21T12:35:00Z,true,GT-BG-ST M-GARB,0.38,garbage_overflow,false
+REC-0586,Citizen Portal,CALL-1587,Waterlogged bus stop lane near Pendurthi Chowk,waterlogging,17.811253,83.223398,,2026-12-21T12:41:32Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0543,Officer B,CALL-1544,Burst supply pipe spraying clean water opp Mvp Market Circle,pipe_burst,17.744402,83.336088,,2026-12-21T12:46:50Z,true,GT-BG-MVP -PIPE,0.72,pipe_burst,false
+REC-0343,Officer C,CALL-1344,Rough cracked tarmac patch outside Harbor Highway Junction,pothole,17.703452,83.289259,,2026-12-21T13:17:46Z,true,GT-BG-HARB-POTH,0.42,pothole,false
+REC-0527,Officer A,CALL-1528,Dustbin overflowing onto curb opposite Siripuram Circle,garbage_overflow,17.724194,83.316854,,2026-12-21T13:52:39Z,true,GT-BG-SIRI-GARB,0.38,garbage_overflow,false
+REC-0267,Officer A,CALL-1268,Dustbin overflowing onto curb opposite Railway Crossing North,garbage_overflow,17.735635,83.297494,,2026-12-21T15:10:21Z,true,GT-BG-RAIL-GARB,0.38,garbage_overflow,false
+REC-0139,Officer B,CALL-1140,Foul smelling rubbish overflow near MVP Market Circle gate,garbage_overflow,17.744775,83.335873,,2026-12-21T15:55:47Z,true,GT-CHRON-MVP M-GARB,0.42,garbage_overflow,true
+REC-0328,Officer C,CALL-1329,Dark footpath with pole light out opp City General Hospital,streetlight_off,17.716897,83.311032,,2026-12-21T16:40:21Z,true,GT-BG-CITY-STRE,0.34,streetlight_off,false
+REC-0303,Officer C,CALL-1304,Vehicles crawling in slow traffic jam at Andhra University Gate,traffic_block,17.729813,83.321957,,2026-12-21T16:42:40Z,true,GT-BG-ANDH-TRAF,0.50,traffic_block,false
+REC-0428,Citizen Portal,CALL-1429,Dark footpath with pole light out opp Siripuram Circle,streetlight_off,17.721285,83.317872,,2026-12-21T17:52:59Z,true,GT-BG-SIRI-STRE,0.34,streetlight_off,false
+REC-0577,Citizen Portal,CALL-1578,Plastic waste choking storm drain grate at Bheemili Road Bend,drainage_block,17.771374,83.366955,,2026-12-21T18:31:41Z,true,GT-BG-BHEE-DRAI,0.48,drainage_block,false
+REC-0538,Officer B,CALL-1539,Loose decorative bollard on walkway at Gajuwaka Industrial Gate,cosmetic,17.685820,83.214395,,2026-12-21T18:36:33Z,true,GT-BG-GAJU-COSM,0.16,cosmetic,false
+REC-0505,Officer B,CALL-1506,Blocked side drain overflowing mildly near Jagadamba Junction,drainage_block,17.711212,83.302494,,2026-12-21T18:42:12Z,true,GT-BG-JAGA-DRAI,0.48,drainage_block,false
+REC-0301,Citizen Portal,CALL-1302,Two streetlights fused on residential lane nr Jagadamba Junction,streetlight_off,17.710490,83.300435,,2026-12-21T19:52:26Z,true,GT-BG-JAGA-STRE,0.34,streetlight_off,false
+REC-0490,Officer A,CALL-1491,Dark footpath with pole light out opp Central Bus Station,streetlight_off,17.724239,83.308595,,2026-12-21T20:40:03Z,true,GT-BG-CENT-STRE,0.34,streetlight_off,false
+REC-0285,Citizen Portal,CALL-1286,Wide pothole jolting two-wheelers near Railway Crossing North,pothole,17.737513,83.297495,,2026-12-21T21:57:40Z,true,GT-BG-RAIL-POTH,0.42,pothole,false
+REC-0291,Officer C,CALL-1292,Wide pothole jolting two-wheelers near Seethammadhara Park,pothole,17.737154,83.311799,,2026-12-21T22:51:06Z,true,GT-BG-SEET-POTH,0.42,pothole,false
+REC-0254,Officer B,CALL-1255,Plastic waste choking storm drain grate at Jagadamba Junction,drainage_block,17.712293,83.300740,,2026-12-21T23:27:56Z,true,GT-BG-JAGA-DRAI,0.48,drainage_block,false
+REC-0515,Officer A,CALL-1516,Stagnant rainwater flooding side street nr Seethammadhara Park,waterlogging,17.738596,83.313005,,2026-12-22T00:29:33Z,true,GT-BG-SEET-WATE,0.60,waterlogging,false
+REC-0464,Citizen Portal,CALL-1465,Frequent voltage drop and power outage at Mvp Market Circle,power_cut,17.745380,83.333028,,2026-12-22T00:56:11Z,true,GT-BG-MVP -POWE,0.55,power_cut,false
+REC-0509,Officer A,CALL-1510,Wide pothole jolting two-wheelers near Seethammadhara Park,pothole,17.737383,83.309753,,2026-12-22T01:06:55Z,true,GT-BG-SEET-POTH,0.42,pothole,false
+REC-0525,Officer A,CALL-1526,Burst supply pipe spraying clean water opp Main Bakery,pipe_burst,17.734595,83.317495,,2026-12-22T02:12:09Z,true,GT-BG-MAIN-PIPE,0.72,pipe_burst,false
+REC-0263,Officer C,CALL-1264,Dirty wall signage needs repaint near Gajuwaka Industrial Gate,cosmetic,17.686611,83.213448,,2026-12-22T02:59:53Z,true,GT-BG-GAJU-COSM,0.16,cosmetic,false
+REC-0408,Officer A,CALL-1409,Rough cracked tarmac patch outside Dwarka Nagar Lane,pothole,17.727314,83.303615,,2026-12-22T03:04:07Z,true,GT-BG-DWAR-POTH,0.42,pothole,false
+REC-0338,Citizen Portal,CALL-1339,Delivery trucks blocking left lane opp Dwarka Nagar Lane,traffic_block,17.726572,83.303653,,2026-12-22T03:45:45Z,true,GT-BG-DWAR-TRAF,0.50,traffic_block,false
+REC-0514,Officer B,CALL-1515,Stagnant rainwater flooding side street nr Pendurthi Chowk,waterlogging,17.811984,83.223769,,2026-12-22T04:25:50Z,true,GT-BG-PEND-WATE,0.60,waterlogging,false
+REC-0447,Citizen Portal,CALL-1448,Two streetlights fused on residential lane nr Railway Crossing North,streetlight_off,17.735372,83.297989,,2026-12-22T04:38:22Z,true,GT-BG-RAIL-STRE,0.34,streetlight_off,false
+REC-0530,Officer B,CALL-1531,Uncollected household trash bags stacked nr City General Hospital,garbage_overflow,17.718094,83.310466,,2026-12-22T04:53:06Z,true,GT-BG-CITY-GARB,0.38,garbage_overflow,false
+REC-0501,Citizen Portal,CALL-1502,Delivery trucks blocking left lane opp Andhra University Gate,traffic_block,17.730981,83.320281,,2026-12-22T06:29:48Z,true,GT-BG-ANDH-TRAF,0.50,traffic_block,false
+REC-0356,Officer C,CALL-1357,Dustbin overflowing onto curb opposite Madhurawada Depot,garbage_overflow,17.795665,83.355660,,2026-12-22T06:36:42Z,true,GT-BG-MADH-GARB,0.38,garbage_overflow,false
+REC-0337,Officer C,CALL-1338,Heavy traffic congestion jamming junction nr Dwarka Nagar Lane,traffic_block,17.727328,83.303953,,2026-12-22T07:21:21Z,true,GT-BG-DWAR-TRAF,0.50,traffic_block,false
+REC-0331,Officer C,CALL-1332,Wide pothole jolting two-wheelers near Jagadamba Junction,pothole,17.712727,83.302475,,2026-12-22T07:27:48Z,true,GT-BG-JAGA-POTH,0.42,pothole,false
+REC-0370,Officer A,CALL-1371,Water pipe leak soaking sidewalk nr Railway Crossing North,pipe_burst,17.736408,83.297139,,2026-12-22T07:51:32Z,true,GT-BG-RAIL-PIPE,0.72,pipe_burst,false
+REC-0390,Officer B,CALL-1391,Dirty wall signage needs repaint near Beach Road Plaza,cosmetic,17.718359,83.330718,,2026-12-22T08:34:01Z,true,GT-BG-BEAC-COSM,0.16,cosmetic,false
+REC-0573,Officer A,CALL-1574,Small road cavity and sinking patch opp Beach Road Plaza,sinking_road,17.716662,83.333410,,2026-12-22T09:29:51Z,true,GT-BG-BEAC-SINK,0.78,sinking_road,false
+REC-0550,Citizen Portal,CALL-1551,Rough cracked tarmac patch outside Harbor Highway Junction,pothole,17.706090,83.288219,,2026-12-22T10:26:20Z,true,GT-BG-HARB-POTH,0.42,pothole,false
+REC-0534,Officer C,CALL-1535,No electricity in houses along east lane nr Bheemili Road Bend,power_cut,17.773218,83.369773,,2026-12-22T11:46:24Z,true,GT-BG-BHEE-POWE,0.55,power_cut,false
+REC-0107,Officer B,CALL-1108,Need help near my area,general,17.737994,83.322890,,2026-12-22T12:12:00Z,true,GT-VAGUE-4,0.25,general,false
+REC-0106,Officer A,CALL-1107,Bad complaint area urgent,general,17.719648,83.311048,,2026-12-22T12:24:00Z,true,GT-VAGUE-3,0.25,general,false
+REC-0133,Officer B,CALL-1134,Storm drain choked and smelling nr Central Bus Station,drainage_block,,,central bus station,2026-12-22T12:28:00Z,true,GT-LM-CENTRA-DRA,0.52,drainage_block,false
+REC-0105,Citizen Portal,CALL-1106,Something wrong on road,general,17.723508,83.308506,,2026-12-22T12:36:00Z,true,GT-VAGUE-2,0.25,general,false
+REC-0132,Officer C,CALL-1133,Street light pole dead opp Main Bakery,streetlight_off,,,main bakery,2026-12-22T12:36:00Z,true,GT-LM-MAIN B-STR,0.35,streetlight_off,false
+REC-0131,Officer C,CALL-1132,Deep pothole forming in middle lane nr Bheemili Road Bend,pothole,,,bheemili road bend,2026-12-22T12:44:00Z,true,GT-LM-BHEEMI-POT,0.44,pothole,false
+REC-0104,Officer B,CALL-1105,Issue here please fix,general,17.735486,83.316234,,2026-12-22T12:48:00Z,true,GT-VAGUE-1,0.25,general,false
+REC-0130,Citizen Portal,CALL-1131,Trash overflowing right outside Pendurthi Chowk,garbage_overflow,,,pendurthi chowk,2026-12-22T12:52:00Z,true,GT-LM-PENDUR-GAR,0.38,garbage_overflow,false
+REC-0103,Officer C,CALL-1104,Problem near my street,general,17.735336,83.319045,,2026-12-22T13:00:00Z,true,GT-VAGUE-0,0.25,general,false
+REC-0129,Officer B,CALL-1130,Storm drain choked and smelling nr Andhra University Gate,drainage_block,,,andhra university gate,2026-12-22T13:00:00Z,true,GT-LM-ANDHRA-DRA,0.52,drainage_block,false
+REC-0128,Officer B,CALL-1129,Street light pole dead opp Kgh Main Gate,streetlight_off,,,kgh main gate,2026-12-22T13:08:00Z,true,GT-LM-KGH MA-STR,0.35,streetlight_off,false
+REC-0098,Officer A,CALL-1099,"Isn't an open manhole, just minor gravel scatter near AU gate",cosmetic,17.732953,83.317935,,2026-12-22T13:10:00Z,true,GT-NEG-6,0.18,cosmetic,true
+REC-0127,Citizen Portal,CALL-1128,Deep pothole forming in middle lane nr Dwarka Nagar Lane,pothole,,,dwarka nagar lane,2026-12-22T13:16:00Z,true,GT-LM-DWARKA-POT,0.44,pothole,false
+REC-0097,Officer A,CALL-1098,"No water leak or sinkhole, just a chipped curb edge at Beach Road Plaza",cosmetic,17.730635,83.317695,,2026-12-22T13:20:00Z,true,GT-NEG-5,0.16,cosmetic,true
+REC-0126,Officer A,CALL-1127,Trash overflowing right outside Seethammadhara Park,garbage_overflow,,,seethammadhara park,2026-12-22T13:24:00Z,true,GT-LM-SEETHA-GAR,0.38,garbage_overflow,false
+REC-0096,Officer A,CALL-1097,"There is never a transformer blast here, only faded paint on zebra crossing",cosmetic,17.728459,83.317698,,2026-12-22T13:30:00Z,true,GT-NEG-4,0.14,cosmetic,true
+REC-0125,Citizen Portal,CALL-1126,Storm drain choked and smelling nr Gajuwaka Industrial Gate,drainage_block,,,gajuwaka industrial gate,2026-12-22T13:32:00Z,true,GT-LM-GAJUWA-DRA,0.52,drainage_block,false
+REC-0095,Officer C,CALL-1096,"Without any gas smell or smoke, just a rusty park bench screw loose",cosmetic,17.726494,83.318132,,2026-12-22T13:40:00Z,true,GT-NEG-3,0.15,cosmetic,true
+REC-0124,Officer A,CALL-1125,Street light pole dead opp Madhurawada Depot,streetlight_off,,,madhurawada depot,2026-12-22T13:40:00Z,true,GT-LM-MADHUR-STR,0.35,streetlight_off,false
+REC-0123,Officer B,CALL-1124,Deep pothole forming in middle lane nr Jagadamba Junction,pothole,,,jagadamba junction,2026-12-22T13:48:00Z,true,GT-LM-JAGADA-POT,0.44,pothole,false
+REC-0094,Officer B,CALL-1095,"Not a live wire, only a harmless cable TV line hanging low near Siripuram",cosmetic,17.724998,83.317803,,2026-12-22T13:50:00Z,true,GT-NEG-2,0.20,cosmetic,true
+REC-0122,Officer C,CALL-1123,Trash overflowing right outside Siripuram Circle,garbage_overflow,,,siripuram circle,2026-12-22T13:56:00Z,true,GT-LM-SIRIPU-GAR,0.38,garbage_overflow,false
+REC-0093,Officer A,CALL-1094,"No fire or gas leak here, just a loose plastic manhole cover rattling",cosmetic,17.722979,83.318206,,2026-12-22T14:00:00Z,true,GT-NEG-1,0.22,cosmetic,true
+REC-0121,Officer B,CALL-1122,Storm drain choked and smelling nr Beach Road Plaza,drainage_block,,,beach road plaza,2026-12-22T14:04:00Z,true,GT-LM-BEACH -DRA,0.52,drainage_block,false
+REC-0460,Officer B,CALL-1461,Sparking overhead cable reported opp Madhurawada Depot,live_wire,17.794512,83.357762,,2026-12-22T14:05:52Z,true,GT-BG-MADH-LIVE,0.90,live_wire,false
+REC-0255,Officer A,CALL-1256,Dirty wall signage needs repaint near Seethammadhara Park,cosmetic,17.737225,83.312703,,2026-12-22T14:09:59Z,true,GT-BG-SEET-COSM,0.16,cosmetic,false
+REC-0120,Citizen Portal,CALL-1121,Street light pole dead opp Mvp Market Circle,streetlight_off,,,mvp market circle,2026-12-22T14:12:00Z,true,GT-LM-MVP MA-STR,0.35,streetlight_off,false
+REC-0566,Officer C,CALL-1567,Uncovered sewer chamber near footpath at Andhra University Gate,open_manhole,17.730473,83.323480,,2026-12-22T14:16:13Z,true,GT-BG-ANDH-OPEN,0.88,open_manhole,false
+REC-0119,Officer C,CALL-1120,Deep pothole forming in middle lane nr Harbor Highway Junction,pothole,,,harbor highway junction,2026-12-22T14:20:00Z,true,GT-LM-HARBOR-POT,0.44,pothole,false
+REC-0118,Officer B,CALL-1119,Trash overflowing right outside Railway Crossing North,garbage_overflow,,,railway crossing north,2026-12-22T14:28:00Z,true,GT-LM-RAILWA-GAR,0.38,garbage_overflow,false
+REC-0117,Officer A,CALL-1118,Storm drain choked and smelling nr St Marys School,drainage_block,,,st marys school,2026-12-22T14:36:00Z,true,GT-LM-ST MAR-DRA,0.52,drainage_block,false
+REC-0321,Citizen Portal,CALL-1322,Broken manhole cover leaving gap open nr Railway Crossing North,open_manhole,17.739505,83.298517,,2026-12-22T14:38:30Z,true,GT-BG-RAIL-OPEN,0.88,open_manhole,false
+REC-0088,Officer C,CALL-1089,Streetlight pole LP-402 completely dead near Seethammadhara Park,streetlight_off,17.738593,83.311157,,2026-12-22T14:42:00Z,true,GT-LP402,0.35,streetlight_off,false
+REC-0092,Officer C,CALL-1093,Streetlight pole LP-412 completely dead near Seethammadhara Park,streetlight_off,17.739393,83.312048,,2026-12-22T14:42:00Z,true,GT-LP412,0.35,streetlight_off,false
+REC-0116,Citizen Portal,CALL-1117,Street light pole dead opp City General Hospital,streetlight_off,,,city general hospital,2026-12-22T14:44:00Z,true,GT-LM-CITY G-STR,0.35,streetlight_off,false
+REC-0087,Officer C,CALL-1088,Streetlight pole LP-402 completely dead near Seethammadhara Park,streetlight_off,17.738350,83.311288,,2026-12-22T14:48:00Z,true,GT-LP402,0.35,streetlight_off,false
+REC-0091,Officer A,CALL-1092,Streetlight pole LP-412 completely dead near Seethammadhara Park,streetlight_off,17.739477,83.312011,,2026-12-22T14:48:00Z,true,GT-LP412,0.35,streetlight_off,false
+REC-0487,Citizen Portal,CALL-1488,Uncovered sewer chamber near footpath at Beach Road Plaza,open_manhole,17.719501,83.333019,,2026-12-22T14:49:59Z,true,GT-BG-BEAC-OPEN,0.88,open_manhole,false
+REC-0115,Officer B,CALL-1116,Deep pothole forming in middle lane nr Central Bus Station,pothole,,,central bus station,2026-12-22T14:52:00Z,true,GT-LM-CENTRA-POT,0.44,pothole,false
+REC-0086,Officer A,CALL-1087,Streetlight pole LP-402 completely dead near Seethammadhara Park,streetlight_off,17.738461,83.311178,,2026-12-22T14:54:00Z,true,GT-LP402,0.35,streetlight_off,true
+REC-0090,Officer A,CALL-1091,Streetlight pole LP-412 completely dead near Seethammadhara Park,streetlight_off,17.739091,83.312060,,2026-12-22T14:54:00Z,true,GT-LP412,0.35,streetlight_off,true
+REC-0085,Officer B,CALL-1086,Streetlight pole LP-402 completely dead near Seethammadhara Park,streetlight_off,17.738321,83.311330,,2026-12-22T15:00:00Z,true,GT-LP402,0.35,streetlight_off,true
+REC-0089,Officer C,CALL-1090,Streetlight pole LP-412 completely dead near Seethammadhara Park,streetlight_off,17.739310,83.312148,,2026-12-22T15:00:00Z,true,GT-LP412,0.35,streetlight_off,true
+REC-0114,Officer B,CALL-1115,Trash overflowing right outside Main Bakery,garbage_overflow,,,main bakery,2026-12-22T15:00:00Z,true,GT-LM-MAIN B-GAR,0.38,garbage_overflow,false
+REC-0544,Officer C,CALL-1545,Loud electric bang and sparks from pole box nr Jagadamba Junction,transformer_blast,17.712235,83.304244,,2026-12-22T15:05:51Z,true,GT-BG-JAGA-TRAN,0.92,transformer_blast,false
+REC-0520,Officer A,CALL-1521,Heavy smoke from elec transformer behind Railway Crossing North,transformer_blast,17.736172,83.299143,,2026-12-22T15:12:43Z,true,GT-BG-RAIL-TRAN,0.92,transformer_blast,false
+REC-0113,Officer B,CALL-1114,Garbage pile on footpath opp Siripuram Circle and gas smell from valve box,waterlogging,17.723260,83.317920,,2026-12-22T15:25:00Z,true,GT-MULTI-5,0.82,waterlogging,false
+REC-0438,Officer C,CALL-1439,Loud electric bang and sparks from pole box nr Harbor Highway Junction,transformer_blast,17.706859,83.288693,,2026-12-22T15:26:41Z,true,GT-BG-HARB-TRAN,0.92,transformer_blast,false
+REC-0335,Officer B,CALL-1336,Sparking overhead cable reported opp Pendurthi Chowk,live_wire,17.812581,83.223168,,2026-12-22T15:30:38Z,true,GT-BG-PEND-LIVE,0.90,live_wire,false
+REC-0112,Citizen Portal,CALL-1113,Deep pothole on Dwarka Nagar road and streetlight off beside park wall,waterlogging,17.727640,83.304908,,2026-12-22T15:32:00Z,true,GT-MULTI-4,0.55,waterlogging,false
+REC-0111,Officer B,CALL-1112,Transformer smoke at Bheemili Road Bend and traffic jam backing up lane,waterlogging,17.772199,83.367846,,2026-12-22T15:39:00Z,true,GT-MULTI-3,0.55,waterlogging,false
+REC-0001,Officer A,CALL-1002,Major water pipe burst gushing near Main Bakery corner,pipe_burst,17.734141,83.318526,,2026-12-22T15:45:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0080,Officer A,CALL-1081,Blocked storm drain smelling awful near Lane 4 Dwarka Nagar,drainage_block,17.727883,83.305327,,2026-12-22T15:45:00Z,true,GT-LANE4,0.55,drainage_block,false
+REC-0084,Officer B,CALL-1085,Blocked storm drain smelling awful near Lane 14 Dwarka Nagar,drainage_block,17.729064,83.306431,,2026-12-22T15:45:00Z,true,GT-LANE14,0.55,drainage_block,false
+REC-0110,Officer A,CALL-1111,Blocked drain overflowing nr AU gate and faded paint on crossing signboard,waterlogging,17.729887,83.321201,,2026-12-22T15:46:00Z,true,GT-MULTI-2,0.55,waterlogging,false
+REC-0466,Citizen Portal,CALL-1467,Broken manhole cover leaving gap open nr Seethammadhara Park,open_manhole,17.736918,83.311751,,2026-12-22T15:46:09Z,true,GT-BG-SEET-OPEN,0.88,open_manhole,false
+REC-0002,Officer B,CALL-1003,"Road is sinking nr Main Bakery, muddy sinkhole forming",pipe_burst,17.734157,83.318886,,2026-12-22T15:47:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0003,Officer A,CALL-1004,Flooded curb outside Main Bakery from broken water main,pipe_burst,17.734159,83.318098,,2026-12-22T15:49:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0079,Citizen Portal,CALL-1080,Dirty sewage spilling across entrance of Lane 4 Dwarka Nagar,drainage_block,17.727567,83.305329,,2026-12-22T15:50:00Z,true,GT-LANE4,0.55,drainage_block,false
+REC-0083,Officer B,CALL-1084,Dirty sewage spilling across entrance of Lane 14 Dwarka Nagar,drainage_block,17.729180,83.306471,,2026-12-22T15:50:00Z,true,GT-LANE14,0.55,drainage_block,false
+REC-0004,Officer B,CALL-1005,Underground supply line ruptured opposite Main Bakery,pipe_burst,17.734334,83.318487,,2026-12-22T15:51:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0005,Officer A,CALL-1006,Heavy water spraying out of cracked pipe by Main Bakery,pipe_burst,17.734111,83.318650,,2026-12-22T15:53:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0109,Officer C,CALL-1110,Heavy waterlogging at Jagadamba Junction and open manhole uncovered near curb,open_manhole,17.711700,83.302249,,2026-12-22T15:53:00Z,true,GT-MULTI-1,0.82,open_manhole,false
+REC-0006,Officer B,CALL-1007,Broken drinking water pipeline flooding Main Bakery rd,pipe_burst,17.734281,83.319027,,2026-12-22T15:55:00Z,true,GT-MB-PIPE,0.88,pipe_burst,true
+REC-0078,Officer C,CALL-1079,Choked sewer drain backing up badly at Lane 4 corner Dwarka Nagar,drainage_block,17.728014,83.305088,,2026-12-22T15:55:00Z,true,GT-LANE4,0.55,drainage_block,true
+REC-0082,Officer B,CALL-1083,Choked sewer drain backing up badly at Lane 14 corner Dwarka Nagar,drainage_block,17.729193,83.306476,,2026-12-22T15:55:00Z,true,GT-LANE14,0.55,drainage_block,true
+REC-0007,Officer A,CALL-1008,Drinking water main leak pooling fast near Main Bakery,pipe_burst,17.734457,83.318645,,2026-12-22T15:57:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0008,Officer B,CALL-1009,Water gusher tearing up pavement at Main Bakery,pipe_burst,17.733946,83.318234,,2026-12-22T15:59:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0077,Officer C,CALL-1078,Open drainage block overflowing outside house in Lane 4 Dwarka Nagar,drainage_block,17.727606,83.305394,,2026-12-22T16:00:00Z,true,GT-LANE4,0.55,drainage_block,true
+REC-0081,Officer C,CALL-1082,Open drainage block overflowing outside house in Lane 14 Dwarka Nagar,drainage_block,17.728826,83.306301,,2026-12-22T16:00:00Z,true,GT-LANE14,0.55,drainage_block,true
+REC-0108,Officer B,CALL-1109,Garbage overflow near Central Bus Station and sparking wire dangling off pole,live_wire,17.723928,83.306354,,2026-12-22T16:00:00Z,true,GT-MULTI-0,0.82,live_wire,false
+REC-0009,Officer A,CALL-1010,Burst water pipe causing muddy sinkhole opp Main Bakery,pipe_burst,17.734283,83.319062,,2026-12-22T16:01:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0010,Officer B,CALL-1011,Sinking road edge right beside Main Bakery water leak,pipe_burst,17.734217,83.318554,,2026-12-22T16:03:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0439,Officer B,CALL-1440,Cooking gas leak smell drifting nr Gajuwaka Industrial Gate,gas_leak,17.685369,83.213889,,2026-12-22T16:03:20Z,true,GT-BG-GAJU-GAS_,0.92,gas_leak,false
+REC-0011,Officer A,CALL-1012,Pipeline rupture soaking entire footpath near Main Bakery,pipe_burst,17.734368,83.318119,,2026-12-22T16:05:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0012,Officer B,CALL-1013,"Huge water main burst, call me at 9876543210 — Main Bakery",pipe_burst,17.734076,83.318804,,2026-12-22T16:07:00Z,true,GT-MB-PIPE,0.88,pipe_burst,false
+REC-0013,Officer A,CALL-1014,Knee deep water standing on road nr Main Bakery bus stop,waterlogging,17.735026,83.318970,,2026-12-22T16:10:00Z,true,GT-MB-FLOOD,0.68,waterlogging,true
+REC-0037,Officer A,CALL-1038,Loud transformer blast with smoke near City General Hospital,transformer_blast,17.716365,83.309115,,2026-12-22T16:10:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,true
+REC-0038,Officer C,CALL-1039,Transformer exploded on pole outside KGH hospital gate,transformer_blast,17.716736,83.309055,,2026-12-22T16:12:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,true
+REC-0014,Officer C,CALL-1015,"Entire street flooded near Main Bakery, ankle deep water",waterlogging,17.734534,83.319263,,2026-12-22T16:13:00Z,true,GT-MB-FLOOD,0.68,waterlogging,true
+REC-0039,Officer C,CALL-1040,Burning transformer showering sparks nr City General Hospital,transformer_blast,17.716831,83.308927,,2026-12-22T16:14:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,true
+REC-0015,Citizen Portal,CALL-1016,Heavy water accumulation blocking entrance to Main Bakery,waterlogging,17.734397,83.318767,,2026-12-22T16:16:00Z,true,GT-MB-FLOOD,0.68,waterlogging,true
+REC-0040,Officer C,CALL-1041,Transformer burst leaking oil opposite hospital emergency gate,transformer_blast,17.716523,83.309327,,2026-12-22T16:16:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,true
+REC-0041,Officer A,CALL-1042,Substation transformer fire behind City General Hospital,transformer_blast,17.717186,83.309128,,2026-12-22T16:18:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,true
+REC-0016,Citizen Portal,CALL-1017,Stagnant waterlogging spilling across lanes at Main Bakery,waterlogging,17.734275,83.318935,,2026-12-22T16:19:00Z,true,GT-MB-FLOOD,0.68,waterlogging,true
+REC-0042,Officer B,CALL-1043,Short circuit blast at transformer by hospital entrance,transformer_blast,17.716969,83.309013,,2026-12-22T16:20:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,false
+REC-0017,Officer C,CALL-1018,Submerged road section 90m east of Main Bakery junction,waterlogging,17.734985,83.319183,,2026-12-22T16:22:00Z,true,GT-MB-FLOOD,0.68,waterlogging,true
+REC-0043,Officer A,CALL-1044,Heavy black smoke from transformer explosion nr hosp gate,transformer_blast,17.717025,83.309537,,2026-12-22T16:22:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,false
+REC-0044,Officer A,CALL-1045,Transformer blew up loudly near City General Hospital,transformer_blast,17.716545,83.309008,,2026-12-22T16:24:00Z,true,GT-HOSP-TRANS,0.95,transformer_blast,false
+REC-0018,Officer A,CALL-1019,Water pooling badly around scooters parked nr Main Bakery,waterlogging,17.734383,83.318847,,2026-12-22T16:25:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0019,Officer A,CALL-1020,Road completely flooded past Main Bakery crosswalk,waterlogging,17.734520,83.318663,,2026-12-22T16:28:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0076,Officer B,CALL-1077,Large deep pothole damaging car tyres on main road curve,pothole,17.812225,83.224731,,2026-12-22T16:28:00Z,true,GT-POT-PEND,0.45,pothole,false
+REC-0384,Citizen Portal,CALL-1385,Faint gas odor reported near corner kitchen valve at Gajuwaka Industrial Gate,gas_leak,17.684909,83.215675,,2026-12-22T16:29:01Z,true,GT-BG-GAJU-GAS_,0.92,gas_leak,false
+REC-0045,Officer C,CALL-1046,Total power cut across ward nr City General Hospital,power_cut,17.717718,83.309590,,2026-12-22T16:30:00Z,true,GT-HOSP-PWR,0.78,power_cut,true
+REC-0020,Citizen Portal,CALL-1021,Standing muddy water turning Main Bakery rd impassable,waterlogging,17.735033,83.318669,,2026-12-22T16:31:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0075,Officer B,CALL-1076,Large deep pothole damaging car tyres on main road curve,pothole,17.812126,83.225227,,2026-12-22T16:32:00Z,true,GT-POT-PEND,0.45,pothole,true
+REC-0046,Officer A,CALL-1047,No electricity in buildings around City General Hospital,power_cut,17.717316,83.310054,,2026-12-22T16:33:00Z,true,GT-HOSP-PWR,0.78,power_cut,true
+REC-0102,Officer A,CALL-1103,"Garbage overflow attracting stray dogs opp MVP Market, contact priya.n@civicmail.org",garbage_overflow,17.744598,83.334993,,2026-12-22T16:33:00Z,true,GT-MVP-GARB,0.42,garbage_overflow,false
+REC-0021,Officer C,CALL-1022,Deep waterlogging after leak near Main Bakery side lane,waterlogging,17.734681,83.319457,,2026-12-22T16:34:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0025,Officer B,CALL-1026,"Complete traffic block outside Main Bakery, cars stranded",traffic_block,17.735386,83.319673,,2026-12-22T16:35:00Z,true,GT-MB-TRAF,0.60,traffic_block,true
+REC-0047,Officer A,CALL-1048,Blackout hit the entire block opp hospital main gate,power_cut,17.717596,83.309985,,2026-12-22T16:36:00Z,true,GT-HOSP-PWR,0.78,power_cut,true
+REC-0073,Officer A,CALL-1074,Large deep pothole damaging car tyres on main road curve,pothole,17.685541,83.214618,,2026-12-22T16:36:00Z,true,GT-POT-GAJU,0.45,pothole,false
+REC-0074,Officer B,CALL-1075,Large deep pothole damaging car tyres on main road curve,pothole,17.812339,83.224930,,2026-12-22T16:36:00Z,true,GT-POT-PEND,0.45,pothole,true
+REC-0022,Officer C,CALL-1023,Street submerged curb to curb opposite Main Bakery,waterlogging,17.734904,83.319314,,2026-12-22T16:37:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0026,Officer A,CALL-1027,Bumper to bumper gridlock near Main Bakery signal,traffic_block,17.734986,83.318834,,2026-12-22T16:38:00Z,true,GT-MB-TRAF,0.60,traffic_block,true
+REC-0048,Officer B,CALL-1049,Current gone for 25 minutes near City General Hospital,power_cut,17.717657,83.309748,,2026-12-22T16:39:00Z,true,GT-HOSP-PWR,0.78,power_cut,true
+REC-0023,Officer A,CALL-1024,Waterlogged stretch slowing buses outside Main Bakery,waterlogging,17.734628,83.318641,,2026-12-22T16:40:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0072,Officer A,CALL-1073,Large deep pothole damaging car tyres on main road curve,pothole,17.685319,83.214174,,2026-12-22T16:40:00Z,true,GT-POT-GAJU,0.45,pothole,true
+REC-0027,Officer C,CALL-1028,Traffic jam extending 400m from Main Bakery turn,traffic_block,17.735214,83.319459,,2026-12-22T16:41:00Z,true,GT-MB-TRAF,0.60,traffic_block,true
+REC-0049,Officer B,CALL-1050,"Feeder tripped, electricity down outside KGH hospital",power_cut,17.717536,83.310058,,2026-12-22T16:42:00Z,true,GT-HOSP-PWR,0.78,power_cut,false
+REC-0101,Officer C,CALL-1102,"Uncollected waste heap piling up by MVP Market Circle, reach 9123456789",garbage_overflow,17.744893,83.335324,,2026-12-22T16:42:00Z,true,GT-MVP-GARB,0.42,garbage_overflow,false
+REC-0024,Officer B,CALL-1025,Deep standing water outside Main Bakery bakery row,waterlogging,17.734592,83.318914,,2026-12-22T16:43:00Z,true,GT-MB-FLOOD,0.68,waterlogging,false
+REC-0531,Officer C,CALL-1532,Low dangling electric wire swaying near tree at Pendurthi Chowk,live_wire,17.812543,83.224831,,2026-12-22T16:43:38Z,true,GT-BG-PEND-LIVE,0.90,live_wire,false
+REC-0028,Officer C,CALL-1029,Commuters stuck at complete standstill near Main Bakery,traffic_block,17.735078,83.319442,,2026-12-22T16:44:00Z,true,GT-MB-TRAF,0.60,traffic_block,true
+REC-0070,Citizen Portal,CALL-1071,Large deep pothole damaging car tyres on main road curve,pothole,17.795598,83.356125,,2026-12-22T16:44:00Z,true,GT-POT-MADHU,0.45,pothole,false
+REC-0071,Citizen Portal,CALL-1072,Large deep pothole damaging car tyres on main road curve,pothole,17.685200,83.214862,,2026-12-22T16:44:00Z,true,GT-POT-GAJU,0.45,pothole,true
+REC-0050,Citizen Portal,CALL-1051,Power outage affecting clinics near City General Hospital,power_cut,17.717256,83.310282,,2026-12-22T16:45:00Z,true,GT-HOSP-PWR,0.78,power_cut,false
+REC-0029,Citizen Portal,CALL-1030,Lane blocked by stalled vehicles at Main Bakery junction,traffic_block,17.735296,83.319771,,2026-12-22T16:47:00Z,true,GT-MB-TRAF,0.60,traffic_block,true
+REC-0051,Officer B,CALL-1052,Zero pwr supply on ambulance lane nr hospital,power_cut,17.717764,83.309689,,2026-12-22T16:48:00Z,true,GT-HOSP-PWR,0.78,power_cut,false
+REC-0069,Citizen Portal,CALL-1070,Large deep pothole damaging car tyres on main road curve,pothole,17.795501,83.356165,,2026-12-22T16:48:00Z,true,GT-POT-MADHU,0.45,pothole,true
+REC-0030,Officer C,CALL-1031,"Choked intersection nr Main Bakery, zero vehicle movement",traffic_block,17.735336,83.319529,,2026-12-22T16:50:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0306,Officer B,CALL-1307,Broken manhole cover leaving gap open nr Madhurawada Depot,open_manhole,17.794727,83.357484,,2026-12-22T16:50:32Z,true,GT-BG-MADH-OPEN,0.88,open_manhole,false
+REC-0052,Officer C,CALL-1053,Whole street without electricity beside City General Hospital,power_cut,17.717228,83.309481,,2026-12-22T16:51:00Z,true,GT-HOSP-PWR,0.78,power_cut,false
+REC-0100,Officer C,CALL-1101,"Trash dumpster overflowing nr MVP Market, email ravi.kumar@example.com for photo",garbage_overflow,17.744756,83.335327,,2026-12-22T16:51:00Z,true,GT-MVP-GARB,0.42,garbage_overflow,true
+REC-0053,Officer A,CALL-1054,All streetlights off along dark road nr City General Hospital,streetlight_off,17.716041,83.310154,,2026-12-22T16:52:00Z,true,GT-HOSP-SL,0.48,streetlight_off,true
+REC-0067,Officer A,CALL-1068,Large deep pothole damaging car tyres on main road curve,pothole,17.718335,83.332468,,2026-12-22T16:52:00Z,true,GT-POT-BEACH,0.45,pothole,false
+REC-0068,Officer A,CALL-1069,Large deep pothole damaging car tyres on main road curve,pothole,17.795785,83.356120,,2026-12-22T16:52:00Z,true,GT-POT-MADHU,0.45,pothole,true
+REC-0031,Citizen Portal,CALL-1032,Heavy trf jam piling up opp Main Bakery,traffic_block,17.735193,83.318949,,2026-12-22T16:53:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0054,Officer A,CALL-1055,Street lights not working outside hospital ambulance entry,streetlight_off,17.716402,83.310143,,2026-12-22T16:55:00Z,true,GT-HOSP-SL,0.48,streetlight_off,true
+REC-0032,Officer B,CALL-1033,Route jammed with honking buses outside Main Bakery,traffic_block,17.734823,83.319817,,2026-12-22T16:56:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0066,Officer A,CALL-1067,Large deep pothole damaging car tyres on main road curve,pothole,17.718217,83.332986,,2026-12-22T16:56:00Z,true,GT-POT-BEACH,0.45,pothole,true
+REC-0055,Officer B,CALL-1056,"Pitch black road beside City General Hospital, poles dead",streetlight_off,17.716180,83.309857,,2026-12-22T16:58:00Z,true,GT-HOSP-SL,0.48,streetlight_off,true
+REC-0033,Officer A,CALL-1034,"Traffic snarled badly near Main Bakery, ambulance delayed",traffic_block,17.735024,83.319339,,2026-12-22T16:59:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0065,Citizen Portal,CALL-1066,Large deep pothole damaging car tyres on main road curve,pothole,17.718693,83.332942,,2026-12-22T17:00:00Z,true,GT-POT-BEACH,0.45,pothole,true
+REC-0099,Officer B,CALL-1100,"Overflowing garbage bin rotting outside MVP Market Circle, call me at +91 98480 12345",garbage_overflow,17.745068,83.334766,,2026-12-22T17:00:00Z,true,GT-MVP-GARB,0.42,garbage_overflow,true
+REC-0056,Officer A,CALL-1057,Lamp post lights out along hospital pharmacy stretch,streetlight_off,17.716853,83.310022,,2026-12-22T17:01:00Z,true,GT-HOSP-SL,0.48,streetlight_off,true
+REC-0034,Officer B,CALL-1035,Road blocked both ways near Main Bakery stretch,traffic_block,17.735347,83.319166,,2026-12-22T17:02:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0057,Officer C,CALL-1058,Entire row of street light bulbs dead near hospital gate,streetlight_off,17.716468,83.310534,,2026-12-22T17:04:00Z,true,GT-HOSP-SL,0.48,streetlight_off,false
+REC-0035,Officer A,CALL-1036,Cars stranded in gridlock around Main Bakery circle,traffic_block,17.735299,83.318966,,2026-12-22T17:05:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0058,Citizen Portal,CALL-1059,"Dark lane near City General Hospital, zero pole lighting",streetlight_off,17.716637,83.310119,,2026-12-22T17:07:00Z,true,GT-HOSP-SL,0.48,streetlight_off,false
+REC-0036,Citizen Portal,CALL-1037,Severe traffic block building up by Main Bakery corner,traffic_block,17.734862,83.319663,,2026-12-22T17:08:00Z,true,GT-MB-TRAF,0.60,traffic_block,false
+REC-0059,Citizen Portal,CALL-1060,Pole light out after surge opposite KGH hospital,streetlight_off,17.716444,83.310201,,2026-12-22T17:10:00Z,true,GT-HOSP-SL,0.48,streetlight_off,false
+REC-0060,Citizen Portal,CALL-1061,Streetlight outage making hospital crossing unsafe,streetlight_off,17.716416,83.310389,,2026-12-22T17:13:00Z,true,GT-HOSP-SL,0.48,streetlight_off,false
+REC-0064,Officer A,CALL-1065,Open manhole uncovered on dark turn at Harbor Highway Junction,open_manhole,17.705500,83.289500,,2026-12-22T17:15:00Z,true,GT-HWY-MANHOLE,0.91,open_manhole,true
+REC-0422,Officer B,CALL-1423,Loud electric bang and sparks from pole box nr Kgh Main Gate,transformer_blast,17.713540,83.306649,,2026-12-22T17:17:25Z,true,GT-BG-KGH -TRAN,0.92,transformer_blast,false
+REC-0277,Officer C,CALL-1278,Loud electric bang and sparks from pole box nr Railway Crossing North,transformer_blast,17.736117,83.297123,,2026-12-22T17:20:07Z,true,GT-BG-RAIL-TRAN,0.92,transformer_blast,false
+REC-0061,Officer A,CALL-1062,"Sparking live wire dangling outside St Marys School gate, kids walking",live_wire,17.741100,83.324400,,2026-12-22T17:25:00Z,true,GT-SCH-WIRE,0.96,live_wire,true
+REC-0062,Officer B,CALL-1063,Exposed sparking electric cable fallen near St Marys School wall,live_wire,17.741200,83.324600,,2026-12-22T17:32:00Z,true,GT-SCH-WIRE,0.96,live_wire,true
+REC-0063,Officer B,CALL-1064,Strong gas leak smell hissing beside Railway Crossing North booth,gas_leak,17.737600,83.298100,,2026-12-22T17:38:00Z,true,GT-RLY-GAS,0.97,gas_leak,true
+REC-0549,Citizen Portal,CALL-1550,Loud electric bang and sparks from pole box nr Railway Crossing North,transformer_blast,17.739124,83.296842,,2026-12-22T17:38:15Z,true,GT-BG-RAIL-TRAN,0.92,transformer_blast,false

@@ -1,0 +1,635 @@
+complaint_id,text,category,lat,lon,created_at,incident_id,area,ward,district
+C0001,"Street lights near the metro station on Sarjapur Road are not working for 3 days, it is pitch dark. Kindly take action.",streetlight,13.008925,77.545669,2026-12-05T17:00,INC0001,Sarjapur Road,W06,Bengaluru Urban
+C0002,"Street lights near the metro station on Sarjapur Road are not working for 9 days, it is pitch dark.",streetlight,13.008839,77.546152,2026-12-01T14:00,INC0001,Sarjapur Road,W06,Bengaluru Urban
+C0003,"Street lights near the metro station on Sarjapur Road are not working for 3 days, it is pitch dark.",streetlight,13.00991,77.546018,2026-12-04T09:00,INC0001,Sarjapur Road,W06,Bengaluru Urban
+C0004,Streetlight near Sarjapur Road junction is flickering and then goes off completely.,streetlight,13.010398,77.546312,2026-12-03T07:00,INC0001,Sarjapur Road,W06,Bengaluru Urban
+C0005,Huge pothole on Whitefield Main Road near the school gate. Two-wheelers are skidding every morning.,pothole,12.98528,77.595053,2026-12-05T01:00,INC0002,Whitefield Main Road,W08,Bengaluru Urban
+C0006,"Deep pothole right in front of the school gate, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.987007,77.594858,2026-12-02T20:00,INC0002,Whitefield Main Road,W08,Bengaluru Urban
+C0007,"Deep pothole right in front of the school gate, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.985407,77.59547,2026-12-03T13:00,INC0002,Whitefield Main Road,W08,Bengaluru Urban
+C0008,"Deep pothole right in front of the school gate, Whitefield Main Road. My scooter tyre burst yesterday. It is very dangerous for children and old people.",pothole,12.987008,77.593611,2026-12-05T00:00,INC0002,Whitefield Main Road,W08,Bengaluru Urban
+C0009,Huge pile of rubbish at Jayanagar 4th Block near the bank. Mosquitoes are breeding there.,garbage,13.01263,77.648505,2026-12-03T17:00,INC0003,Jayanagar 4th Block,W09,Bengaluru Urban
+C0010,"Garbage is not collected near the bank on Jayanagar 4th Block for 24 days, terrible smell.",garbage,13.010964,77.647847,2026-12-02T05:00,INC0003,Jayanagar 4th Block,W09,Bengaluru Urban
+C0011,Huge pile of rubbish at Jayanagar 4th Block near the bank. Mosquitoes are breeding there. This is the third time I am complaining.,garbage,13.011639,77.647635,2026-12-05T23:00,INC0003,Jayanagar 4th Block,W09,Bengaluru Urban
+C0012,"Sewage water is flowing near the bakery for 24 days, unbearable smell.",drainage,13.018759,77.634287,2026-12-02T03:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0013,"Manhole cover is missing near the bakery, open drain is dangerous for children. Nobody is responding to this.",drainage,13.018599,77.631961,2026-12-02T20:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0014,"Manhole cover is missing near the bakery, open drain is dangerous for children.",drainage,13.017805,77.634273,2026-12-05T00:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0015,"Manhole cover is missing near the bakery, open drain is dangerous for children.",drainage,13.01873,77.633807,2026-12-03T10:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0016,"Sewage water is flowing near the bakery for 14 days, unbearable smell.",drainage,13.017307,77.631985,2026-12-02T10:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0017,"Sewage watter is flowing near the bakery for 7 days, unbearable smell. It is very dangerous for children and old people.",drainage,13.016107,77.631867,2026-12-01T20:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0018,"Sewage water is flowing near the bakery for 21 days, unbearable smell. Nobody is responding to this.",drainage,13.016552,77.63217,2026-12-03T04:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0019,"Sewage water is flowing near the bakery for 17 days, unbearable smell. Kindly take action.",drainage,13.017504,77.632865,2026-12-01T18:00,INC0004,Indiranagar 12th Main,W12,Bengaluru Urban
+C0020,Pipeline burst on Whitefield Main Road by the hospital entrance. Please send someone before the road caves in.,water_leak,13.011837,77.553367,2026-12-04T18:00,INC0005,Whitefield Main Road,W08,Bengaluru Urban
+C0021,"No power to the signal at Whitefield Main Road junction, nobody is managing the traffic. Nobody is responding to this.",signal,12.956559,77.555365,2026-12-02T13:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0022,"Signal timing near the water tank is wrong, only ten seconds green and huge jam.",signal,12.957073,77.555515,2026-12-03T20:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0023,"No power to the signal at Whitefield Main Road junction, nobody is managing the traffic.",signal,12.955446,77.555956,2026-12-03T04:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0024,"No power to the signal at Whitefield Main Road junction, nobody is managing the traffic. Nobody is responding to this.",signal,12.955117,77.554593,2026-12-06T03:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0025,"Signal timing near the water tank is wrong, only ten seconds green and huge jam.",signal,12.956033,77.555649,2026-12-01T23:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0026,"No power to the signal at Whitefield Main Road junction, nobody is managing the traffic.",signal,12.956771,77.554447,2026-12-04T17:00,INC0006,Whitefield Main Road,W08,Bengaluru Urban
+C0027,Three street lights are off near the college gate. Please repair them. It is very dangerous for children and old people.,streetlight,12.960686,77.647154,2026-12-05T17:00,INC0007,Basavanagudi Circle,W04,Bengaluru Urban
+C0028,Streetlight near Basavanagudi Circle junction is flickering and then goes off completely.,streetlight,12.959911,77.64678,2026-12-05T14:00,INC0007,Basavanagudi Circle,W04,Bengaluru Urban
+C0029,Three street lights are off near the college gate. Please repair them.,streetlight,12.961226,77.6473,2026-12-05T23:00,INC0007,Basavanagudi Circle,W04,Bengaluru Urban
+C0030,Three street lights are off near the college gate. Please repair them. This is the third time I am complaining.,streetlight,12.960557,77.647694,2026-12-04T05:00,INC0007,Basavanagudi Circle,W04,Bengaluru Urban
+C0031,Streetlight near Basavanagudi Circle junction is flickering and then goes off completely. This is the third time I am complaining.,streetlight,12.960254,77.649161,2026-12-04T02:00,INC0007,Basavanagudi Circle,W04,Bengaluru Urban
+C0032,Someone is dumping waste near the park and it is piling up on the footpath. Nobody is responding to this.,garbage,12.974341,77.53752,2026-12-04T07:00,INC0008,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0033,Someone is dumping waste near the park and it is piling up on the footpath.,garbage,12.974368,77.537674,2026-12-06T01:00,INC0008,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0034,Someone is dumping waste near the park and it is piling up on the footpath. Please look into it urgently.,garbage,12.974444,77.53703,2026-12-05T09:00,INC0008,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0035,"Tree uprooted near the bakery after the storm, blocking the footpath.",tree_fall,13.028426,77.606579,2026-12-04T02:00,INC0009,Old Airport Road,W02,Bengaluru Urban
+C0036,"Tree uprooted near the bakery after the storm, blocking the footpath.",tree_fall,13.028246,77.607086,2026-12-03T10:00,INC0009,Old Airport Road,W02,Bengaluru Urban
+C0037,Someone is dumping waste near the apartment block and it is piling up on the footpath.,garbage,12.919634,77.613848,2026-12-03T19:00,INC0010,MG Road,W11,Bengaluru Urban
+C0038,Someone is dumping waste near the apartment block and it is piling up on the footpath.,garbage,12.920336,77.616406,2026-12-05T18:00,INC0010,MG Road,W11,Bengaluru Urban
+C0039,Someone is dumping waste near the apartment block and it is piling up on the footpath.,garbage,12.920086,77.6147,2026-12-03T05:00,INC0010,MG Road,W11,Bengaluru Urban
+C0040,Huge pile of rubbish at MG Road near the apartment block. Mosquitoes are breeding there.,garbage,12.920537,77.614758,2026-12-01T10:00,INC0010,MG Road,W11,Bengaluru Urban
+C0041,Huge pile of rubbish at MG Road near the apartment block. Mosquitoes are breeding there.,garbage,12.921757,77.613775,2026-12-06T05:00,INC0010,MG Road,W11,Bengaluru Urban
+C0042,Someone is dumping waste near the apartment block and it is piling up on the footpath. This is the third time I am complaining.,garbage,12.921592,77.613981,2026-12-05T08:00,INC0010,MG Road,W11,Bengaluru Urban
+C0043,Road near the watter tank on Old Airport Road is badly damaged. Water collects inside and it is dangerous at night. This is the third time I am complaining.,pothole,12.960878,77.598768,2026-12-01T17:00,INC0011,Old Airport Road,W02,Bengaluru Urban
+C0044,Road near the water tank on Old Airport Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.959065,77.600061,2026-12-01T16:00,INC0011,Old Airport Road,W02,Bengaluru Urban
+C0045,Road near the water tank on Old Airport Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.960473,77.600272,2026-12-02T18:00,INC0011,Old Airport Road,W02,Bengaluru Urban
+C0046,The road surface at Old Airport Road near the water tank has broken up completely after the rain.,pothole,12.959142,77.597976,2026-12-01T14:00,INC0011,Old Airport Road,W02,Bengaluru Urban
+C0047,"Broken watter main at Hebbal Flyover near the vegetable market, drinking watter is being wasted for 27 days. This is the third time I am complaining.",water_leak,12.944951,77.594628,2026-12-02T08:00,INC0012,Hebbal Flyover,W08,Bengaluru Urban
+C0048,"Manhole cover is missing near the bakery, open drain is dangerous for children. Nobody is responding to this.",drainage,12.991378,77.600729,2026-12-04T17:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0049,"Drain is blocked near the bakery on Outer Ring Road, sewage is overflowing on the road.",drainage,12.991392,77.598652,2026-12-04T16:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0050,"Manhole cover is missing near the bakery, open drain is dangerous for children. Please look into it urgently.",drainage,12.990024,77.600127,2026-12-02T20:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0051,"Drain is blocked near the bakery on Outer Ring Road, sewage is overflowing on the road. Kindly take action.",drainage,12.989688,77.59862,2026-12-03T06:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0052,"Manhole cover is missing near the bakery, open drain is dangerous for children. Please look into it urgently.",drainage,12.98981,77.599679,2026-12-01T08:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0053,"Manhole cover is missing near the bakery, open drain is dangerous for children. This is the third time I am complaining.",drainage,12.989484,77.600123,2026-12-01T08:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0054,"Drain is blocked near the bakery on Outer Ring Road, sewage is overflowing on the road.",drainage,12.990642,77.599791,2026-12-02T22:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0055,"Manhole cover is missing near the bakery, open drain is dangerous for children. It is very dangerous for children and old people.",drainage,12.991441,77.599075,2026-12-06T02:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0056,"Manhole cover is missing near the bakery, open drain is dangerous for children. Kindly take action.",drainage,12.991054,77.600538,2026-12-01T13:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0057,"Manhole cover is missing near the bakery, open drain is dangerous for children.",drainage,12.991611,77.600867,2026-12-04T08:00,INC0013,Outer Ring Road,W04,Bengaluru Urban
+C0058,"The signal near the bus stop is stuck on red for 14 days, long queues.",signal,12.915723,77.55095,2026-12-04T23:00,INC0014,Koramangala 5th Block,W07,Bengaluru Urban
+C0059,"The signal near the bus stop is stuck on red for 17 days, long queues. Kindly take action.",signal,12.916084,77.55058,2026-12-04T04:00,INC0014,Koramangala 5th Block,W07,Bengaluru Urban
+C0060,"The signal near the bus stop is stuck on red for 23 days, long queues.",signal,12.915261,77.551499,2026-12-05T20:00,INC0014,Koramangala 5th Block,W07,Bengaluru Urban
+C0061,Streetlight near Whitefield Main Road junction is flickering and then goes off completely.,streetlight,13.00118,77.652039,2026-12-04T18:00,INC0015,Whitefield Main Road,W08,Bengaluru Urban
+C0062,The lamp post at Whitefield Main Road near the signal is dead. Women are scared to walk there after 8pm.,streetlight,13.000834,77.652267,2026-12-04T15:00,INC0015,Whitefield Main Road,W08,Bengaluru Urban
+C0063,The lamp post at Whitefield Main Road near the signal is dead. Women are scared to walk there after 8pm.,streetlight,13.001797,77.650487,2026-12-02T11:00,INC0015,Whitefield Main Road,W08,Bengaluru Urban
+C0064,"No footpath near the college gate, pedestrians are forced onto the main road.",footpath,12.96606,77.626537,2026-12-05T16:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0065,The pavement at Hosur Road near the college gate is dug up and not restored for 10 days.,footpath,12.968799,77.625384,2026-12-01T19:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0066,"No footpath near the college gate, pedestrians are forced onto the main road.",footpath,12.966406,77.627621,2026-12-04T01:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0067,The pavement at Hosur Road near the college gate is dug up and not restored for 30 days. This is the third time I am complaining.,footpath,12.968701,77.626619,2026-12-01T11:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0068,"No footpath near the college gate, pedestrians are forced onto the main road.",footpath,12.967224,77.627342,2026-12-03T13:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0069,The pavement at Hosur Road near the college gate is dug up and not restored for 14 days. This is the third time I am complaining.,footpath,12.96826,77.627678,2026-12-01T23:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0070,"No footpath near the college gate, pedestrians are forced onto the main road. This is the third time I am complaining.",footpath,12.966203,77.626331,2026-12-05T23:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0071,"No footpath near the college gate, pedestrians are forced onto the main road.",footpath,12.96857,77.626002,2026-12-01T14:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0072,The pavement at Hosur Road near the college gate is dug up and not restored for 22 days.,footpath,12.966805,77.626693,2026-12-02T08:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0073,The pavement at Hosur Road near the college gate is dug up and not restored for 27 days.,footpath,12.968444,77.627053,2026-12-06T04:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0074,"No footpath near the college gate, pedestrians are forced onto the main road. Kindly take action.",footpath,12.968266,77.627094,2026-12-02T20:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0075,The pavement at Hosur Road near the college gate is dug up and not restored for 3 days.,footpath,12.96652,77.626405,2026-12-02T20:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0076,The pavement at Hosur Road near the college gate is dug up and not restored for 10 days.,footpath,12.966788,77.627128,2026-12-02T22:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0077,The pavement at Hosur Road near the college gate is dug up and not restored for 19 days.,footpath,12.967937,77.625386,2026-12-04T00:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0078,The pavement at Hosur Road near the college gate is dug up and not restored for 19 days. This is the third time I am complaining.,footpath,12.967358,77.625579,2026-12-02T08:00,INC0016,Hosur Road,W10,Bengaluru Urban
+C0079,"Water flowing on the road near the hospital entrance for 30 days, nobody has come to check. Kindly take action.",water_leak,12.950652,77.577927,2026-12-02T18:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0080,Water is leaking continuously from a pipe near the hospital entrance on Sarjapur Road. This is the third time I am complaining.,water_leak,12.949495,77.579357,2026-12-04T03:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0081,"Water flowing on the road near the hospital entrance for 4 days, nobody has come to check. Nobody is responding to this.",water_leak,12.950352,77.578592,2026-12-02T23:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0082,"Water flowing on the road near the hospital entrance for 6 days, nobody has come to check. Kindly take action.",water_leak,12.949884,77.577516,2026-12-06T07:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0083,Water is leaking continuously from a pipe near the hospital entrance on Sarjapur Road. Please look into it urgently.,water_leak,12.948871,77.580212,2026-12-01T21:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0084,Water is leaking continuously from a pipe near the hospital entrance on Sarjapur Road.,water_leak,12.950761,77.577994,2026-12-06T05:00,INC0017,Sarjapur Road,W06,Bengaluru Urban
+C0085,"There is a big hole in the road at Whitefield Main Road close to the vegetable market, it has been there for 4 days. It is very dangerous for children and old people.",pothole,12.974273,77.587963,2026-12-01T08:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0086,"There is a big hole in the road at Whitefield Main Road close to the vegetable market, it has been there for 19 days. Kindly take action.",pothole,12.974439,77.58811,2026-12-02T15:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0087,Road near the vegetable market on Whitefield Main Road is badly damaged. Water collects inside and it is dangerous at night. Nobody is responding to this.,pothole,12.974726,77.587541,2026-12-01T15:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0088,"There is a big hole in the road at Whitefield Main Road close to the vegetable market, it has been there for 8 days.",pothole,12.97475,77.586363,2026-12-04T21:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0089,Road near the vegetable market on Whitefield Main Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.975645,77.586679,2026-12-03T10:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0090,"There is a big hole in the road at Whitefield Main Road close to the vegetable market, it has been there for 2 days.",pothole,12.975005,77.586207,2026-12-02T09:00,INC0018,Whitefield Main Road,W08,Bengaluru Urban
+C0091,Three street lights are off near the petrol bunk. Please repair them. Nobody is responding to this.,streetlight,12.939404,77.624526,2026-12-04T12:00,INC0019,Yelahanka Main Road,W09,Bengaluru Urban
+C0092,The lamp post at Yelahanka Main Road near the petrol bunk is dead. Women are scared to walk there after 8pm. Please look into it urgently.,streetlight,12.937099,77.624512,2026-12-01T15:00,INC0019,Yelahanka Main Road,W09,Bengaluru Urban
+C0093,There is a leak near the college gate and the whole road is flooded with clean water.,water_leak,13.029899,77.646885,2026-12-03T08:00,INC0020,Jayanagar 4th Block,W09,Bengaluru Urban
+C0094,Water is leaking continuously from a pipe near the college gate on Jayanagar 4th Block.,water_leak,13.030038,77.645134,2026-12-03T13:00,INC0020,Jayanagar 4th Block,W09,Bengaluru Urban
+C0095,"Tree uprooted near the park after the storm, blocking the footpath. Kindly take action.",tree_fall,12.95452,77.633028,2026-12-03T01:00,INC0021,MG Road,W11,Bengaluru Urban
+C0096,"Tree uprooted near the park after the storm, blocking the footpath.",tree_fall,12.954128,77.634124,2026-12-05T10:00,INC0021,MG Road,W11,Bengaluru Urban
+C0097,"Tree uprooted near the park after the storm, blocking the footpath.",tree_fall,12.955306,77.631875,2026-12-02T08:00,INC0021,MG Road,W11,Bengaluru Urban
+C0098,"A big branch is hanging over MG Road near the park, it may fall any time.",tree_fall,12.9539,77.63455,2026-12-01T13:00,INC0021,MG Road,W11,Bengaluru Urban
+C0099,"Tree uprooted near the park after the storm, blocking the footpath.",tree_fall,12.953722,77.6317,2026-12-05T08:00,INC0021,MG Road,W11,Bengaluru Urban
+C0100,"A big branch is hanging over MG Road near the park, it may fall any time.",tree_fall,12.955042,77.633086,2026-12-05T11:00,INC0021,MG Road,W11,Bengaluru Urban
+C0101,"Tree uprooted near the park after the storm, blocking the footpath. Kindly take action.",tree_fall,12.953294,77.633178,2026-12-01T09:00,INC0021,MG Road,W11,Bengaluru Urban
+C0102,"Tree uprooted near the park after the storm, blocking the footpath.",tree_fall,12.953604,77.634273,2026-12-03T18:00,INC0021,MG Road,W11,Bengaluru Urban
+C0103,"Garbage is not collected near the bank on Basavanagudi Circle for 17 days, terrible smell.",garbage,12.960043,77.554943,2026-12-01T17:00,INC0022,Basavanagudi Circle,W04,Bengaluru Urban
+C0104,Someone is dumping waste near the bank and it is piling up on the footpath. Please look into it urgently.,garbage,12.960068,77.555209,2026-12-02T06:00,INC0022,Basavanagudi Circle,W04,Bengaluru Urban
+C0105,"Garbage is not collected near the bank on Basavanagudi Circle for 6 days, terrible smell.",garbage,12.959125,77.554536,2026-12-05T20:00,INC0022,Basavanagudi Circle,W04,Bengaluru Urban
+C0106,"The signal near the school gate is stuck on red for 8 days, long queues.",signal,12.944334,77.566064,2026-12-06T04:00,INC0023,Koramangala 5th Block,W07,Bengaluru Urban
+C0107,"Signal timing near the school gate is wrong, only ten seconds green and huge jam. This is the third time I am complaining.",signal,12.94515,77.565914,2026-12-05T15:00,INC0023,Koramangala 5th Block,W07,Bengaluru Urban
+C0108,The road surface at Jayanagar 4th Block near the bus stop has broken up completely after the rain.,pothole,12.967223,77.633194,2026-12-05T17:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0109,Huge pothole on Jayanagar 4th Block near the bus stop. Two-wheelers are skidding every morning.,pothole,12.968419,77.632172,2026-12-05T11:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0110,Huge pothole on Jayanagar 4th Block near the bus stop. Two-wheelers are skidding every morning.,pothole,12.968121,77.631505,2026-12-03T03:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0111,Huge pothole on Jayanagar 4th Block near the bus stop. Two-wheelers are skidding every morning. This is the third time I am complaining.,pothole,12.969268,77.634134,2026-12-05T16:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0112,Huge pothole on Jayanagar 4th Block near the bus stop. Two-wheelers are skidding every morning. This is the third time I am complaining.,pothole,12.968008,77.632003,2026-12-05T13:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0113,The road surface at Jayanagar 4th Block near the bus stop has broken up completely after the rain.,pothole,12.969459,77.633384,2026-12-02T03:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0114,Huge pothole on Jayanagar 4th Block near the bus stop. Two-wheelers are skidding every morning. This is the third time I am complaining.,pothole,12.967921,77.632315,2026-12-01T14:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0115,The road surface at Jayanagar 4th Block near the bus stop has broken up completely after the rain.,pothole,12.968321,77.633985,2026-12-05T14:00,INC0024,Jayanagar 4th Block,W09,Bengaluru Urban
+C0116,Huge pile of rubbish at Outer Ring Road near the metro station. Mosquitoes are breeding there. It is very dangerous for children and old people.,garbage,13.024521,77.585687,2026-12-01T09:00,INC0025,Outer Ring Road,W04,Bengaluru Urban
+C0117,Please fix the crater on Sarjapur Road near the apartment block. Cars are swerving into the next lane. Nobody is responding to this.,pothole,12.98162,77.644694,2026-12-03T22:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0118,Please fix the crater on Sarjapur Road near the apartment block. Cars are swerving into the next lane. Please look into it urgently.,pothole,12.980292,77.644527,2026-12-06T06:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0119,Huge pothole on Sarjapur Road near the apartment block. Two-wheelers are skidding every morning.,pothole,12.981317,77.644848,2026-12-05T12:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0120,Please fix the crater on Sarjapur Road near the apartment block. Cars are swerving into the next lane.,pothole,12.981331,77.644916,2026-12-02T11:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0121,Please fix the crater on Sarjapur Road near the apartment block. Cars are swerving into the next lane.,pothole,12.979921,77.644816,2026-12-05T04:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0122,Please fix the crater on Sarjapur Road near the apartment block. Cars are swerving into the next lane.,pothole,12.980861,77.646371,2026-12-03T01:00,INC0026,Sarjapur Road,W06,Bengaluru Urban
+C0123,Road near the bakery on Malleshwaram 8th Cross is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.98852,77.570096,2026-12-03T22:00,INC0027,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0124,Road near the bakery on Malleshwaram 8th Cross is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.99044,77.572595,2026-12-05T15:00,INC0027,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0125,The storm drain at MG Road near the school gate is choked with silt and the rod floods.,drainage,12.963972,77.546438,2026-12-04T01:00,INC0028,MG Road,W11,Bengaluru Urban
+C0126,The storm drain at MG Road near the school gate is choked with silt and the road floods.,drainage,12.96373,77.546458,2026-12-01T11:00,INC0028,MG Road,W11,Bengaluru Urban
+C0127,The storm drain at MG Road near the school gate is choked with silt and the road floods.,drainage,12.962353,77.547051,2026-12-03T22:00,INC0028,MG Road,W11,Bengaluru Urban
+C0128,The lamp post at Basavanagudi Circle near the signal is dead. Women are scared to walk there after 8pm.,streetlight,12.920409,77.575638,2026-12-04T00:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0129,Streetlight near Basavanagudi Circle junction is flickering and then goes off completely.,streetlight,12.918674,77.576324,2026-12-02T09:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0130,The lamp post at Basavanagudi Circle near the signal is dead. Women are scared to walk there after 8pm. This is the third time I am complaining.,streetlight,12.920648,77.575714,2026-12-05T12:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0131,Streetlight near Basavanagudi Circle junction is flickering and then goes off completely.,streetlight,12.920537,77.578106,2026-12-03T17:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0132,The lamp post at Basavanagudi Circle near the signal is dead. Women are scared to walk there after 8pm.,streetlight,12.919145,77.577601,2026-12-02T17:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0133,Streetlight near Basavanagudi Circle junction is flickering and then goes off completely.,streetlight,12.920256,77.576535,2026-12-02T06:00,INC0029,Basavanagudi Circle,W04,Bengaluru Urban
+C0134,"Many stray dogs near the vegetable market, children are scared to walk to school. Please look into it urgently.",stray_animals,12.987681,77.653063,2026-12-03T13:00,INC0030,100 Feet Road,W14,Bengaluru Urban
+C0135,"Many stray dogs near the vegetable market, children are scared to walk to school. Kindly take action.",stray_animals,12.988768,77.651253,2026-12-01T08:00,INC0030,100 Feet Road,W14,Bengaluru Urban
+C0136,"Many stray dogs near the vegetable market, children are scared to walk to school. This is the third time I am complaining.",stray_animals,12.988048,77.65209,2026-12-02T01:00,INC0030,100 Feet Road,W14,Bengaluru Urban
+C0137,"Stray cattle sitting on 100 Feet Road near the vegetable market, causing traffic and accidents.",stray_animals,12.987213,77.653996,2026-12-02T15:00,INC0030,100 Feet Road,W14,Bengaluru Urban
+C0138,"No footpath near the school gate, pedestrians are forced onto the main road. It is very dangerous for children and old people.",footpath,12.929247,77.614692,2026-12-04T13:00,INC0031,MG Road,W11,Bengaluru Urban
+C0139,"No footpath near the school gate, pedestrians are forced onto the main rod. Please look into it urgently.",footpath,12.929058,77.614175,2026-12-02T14:00,INC0031,MG Road,W11,Bengaluru Urban
+C0140,"Water flowing on the road near the signal for 8 days, nobody has come to check.",water_leak,12.98556,77.613162,2026-12-04T14:00,INC0032,Hebbal Flyover,W08,Bengaluru Urban
+C0141,Water is leaking continuously from a pipe near the signal on Hebbal Flyover. This is the third time I am complaining.,water_leak,12.986599,77.614089,2026-12-03T21:00,INC0032,Hebbal Flyover,W08,Bengaluru Urban
+C0142,"Tiles on the footpath near the metro station are loose, someone tripped yesterday.",footpath,13.021503,77.543127,2026-12-06T02:00,INC0033,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0143,"No footpath near the metro station, pedestrians are forced onto the main road. It is very dangerous for children and old people.",footpath,13.021628,77.545509,2026-12-02T17:00,INC0033,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0144,"No footpath near the metro station, pedestrians are forced onto the main road.",footpath,13.019827,77.54428,2026-12-02T05:00,INC0033,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0145,"No footpath near the metro station, pedestrians are forced onto the main road. Nobody is responding to this.",footpath,13.02181,77.543738,2026-12-06T00:00,INC0033,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0146,"No footpath near the metro station, pedestrians are forced onto the main road.",footpath,13.022127,77.545522,2026-12-04T21:00,INC0033,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0147,"No power to the signal at Indiranagar 12th Main junction, nobody is managing the traffic.",signal,12.994989,77.637759,2026-12-04T08:00,INC0034,Indiranagar 12th Main,W12,Bengaluru Urban
+C0148,"No power to the signal at Indiranagar 12th Main junction, nobody is managing the traffic. Please look into it urgently.",signal,12.996601,77.637037,2026-12-02T02:00,INC0034,Indiranagar 12th Main,W12,Bengaluru Urban
+C0149,"No power to the signal at Indiranagar 12th Main junction, nobody is managing the traffic. Please look into it urgently.",signal,12.996025,77.6362,2026-12-04T11:00,INC0034,Indiranagar 12th Main,W12,Bengaluru Urban
+C0150,"Traffic signal at Outer Ring Road near the water tank is not working, total chaos in the morning. Please look into it urgently.",signal,13.025314,77.546816,2026-12-01T20:00,INC0035,Outer Ring Road,W04,Bengaluru Urban
+C0151,"Traffic signal at Outer Ring Road near the water tank is not working, total chaos in the morning.",signal,13.024302,77.546963,2026-12-02T17:00,INC0035,Outer Ring Road,W04,Bengaluru Urban
+C0152,Road near the vegetable market on Hosur Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,13.019434,77.626964,2026-12-01T20:00,INC0036,Hosur Road,W10,Bengaluru Urban
+C0153,Road near the vegetable market on Hosur Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,13.01999,77.627995,2026-12-01T19:00,INC0036,Hosur Road,W10,Bengaluru Urban
+C0154,Road near the vegetable market on Hosur Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,13.020205,77.62766,2026-12-01T14:00,INC0036,Hosur Road,W10,Bengaluru Urban
+C0155,Huge pothole on Hosur Road near the vegetable market. Two-wheelers are skidding every morning.,pothole,13.02173,77.625962,2026-12-03T23:00,INC0036,Hosur Road,W10,Bengaluru Urban
+C0156,"Stray cattle sitting on Yelahanka Main Road near the park, causing traffic and accidents. Please look into it urgently.",stray_animals,13.026338,77.568831,2026-12-01T21:00,INC0037,Yelahanka Main Road,W09,Bengaluru Urban
+C0157,"Dogs near the park have become aggressive, one person was bitten last week. Kindly take action.",stray_animals,13.0256,77.568414,2026-12-04T18:00,INC0037,Yelahanka Main Road,W09,Bengaluru Urban
+C0158,Road near the vegetable market on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night. It is very dangerous for children and old people.,pothole,13.020505,77.595182,2026-12-03T04:00,INC0038,Outer Ring Road,W04,Bengaluru Urban
+C0159,Please fix the crater on Outer Ring Road near the vegetable market. Cars are swerving into the next lane. Kindly take action.,pothole,13.020472,77.593751,2026-12-03T16:00,INC0038,Outer Ring Road,W04,Bengaluru Urban
+C0160,Please fix the crater on Outer Ring Road near the vegetable market. Cars are swerving into the next lane. This is the third time I am complaining.,pothole,13.020901,77.593957,2026-12-02T08:00,INC0038,Outer Ring Road,W04,Bengaluru Urban
+C0161,The lamp post at Yelahanka Main Road near the water tank is dead. Women are scared to walk there after 8pm. Nobody is responding to this.,streetlight,12.999765,77.653057,2026-12-02T05:00,INC0039,Yelahanka Main Road,W09,Bengaluru Urban
+C0162,Streetlight near Yelahanka Main Road junction is flickering and then goes off completely.,streetlight,12.999285,77.652272,2026-12-03T15:00,INC0039,Yelahanka Main Road,W09,Bengaluru Urban
+C0163,The lamp post at Yelahanka Main Road near the water tank is dead. Women are scared to walk there after 8pm. Please look into it urgently.,streetlight,12.999556,77.651464,2026-12-01T09:00,INC0039,Yelahanka Main Road,W09,Bengaluru Urban
+C0164,The lamp post at Yelahanka Main Road near the water tank is dead. Women are scared to walk there after 8pm.,streetlight,12.998402,77.651969,2026-12-03T19:00,INC0039,Yelahanka Main Road,W09,Bengaluru Urban
+C0165,Streetlight near Yelahanka Main Road junction is flickering and then goes off completely. Kindly take action.,streetlight,12.997627,77.652631,2026-12-05T01:00,INC0039,Yelahanka Main Road,W09,Bengaluru Urban
+C0166,"Manhole cover is missing near the apartment block, open drain is dangerous for children. Please look into it urgently.",drainage,12.991187,77.613283,2026-12-01T20:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0167,The storm drain at Whitefield Main Road near the apartment block is choked with silt and the road floods.,drainage,12.992136,77.612148,2026-12-03T14:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0168,The storm drain at Whitefield Main Road near the apartment block is choked with silt and the road floods. Kindly take action.,drainage,12.992231,77.614017,2026-12-06T02:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0169,The storm drain at Whitefield Main Road near the apartment block is choked with silt and the road floods. Kindly take action.,drainage,12.990567,77.612152,2026-12-02T11:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0170,"Manhole cover is missing near the apartment block, open drain is dangerous for children.",drainage,12.991805,77.611701,2026-12-04T09:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0171,The storm drain at Whitefield Main Road near the apartment block is choked with silt and the road floods. Kindly take action.,drainage,12.992165,77.613885,2026-12-04T02:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0172,The storm drain at Whitefield Main Road near the apartment block is choked with silt and the road floods.,drainage,12.993218,77.61195,2026-12-04T01:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0173,"Manhole cover is missing near the apartment block, open drain is dangerous for children.",drainage,12.990417,77.612221,2026-12-03T11:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0174,"Manhole cover is missing near the apartment block, open drain is dangerous for children. Kindly take action.",drainage,12.992272,77.613139,2026-12-01T21:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0175,"Manhole cover is missing near the apartment block, open drain is dangerous for children.",drainage,12.991829,77.612055,2026-12-05T14:00,INC0040,Whitefield Main Road,W08,Bengaluru Urban
+C0176,"A big branch is hanging over Jayanagar 4th Block near the petrol bunk, it may fall any time.",tree_fall,13.024074,77.541806,2026-12-04T21:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0177,Tree has fallen across Jayanagar 4th Block near the petrol bunk and is blocking one full lane.,tree_fall,13.023579,77.543707,2026-12-03T20:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0178,Tree has fallen across Jayanagar 4th Block near the petrol bunk and is blocking one full lane.,tree_fall,13.022759,77.542128,2026-12-03T14:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0179,"A big branch is hanging over Jayanagar 4th Block near the petrol bunk, it may fall any time. This is the third time I am complaining.",tree_fall,13.023593,77.542328,2026-12-03T22:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0180,Tree has fallen across Jayanagar 4th Block near the petrol bunk and is blocking one full lane.,tree_fall,13.022718,77.544154,2026-12-05T21:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0181,Tree has fallen across Jayanagar 4th Block near the petrol bunk and is blocking one full lane. It is very dangerous for children and old people.,tree_fall,13.023982,77.541789,2026-12-05T18:00,INC0041,Jayanagar 4th Block,W09,Bengaluru Urban
+C0182,"Street lights near the bus stop on Malleshwaram 8th Cross are not working for 20 days, it is pitch dark. Nobody is responding to this.",streetlight,13.025668,77.614169,2026-12-02T10:00,INC0042,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0183,The lamp post at Malleshwaram 8th Cross near the bus stop is dead. Women are scared to walk there after 8pm.,streetlight,13.026376,77.614746,2026-12-01T19:00,INC0042,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0184,"Footpath near the park on Hebbal Flyover is broken, people are walking on the road.",footpath,12.970229,77.559375,2026-12-02T01:00,INC0043,Hebbal Flyover,W08,Bengaluru Urban
+C0185,"Manhole cover is missing near the bus stop, open drain is dangerous for children.",drainage,13.019237,77.618113,2026-12-05T01:00,INC0044,Old Airport Road,W02,Bengaluru Urban
+C0186,"Drainage overflow near the bus stop, the whole stretch is full of dirty water. Kindly take action.",drainage,13.020012,77.620032,2026-12-01T17:00,INC0044,Old Airport Road,W02,Bengaluru Urban
+C0187,"Water flowing on the road near the apartment block for 27 days, nobody has come to check.",water_leak,12.984715,77.617703,2026-12-01T12:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0188,Water is leaking continuously from a pipe near the apartment block on Bannerghatta Road.,water_leak,12.983544,77.616988,2026-12-03T03:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0189,"Water flowing on the road near the apartment block for 26 days, nobody has come to check.",water_leak,12.983893,77.616316,2026-12-03T14:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0190,"Water flowing on the road near the apartment block for 19 days, nobody has come to check. This is the third time I am complaining.",water_leak,12.985744,77.616222,2026-12-04T00:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0191,"Water flowing on the road near the apartment block for 29 days, nobody has come to check.",water_leak,12.985225,77.617386,2026-12-03T02:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0192,Water is leaking continuously from a pipe near the apartment block on Bannerghatta Road.,water_leak,12.986179,77.615273,2026-12-01T13:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0193,"Water flowing on the road near the apartment block for 25 days, nobody has come to check.",water_leak,12.984983,77.616206,2026-12-01T21:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0194,Water is leaking continuously from a pipe near the apartment block on Bannerghatta Road. Kindly take action.,water_leak,12.985235,77.617378,2026-12-06T04:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0195,"Water flowing on the road near the apartment block for 21 days, nobody has come to check. It is very dangerous for children and old people.",water_leak,12.98351,77.615129,2026-12-04T17:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0196,"Water flowing on the road near the apartment block for 22 days, nobody has come to check.",water_leak,12.983805,77.615122,2026-12-05T11:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0197,Water is leaking continuously from a pipe near the apartment block on Bannerghatta Road. Nobody is responding to this.,water_leak,12.984947,77.615785,2026-12-02T22:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0198,Water is leaking continuously from a pipe near the apartment block on Bannerghatta Road. Please look into it urgently.,water_leak,12.985186,77.617812,2026-12-01T14:00,INC0045,Bannerghatta Road,W11,Bengaluru Urban
+C0199,"Manhole cover is missing near the school gate, open drain is dangerous for children.",drainage,12.963925,77.536212,2026-12-06T02:00,INC0046,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0200,"Manhole cover is missing near the school gate, open drain is dangerous for children. Please look into it urgently.",drainage,12.965685,77.537756,2026-12-05T21:00,INC0046,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0201,"Manhole cover is missing near the school gate, open drain is dangerous for children.",drainage,12.96373,77.536954,2026-12-02T15:00,INC0046,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0202,"Garbage is not collected near the temple on Whitefield Main Road for 11 days, terrible smell.",garbage,13.004365,77.621523,2026-12-02T16:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0203,"Garbage is not collected near the temple on Whitefield Main Road for 24 days, terrible smell. Please look into it urgently.",garbage,13.004935,77.621178,2026-12-01T18:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0204,"The bin near the temple is overflowing, stray dogs are pulling it apart. It is very dangerous for children and old people.",garbage,13.005566,77.620185,2026-12-01T15:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0205,"The bin near the temple is overflowing, stray dogs are pulling it apart.",garbage,13.004392,77.619226,2026-12-05T14:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0206,"Garbage is not collected near the temple on Whitefield Main Road for 13 days, terrible smell.",garbage,13.005388,77.620157,2026-12-05T11:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0207,"The bin near the temple is overflowing, stray dogs are pulling it apart.",garbage,13.00386,77.618908,2026-12-04T19:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0208,"The bin near the temple is overflowing, stray dogs are pulling it apart.",garbage,13.005477,77.62053,2026-12-02T23:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0209,"The bin near the temple is overflowing, stray dogs are pulling it apart. Kindly take action.",garbage,13.004788,77.621415,2026-12-05T15:00,INC0047,Whitefield Main Road,W08,Bengaluru Urban
+C0210,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.944864,77.553689,2026-12-02T19:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0211,"Black spot for garbage near the bus stop, nobody has cleared it in 13 days.",garbage,12.943717,77.553119,2026-12-05T12:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0212,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.943659,77.552593,2026-12-02T16:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0213,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.943871,77.553039,2026-12-01T16:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0214,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.944918,77.553539,2026-12-03T21:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0215,"The bin near the bus stop is overflowing, stray dogs are pulling it apart. Please look into it urgently.",garbage,12.944366,77.553062,2026-12-04T08:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0216,"Black spot for garbage near the bus stop, nobody has cleared it in 14 days.",garbage,12.943002,77.554742,2026-12-03T23:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0217,"Black spot for garbage near the bus stop, nobody has cleared it in 29 days. Kindly take action.",garbage,12.942731,77.553765,2026-12-03T04:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0218,"Black spot for garbage near the bus stop, nobody has cleared it in 18 days.",garbage,12.942877,77.554586,2026-12-04T08:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0219,"Black spot for garbage near the bus stop, nobody has cleared it in 20 days.",garbage,12.9446,77.553252,2026-12-03T17:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0220,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.945247,77.553108,2026-12-01T11:00,INC0048,Basavanagudi Circle,W04,Bengaluru Urban
+C0221,"The bin near the bus stop is overflowing, stray dogs are pulling it apart.",garbage,12.943638,77.554815,2026-12-06T04:00,INC0048,Koramangala 5th Block,W07,Bengaluru Urban
+C0222,"Tree uprooted near the bank after the storm, blocking the footpath. It is very dangerous for children and old people.",tree_fall,12.99621,77.544374,2026-12-02T14:00,INC0049,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0223,"Tree uprooted near the bank after the storm, blocking the footpath. This is the third time I am complaining.",tree_fall,12.995043,77.545553,2026-12-01T11:00,INC0049,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0224,"No power to the signal at 100 Feet Road junction, nobody is managing the traffic.",signal,12.923551,77.573179,2026-12-03T20:00,INC0050,100 Feet Road,W14,Bengaluru Urban
+C0225,"Street lights near the metro station on Hosur Road are not working for 23 days, it is pitch dark.",streetlight,12.970595,77.555726,2026-12-02T04:00,INC0051,Hosur Road,W10,Bengaluru Urban
+C0226,"Street lights near the metro station on Hosur Road are not working for 4 days, it is pitch dark.",streetlight,12.970524,77.553749,2026-12-03T17:00,INC0051,Hosur Road,W10,Bengaluru Urban
+C0227,Tree has fallen across Hebbal Flyover near the metro station and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.919783,77.649948,2026-12-05T03:00,INC0052,Hebbal Flyover,W08,Bengaluru Urban
+C0228,"Fallen tree near the metro station for 19 days, no one has cleared it.",tree_fall,12.919567,77.651032,2026-12-02T15:00,INC0052,Hebbal Flyover,W08,Bengaluru Urban
+C0229,"Water flowing on the road near the bank for 30 days, nobody has come to check.",water_leak,13.008138,77.566274,2026-12-05T12:00,INC0053,Sarjapur Road,W06,Bengaluru Urban
+C0230,The pavement at Outer Ring Road near the park is dug up and not restored for 10 days.,footpath,12.924695,77.62455,2026-12-06T02:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0231,"Tiles on the footpath near the park are loose, someone tripped yesterday.",footpath,12.924836,77.625602,2026-12-03T16:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0232,The pavement at Outer Ring Road near the park is dug up and not restored for 18 days. Please look into it urgently.,footpath,12.927234,77.624541,2026-12-03T06:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0233,The pavement at Outer Ring Road near the park is dug up and not restored for 3 days.,footpath,12.926117,77.624096,2026-12-02T07:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0234,"Tiles on the footpath near the park are loose, someone tripped yesterday. It is very dangerous for children and old people.",footpath,12.924665,77.625508,2026-12-03T23:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0235,The pavement at Outer Ring Road near the park is dug up and not restored for 7 days. It is very dangerous for children and old people.,footpath,12.926288,77.624259,2026-12-02T23:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0236,"Tiles on the footpath near the park are loose, someone tripped yesterday. It is very dangerous for children and old people.",footpath,12.926568,77.623848,2026-12-05T15:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0237,The pavement at Outer Ring Road near the park is dug up and not restored for 12 days. Kindly take action.,footpath,12.925631,77.625971,2026-12-02T01:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0238,The pavement at Outer Ring Road near the park is dug up and not restored for 9 days. This is the third time I am complaining.,footpath,12.926509,77.625407,2026-12-05T21:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0239,"Tiles on the footpath near the park are loose, someone tripped yesterday.",footpath,12.92595,77.624044,2026-12-05T03:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0240,"Tiles on the footpath near the park are loose, someone tripped yesterday.",footpath,12.92674,77.626286,2026-12-04T09:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0241,"Tiles on the footpath near the park are loose, someone tripped yesterday.",footpath,12.925887,77.625222,2026-12-04T03:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0242,"Tiles on the footpath near the park are loose, someone tripped yesterday. Please look into it urgently.",footpath,12.92495,77.62399,2026-12-02T16:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0243,"Tiles on the footpath near the park are loose, someone tripped yesterday. Nobody is responding to this.",footpath,12.926915,77.625593,2026-12-03T19:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0244,"Tiles on the footpath near the park are loose, someone tripped yesterday.",footpath,12.924684,77.624219,2026-12-02T18:00,INC0054,Outer Ring Road,W04,Bengaluru Urban
+C0245,"Deep pothole right in front of the bank, Jayanagar 4th Block. My scooter tyre burst yesterday. It is very dangerous for children and old people.",pothole,12.924495,77.55053,2026-12-01T10:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0246,Road near the bank on Jayanagar 4th Block is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.924882,77.548872,2026-12-06T08:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0247,"Deep pothole right in front of the bank, Jayanagar 4th Block. My scooter tyre burst yesterday.",pothole,12.925821,77.549832,2026-12-05T19:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0248,Road near the bank on Jayanagar 4th Block is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.924279,77.548125,2026-12-04T23:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0249,Road near the bank on Jayanagar 4th Block is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.923339,77.548012,2026-12-02T07:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0250,"Deep pothole right in front of the bank, Jayanagar 4th Block. My scooter tyre burst yesterday.",pothole,12.923367,77.548103,2026-12-03T10:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0251,Road near the bank on Jayanagar 4th Block is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.92523,77.548482,2026-12-04T22:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0252,Road near the bank on Jayanagar 4th Block is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.925169,77.548437,2026-12-04T02:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0253,"Deep pothole right in front of the bank, Jayanagar 4th Block. My scooter tyre burst yesterday. Please look into it urgently.",pothole,12.924221,77.549628,2026-12-01T23:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0254,"Deep pothole right in front of the bank, Jayanagar 4th Block. My scooter tyre burst yesterday.",pothole,12.926009,77.547939,2026-12-04T11:00,INC0055,Jayanagar 4th Block,W09,Bengaluru Urban
+C0255,The storm drain at MG Road near the park is choked with silt and the road floods.,drainage,13.0218,77.604092,2026-12-04T19:00,INC0056,MG Road,W11,Bengaluru Urban
+C0256,"Sewage water is flowing near the park for 8 days, unbearable smell.",drainage,13.022646,77.603292,2026-12-03T21:00,INC0056,MG Road,W11,Bengaluru Urban
+C0257,"Sewage water is flowing near the bus stop for 2 days, unbearable smell.",drainage,12.939546,77.595566,2026-12-03T01:00,INC0057,Koramangala 5th Block,W07,Bengaluru Urban
+C0258,"Sewage water is flowing near the bus stop for 10 days, unbearable smell. Nobody is responding to this.",drainage,12.939006,77.59507,2026-12-01T16:00,INC0057,Koramangala 5th Block,W07,Bengaluru Urban
+C0259,"Sewage water is flowing near the bus stop for 16 days, unbearable smell.",drainage,12.939193,77.595656,2026-12-05T09:00,INC0057,Koramangala 5th Block,W07,Bengaluru Urban
+C0260,The road surface at Outer Ring Road near the apartment block has broken up completely after the rain.,pothole,12.962627,77.613574,2026-12-05T21:00,INC0058,Outer Ring Road,W04,Bengaluru Urban
+C0261,"No footpath near the bakery, pedestrians are forced onto the main road.",footpath,12.995479,77.644057,2026-12-04T09:00,INC0059,Indiranagar 12th Main,W12,Bengaluru Urban
+C0262,Water is leaking continuously from a pipe near the signal on Yelahanka Main Road.,water_leak,12.957434,77.589319,2026-12-01T08:00,INC0060,Yelahanka Main Road,W09,Bengaluru Urban
+C0263,Water is leaking continuously from a pipe near the signal on Yelahanka Main Road.,water_leak,12.95656,77.587809,2026-12-04T09:00,INC0060,Yelahanka Main Road,W09,Bengaluru Urban
+C0264,Water is leaking continuously from a pipe near the signal on Yelahanka Main Road. This is the third time I am complaining.,water_leak,12.958178,77.589888,2026-12-03T01:00,INC0060,Yelahanka Main Road,W09,Bengaluru Urban
+C0265,"Water flowing on the road near the bus stop for 19 days, nobody has come to check.",water_leak,12.943363,77.642788,2026-12-03T15:00,INC0061,MG Road,W11,Bengaluru Urban
+C0266,"Water flowing on the road near the bus stop for 16 days, nobody has come to check.",water_leak,12.941939,77.643451,2026-12-04T22:00,INC0061,MG Road,W11,Bengaluru Urban
+C0267,Please fix the crater on Outer Ring Road near the school gate. Cars are swerving into the next lane. Kindly take action.,pothole,12.97153,77.612798,2026-12-04T11:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0268,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.970721,77.611879,2026-12-01T17:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0269,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night. This is the third time I am complaining.,pothole,12.972671,77.613895,2026-12-06T01:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0270,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night. This is the third time I am complaining.,pothole,12.970832,77.613604,2026-12-03T12:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0271,Please fix the crater on Outer Ring Road near the school gate. Cars are swerving into the next lane.,pothole,12.971269,77.613906,2026-12-04T17:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0272,Please fix the crater on Outer Ring Road near the school gate. Cars are swerving into the next lane.,pothole,12.971129,77.612996,2026-12-01T08:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0273,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.972213,77.611514,2026-12-03T23:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0274,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.9732,77.612648,2026-12-03T12:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0275,Please fix the crater on Outer Ring Road near the school gate. Cars are swerving into the next lane. It is very dangerous for children and old people.,pothole,12.970509,77.611436,2026-12-04T02:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0276,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.97261,77.612875,2026-12-04T23:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0277,Road near the school gate on Outer Ring Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.970717,77.611724,2026-12-01T20:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0278,Please fix the crater on Outer Ring Road near the school gate. Cars are swerving into the next lane. It is very dangerous for children and old people.,pothole,12.970373,77.613596,2026-12-04T10:00,INC0062,Outer Ring Road,W04,Bengaluru Urban
+C0279,"Traffic signal at 100 Feet Road near the bakery is not working, total chaos in the morning. Kindly take action.",signal,12.940503,77.562728,2026-12-03T23:00,INC0063,100 Feet Road,W14,Bengaluru Urban
+C0280,"Fallen tree near the petrol bunk for 2 days, no one has cleared it.",tree_fall,12.996836,77.560743,2026-12-02T07:00,INC0064,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0281,"Tree uprooted near the petrol bunk after the storm, blocking the footpath. It is very dangerous for children and old people.",tree_fall,12.997321,77.562282,2026-12-03T02:00,INC0064,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0282,"The bin near the school gate is overflowing, stray dogs are pulling it apart.",garbage,12.976637,77.581998,2026-12-02T14:00,INC0065,MG Road,W11,Bengaluru Urban
+C0283,Huge pile of rubbish at MG Road near the school gate. Mosquitoes are breeding there. It is very dangerous for children and old people.,garbage,12.976944,77.580914,2026-12-05T19:00,INC0065,MG Road,W11,Bengaluru Urban
+C0284,Huge pile of rubbish at MG Road near the school gate. Mosquitoes are breeding there.,garbage,12.977776,77.581472,2026-12-04T10:00,INC0065,MG Road,W11,Bengaluru Urban
+C0285,"Water flowing on the road near the park for 21 days, nobody has come to check.",water_leak,13.014211,77.614875,2026-12-04T13:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0286,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 6 days.",water_leak,13.014646,77.615764,2026-12-02T18:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0287,"Water flowing on the road near the park for 2 days, nobody has come to check.",water_leak,13.014039,77.615306,2026-12-01T19:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0288,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 26 days.",water_leak,13.015095,77.614463,2026-12-04T07:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0289,"Water flowing on the road near the park for 27 days, nobody has come to check.",water_leak,13.013305,77.61507,2026-12-02T12:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0290,"Water flowing on the road near the park for 6 days, nobody has come to check.",water_leak,13.014174,77.616669,2026-12-03T19:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0291,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 10 days. This is the third time I am complaining.",water_leak,13.015098,77.615191,2026-12-03T12:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0292,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 23 days.",water_leak,13.016107,77.615338,2026-12-06T03:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0293,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 7 days. This is the third time I am complaining.",water_leak,13.015309,77.616274,2026-12-01T13:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0294,"Water flowing on the road near the park for 3 days, nobody has come to check.",water_leak,13.015378,77.614605,2026-12-05T06:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0295,"Broken water main at Jayanagar 4th Block near the park, drinking water is being wasted for 19 days. Nobody is responding to this.",water_leak,13.01379,77.61563,2026-12-04T02:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0296,"Water flowing on the road near the park for 15 days, nobody has come to check.",water_leak,13.015914,77.614472,2026-12-05T09:00,INC0066,Jayanagar 4th Block,W09,Bengaluru Urban
+C0297,"No power to the signal at Hosur Road junction, nobody is managing the traffic.",signal,12.99406,77.54055,2026-12-04T14:00,INC0067,Hosur Road,W10,Bengaluru Urban
+C0298,"Traffic signal at Hosur Road near the bus stop is not working, total chaos in the morning.",signal,12.994677,77.538883,2026-12-03T03:00,INC0067,Hosur Road,W10,Bengaluru Urban
+C0299,"Tiles on the footpath near the college gate are loose, someone tripped yesterday.",footpath,12.918724,77.619308,2026-12-02T17:00,INC0068,MG Road,W11,Bengaluru Urban
+C0300,"Tiles on the footpath near the college gate are loose, someone tripped yesterday. Nobody is responding to this.",footpath,12.917365,77.617069,2026-12-03T05:00,INC0068,MG Road,W11,Bengaluru Urban
+C0301,"No footpath near the college gate, pedestrians are forced onto the main road. This is the third time I am complaining.",footpath,12.918675,77.61835,2026-12-03T21:00,INC0068,MG Road,W11,Bengaluru Urban
+C0302,"Water flowing on the road near the bus stop for 30 days, nobody has come to check.",water_leak,12.926795,77.611897,2026-12-01T23:00,INC0069,Outer Ring Road,W04,Bengaluru Urban
+C0303,Pipeline burst on Outer Ring Road by the bus stop. Please send someone before the road caves in.,water_leak,12.926537,77.612947,2026-12-05T19:00,INC0069,Outer Ring Road,W04,Bengaluru Urban
+C0304,Pipeline burst on Outer Ring Road by the bus stop. Please send someone before the rod caves in. This is the third time I am complaining.,water_leak,12.927532,77.610139,2026-12-06T02:00,INC0069,Outer Ring Road,W04,Bengaluru Urban
+C0305,Pipeline burst on Outer Ring Road by the bus stop. Please send someone before the road caves in. This is the third time I am complaining.,water_leak,12.926411,77.610983,2026-12-03T19:00,INC0069,Outer Ring Road,W04,Bengaluru Urban
+C0306,Pipeline burst on Outer Ring Road by the bus stop. Please send someone before the rod caves in. Please look into it urgently.,water_leak,12.927478,77.612949,2026-12-03T22:00,INC0069,Outer Ring Road,W04,Bengaluru Urban
+C0307,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.94291,77.610786,2026-12-02T20:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0308,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday. Nobody is responding to this.",pothole,12.941908,77.611699,2026-12-02T02:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0309,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday. It is very dangerous for children and old people.",pothole,12.944612,77.611018,2026-12-05T12:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0310,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.943774,77.611582,2026-12-02T13:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0311,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.944326,77.611231,2026-12-01T13:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0312,The road surface at Whitefield Main Road near the hospital entrance has broken up completely after the rain.,pothole,12.944831,77.611723,2026-12-01T14:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0313,The road surface at Whitefield Main Road near the hospital entrance has broken up completely after the rain.,pothole,12.944819,77.612321,2026-12-04T16:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0314,The road surface at Whitefield Main Road near the hospital entrance has broken up completely after the rain.,pothole,12.943161,77.613422,2026-12-01T19:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0315,The road surface at Whitefield Main Road near the hospital entrance has broken up completely after the rain.,pothole,12.944001,77.610521,2026-12-05T19:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0316,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday. Please look into it urgently.",pothole,12.943095,77.611529,2026-12-03T16:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0317,The road surface at Whitefield Main Road near the hospital entrance has broken up completely after the rain.,pothole,12.944006,77.611649,2026-12-01T08:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0318,"Deep pothole right in front of the hospital entrance, Whitefield Main Road. My scooter tyre burst yesterday.",pothole,12.942418,77.610768,2026-12-03T01:00,INC0070,Whitefield Main Road,W08,Bengaluru Urban
+C0319,The storm drain at Old Airport Road near the park is choked with silt and the road floods.,drainage,13.026409,77.609198,2026-12-03T07:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0320,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,13.026548,77.61014,2026-12-01T11:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0321,The storm drain at Old Airport Road near the park is choked with silt and the road floods.,drainage,13.025774,77.609466,2026-12-03T07:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0322,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,13.026707,77.607827,2026-12-02T07:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0323,The storm drain at Old Airport Road near the park is choked with silt and the road floods.,drainage,13.02803,77.609433,2026-12-02T08:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0324,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,13.026198,77.609202,2026-12-01T22:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0325,The storm drain at Old Airport Road near the park is choked with silt and the rod floods.,drainage,13.026837,77.610075,2026-12-04T06:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0326,The storm drain at Old Airport Road near the park is choked with silt and the road floods.,drainage,13.025824,77.609975,2026-12-03T10:00,INC0071,Old Airport Road,W02,Bengaluru Urban
+C0327,"Manhole cover is missing near the bank, open drain is dangerous for children.",drainage,12.928299,77.626879,2026-12-02T22:00,INC0072,MG Road,W11,Bengaluru Urban
+C0328,"Deep pothole right in front of the metro station, Sarjapur Road. My scooter tyre burst yesterday.",pothole,13.031147,77.5595,2026-12-01T09:00,INC0073,Sarjapur Road,W06,Bengaluru Urban
+C0329,"Signal timing near the petrol bunk is wrong, only ten seconds green and huge jam.",signal,13.000216,77.649273,2026-12-01T22:00,INC0074,MG Road,W11,Bengaluru Urban
+C0330,"Signal timing near the petrol bunk is wrong, only ten seconds green and huge jam. This is the third time I am complaining.",signal,12.99991,77.649378,2026-12-04T10:00,INC0074,MG Road,W11,Bengaluru Urban
+C0331,"No power to the signal at MG Road junction, nobody is managing the traffic.",signal,12.998791,77.647639,2026-12-02T03:00,INC0074,MG Road,W11,Bengaluru Urban
+C0332,"No power to the signal at MG Road junction, nobody is managing the traffic.",signal,12.999003,77.64949,2026-12-04T04:00,INC0074,MG Road,W11,Bengaluru Urban
+C0333,"No power to the signal at MG Road junction, nobody is managing the traffic. This is the third time I am complaining.",signal,13.000031,77.648315,2026-12-01T12:00,INC0074,MG Road,W11,Bengaluru Urban
+C0334,"Signal timing near the school gate is wrong, only ten seconds green and huge jam.",signal,13.008983,77.617515,2026-12-04T02:00,INC0075,Old Airport Road,W02,Bengaluru Urban
+C0335,"The signal near the school gate is stuck on red for 13 days, long queues. Nobody is responding to this.",signal,13.008689,77.616515,2026-12-02T11:00,INC0075,Old Airport Road,W02,Bengaluru Urban
+C0336,"The signal near the school gate is stuck on red for 28 days, long queues.",signal,13.010027,77.615805,2026-12-03T05:00,INC0075,Old Airport Road,W02,Bengaluru Urban
+C0337,Three street lights are off near the bank. Please repair them. Nobody is responding to this.,streetlight,12.938114,77.564449,2026-12-02T17:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0338,"No lighting near the bank, whole stretch of Bannerghatta Road is dark at night.",streetlight,12.937711,77.565045,2026-12-06T05:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0339,Three street lights are off near the bank. Please repair them. Kindly take action.,streetlight,12.939198,77.564038,2026-12-02T20:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0340,Three street lights are off near the bank. Please repair them.,streetlight,12.93751,77.565838,2026-12-03T03:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0341,"No lighting near the bank, whole stretch of Bannerghatta Road is dark at night.",streetlight,12.939913,77.565096,2026-12-03T02:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0342,Three street lights are off near the bank. Please repair them. This is the third time I am complaining.,streetlight,12.939642,77.56446,2026-12-06T02:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0343,Three street lights are off near the bank. Please repair them. This is the third time I am complaining.,streetlight,12.93791,77.565615,2026-12-04T21:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0344,"No lighting near the bank, whole stretch of Bannerghatta Road is dark at night.",streetlight,12.938201,77.563456,2026-12-01T16:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0345,Three street lights are off near the bank. Please repair them.,streetlight,12.93901,77.564925,2026-12-03T03:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0346,Three street lights are off near the bank. Please repair them.,streetlight,12.93783,77.56469,2026-12-03T19:00,INC0076,Bannerghatta Road,W11,Bengaluru Urban
+C0347,"Garbage is not collected near the college gate on Basavanagudi Circle for 19 days, terrible smell. Nobody is responding to this.",garbage,13.011441,77.571471,2026-12-01T14:00,INC0077,Basavanagudi Circle,W04,Bengaluru Urban
+C0348,"The bin near the bank is overflowing, stray dogs are pulling it apart. It is very dangerous for children and old people.",garbage,12.934115,77.621731,2026-12-04T04:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0349,"The bin near the bank is overflowing, stray dogs are pulling it apart. Please look into it urgently.",garbage,12.934686,77.623415,2026-12-04T19:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0350,"Garbage is not collected near the bank on Outer Ring Road for 14 days, terrible smell.",garbage,12.934229,77.623757,2026-12-05T13:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0351,"The bin near the bank is overflowing, stray dogs are pulling it apart.",garbage,12.935188,77.62296,2026-12-02T16:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0352,"Garbage is not collected near the bank on Outer Ring Road for 29 days, terrible smell. This is the third time I am complaining.",garbage,12.936668,77.621335,2026-12-04T14:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0353,"Garbage is not collected near the bank on Outer Ring Road for 7 days, terrible smell. Nobody is responding to this.",garbage,12.935294,77.623689,2026-12-03T05:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0354,"Garbage is not collected near the bank on Outer Ring Road for 15 days, terrible smell. It is very dangerous for children and old people.",garbage,12.934166,77.624111,2026-12-04T09:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0355,"Garbage is not collected near the bank on Outer Ring Road for 9 days, terrible smell.",garbage,12.93584,77.623457,2026-12-05T11:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0356,"Garbage is not collected near the bank on Outer Ring Road for 22 days, terrible smell.",garbage,12.935065,77.622002,2026-12-04T02:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0357,"Garbage is not collected near the bank on Outer Ring Road for 6 days, terrible smell. It is very dangerous for children and old people.",garbage,12.935671,77.623489,2026-12-03T06:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0358,"The bin near the bank is overflowing, stray dogs are pulling it apart. Please look into it urgently.",garbage,12.935579,77.621533,2026-12-04T05:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0359,"The bin near the bank is overflowing, stray dogs are pulling it apart.",garbage,12.935524,77.62338,2026-12-06T03:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0360,"The bin near the bank is overflowing, stray dogs are pulling it apart.",garbage,12.934192,77.621254,2026-12-05T11:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0361,"The bin near the bank is overflowing, stray dogs are pulling it apart.",garbage,12.935614,77.622199,2026-12-05T14:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0362,"Garbage is not collected near the bank on Outer Ring Road for 16 days, terrible smell. Please look into it urgently.",garbage,12.935905,77.621363,2026-12-04T18:00,INC0078,Outer Ring Road,W04,Bengaluru Urban
+C0363,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane.,tree_fall,12.93823,77.579006,2026-12-03T15:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0364,"Fallen tree near the water tank for 9 days, no one has cleared it.",tree_fall,12.938751,77.579055,2026-12-06T00:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0365,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane.,tree_fall,12.938906,77.581021,2026-12-05T10:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0366,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.938469,77.579676,2026-12-06T02:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0367,"Fallen tree near the water tank for 7 days, no one has cleared it. It is very dangerous for children and old people.",tree_fall,12.938833,77.579957,2026-12-06T01:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0368,"Fallen tree near the water tank for 29 days, no one has cleared it.",tree_fall,12.939813,77.580809,2026-12-02T07:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0369,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.939889,77.578675,2026-12-06T04:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0370,"Fallen tree near the water tank for 6 days, no one has cleared it.",tree_fall,12.939682,77.578512,2026-12-02T05:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0371,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane.,tree_fall,12.9394,77.580215,2026-12-03T10:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0372,Tree has fallen across Koramangala 5th Block near the water tank and is blocking one full lane. Nobody is responding to this.,tree_fall,12.939356,77.578265,2026-12-02T01:00,INC0079,Koramangala 5th Block,W07,Bengaluru Urban
+C0373,"Drain is blocked near the college gate on Old Airport Road, sewage is overflowing on the road.",drainage,12.917474,77.640389,2026-12-02T12:00,INC0080,Old Airport Road,W02,Bengaluru Urban
+C0374,"No footpath near the apartment block, pedestrians are forced onto the main road.",footpath,12.953201,77.592869,2026-12-05T02:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0375,"Footpath near the apartment block on Sarjapur Road is broken, people are walking on the road. Please look into it urgently.",footpath,12.953118,77.592796,2026-12-05T13:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0376,"No footpath near the apartment block, pedestrians are forced onto the main road. Please look into it urgently.",footpath,12.954161,77.594298,2026-12-05T00:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0377,"No footpath near the apartment block, pedestrians are forced onto the main road.",footpath,12.953795,77.594272,2026-12-03T09:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0378,"Footpath near the apartment block on Sarjapur Road is broken, people are walking on the road.",footpath,12.95494,77.595346,2026-12-04T17:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0379,"Footpath near the apartment block on Sarjapur Road is broken, people are walking on the road.",footpath,12.953293,77.594485,2026-12-03T08:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0380,"Footpath near the apartment block on Sarjapur Road is broken, people are walking on the rod. Please look into it urgently.",footpath,12.954391,77.592753,2026-12-05T03:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0381,"Footpath near the apartment block on Sarjapur Road is broken, people are walking on the road.",footpath,12.954467,77.594299,2026-12-03T00:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0382,"No footpath near the apartment block, pedestrians are forced onto the main road. Kindly take action.",footpath,12.954306,77.595636,2026-12-02T14:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0383,"No footpath near the apartment block, pedestrians are forced onto the main road.",footpath,12.954108,77.59449,2026-12-04T22:00,INC0081,Sarjapur Road,W06,Bengaluru Urban
+C0384,"Signal timing near the apartment block is wrong, only ten seconds green and huge jam.",signal,13.004945,77.564771,2026-12-05T08:00,INC0082,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0385,"Signal timing near the apartment block is wrong, only ten seconds green and huge jam. Nobody is responding to this.",signal,13.002663,77.56509,2026-12-05T17:00,INC0082,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0386,"Signal timing near the apartment block is wrong, only ten seconds green and huge jam.",signal,13.004629,77.567177,2026-12-01T13:00,INC0082,Sarjapur Road,W06,Bengaluru Urban
+C0387,"Signal timing near the apartment block is wrong, only ten seconds green and huge jam.",signal,13.003231,77.565803,2026-12-05T01:00,INC0082,Sarjapur Road,W06,Bengaluru Urban
+C0388,"Signal timing near the apartment block is wrong, only ten seconds green and huge jam. This is the third time I am complaining.",signal,13.003514,77.565481,2026-12-04T20:00,INC0082,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0389,"The signal near the apartment block is stuck on red for 10 days, long queues.",signal,13.004032,77.565921,2026-12-03T21:00,INC0082,Sarjapur Road,W06,Bengaluru Urban
+C0390,"The signal near the apartment block is stuck on red for 26 days, long queues.",signal,13.002338,77.56604,2026-12-04T20:00,INC0082,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0391,"The signal near the apartment block is stuck on red for 21 days, long queues.",signal,13.00309,77.564627,2026-12-02T09:00,INC0082,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0392,"There is a big hole in the rod at Hosur Road close to the bus stop, it has been there for 9 days. Kindly take action.",pothole,12.948793,77.601036,2026-12-02T09:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0393,"Deep pothole right in front of the bus stop, Hosur Road. My scooter tyre burst yesterday.",pothole,12.949228,77.601221,2026-12-05T03:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0394,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 14 days.",pothole,12.947771,77.599683,2026-12-04T18:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0395,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 13 days. It is very dangerous for children and old people.",pothole,12.94874,77.601392,2026-12-05T21:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0396,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 4 days.",pothole,12.947097,77.600727,2026-12-03T08:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0397,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 18 days.",pothole,12.948814,77.600834,2026-12-01T21:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0398,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 16 days.",pothole,12.94987,77.598988,2026-12-01T16:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0399,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 14 days.",pothole,12.949359,77.60047,2026-12-05T06:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0400,"Deep pothole right in front of the bus stop, Hosur Road. My scooter tyre burst yesterday.",pothole,12.947767,77.59945,2026-12-03T09:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0401,"There is a big hole in the road at Hosur Road close to the bus stop, it has been there for 5 days. Please look into it urgently.",pothole,12.946931,77.59995,2026-12-05T20:00,INC0083,Hosur Road,W10,Bengaluru Urban
+C0402,"Signal timing near the bakery is wrong, only ten seconds green and huge jam.",signal,12.936531,77.575986,2026-12-02T02:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0403,"Signal timing near the bakery is wrong, only ten seconds green and huge jam. Please look into it urgently.",signal,12.935697,77.574931,2026-12-01T19:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0404,"Signal timing near the bakery is wrong, only ten seconds green and huge jam. This is the third time I am complaining.",signal,12.935613,77.574631,2026-12-01T14:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0405,"Signal timing near the bakery is wrong, only ten seconds green and huge jam. Kindly take action.",signal,12.93665,77.574142,2026-12-02T09:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0406,"Traffic signal at Malleshwaram 8th Cross near the bakery is not working, total chaos in the morning. This is the third time I am complaining.",signal,12.936049,77.5755,2026-12-02T02:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0407,"Signal timing near the bakery is wrong, only ten seconds green and huge jam. Kindly take action.",signal,12.935749,77.573524,2026-12-03T00:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0408,"Traffic signal at Malleshwaram 8th Cross near the bakery is not working, total chaos in the morning. It is very dangerous for children and old people.",signal,12.934186,77.57403,2026-12-03T16:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0409,"Signal timing near the bakery is wrong, only ten seconds green and huge jam.",signal,12.935857,77.574735,2026-12-06T07:00,INC0084,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0410,"Footpath near the petrol bunk on Outer Ring Road is broken, people are walking on the road.",footpath,12.964914,77.611496,2026-12-05T14:00,INC0085,Outer Ring Road,W04,Bengaluru Urban
+C0411,There is a leak near the apartment block and the whole road is flooded with clean water. Please look into it urgently.,water_leak,12.974508,77.552326,2026-12-02T12:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0412,"Broken water main at Outer Ring Road near the apartment block, drinking water is being wasted for 24 days.",water_leak,12.974698,77.552345,2026-12-05T01:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0413,There is a leak near the apartment block and the whole road is flooded with clean water. Kindly take action.,water_leak,12.974932,77.553921,2026-12-03T00:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0414,There is a leak near the apartment block and the whole road is flooded with clean water.,water_leak,12.976758,77.55263,2026-12-05T14:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0415,There is a leak near the apartment block and the whole road is flooded with clean water.,water_leak,12.974702,77.553048,2026-12-04T19:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0416,There is a leak near the apartment block and the whole road is flooded with clean water.,water_leak,12.975523,77.554211,2026-12-01T22:00,INC0086,Outer Ring Road,W04,Bengaluru Urban
+C0417,"There is a big hole in the road at Bannerghatta Road close to the school gate, it has been there for 17 days. Kindly take action.",pothole,13.032374,77.646433,2026-12-02T19:00,INC0087,Bannerghatta Road,W11,Bengaluru Urban
+C0418,"There is a big hole in the road at Bannerghatta Road close to the school gate, it has been there for 21 days.",pothole,13.030239,77.647243,2026-12-05T10:00,INC0087,Bannerghatta Road,W11,Bengaluru Urban
+C0419,The rod surface at Bannerghatta Road near the school gate has broken up completely after the rain.,pothole,13.031432,77.648734,2026-12-03T04:00,INC0087,Bannerghatta Road,W11,Bengaluru Urban
+C0420,The rod surface at Bannerghatta Road near the school gate has broken up completely after the rain.,pothole,13.030635,77.64718,2026-12-02T15:00,INC0087,Bannerghatta Road,W11,Bengaluru Urban
+C0421,"Street lights near the temple on Bannerghatta Road are not working for 27 days, it is pitch dark. Kindly take action.",streetlight,13.007282,77.621482,2026-12-01T20:00,INC0088,Bannerghatta Road,W11,Bengaluru Urban
+C0422,"No lighting near the temple, whole stretch of Bannerghatta Road is dark at night.",streetlight,13.009693,77.62017,2026-12-05T05:00,INC0088,Bannerghatta Road,W11,Bengaluru Urban
+C0423,"Street lights near the temple on Bannerghatta Road are not working for 13 days, it is pitch dark. Please look into it urgently.",streetlight,13.009708,77.622562,2026-12-03T21:00,INC0088,Bannerghatta Road,W11,Bengaluru Urban
+C0424,"Street lights near the school gate on Hosur Road are not working for 12 days, it is pitch dark.",streetlight,12.925755,77.594156,2026-12-03T06:00,INC0089,Hosur Road,W10,Bengaluru Urban
+C0425,"Street lights near the school gate on Hosur Road are not working for 11 days, it is pitch dark.",streetlight,12.92453,77.593355,2026-12-05T23:00,INC0089,Hosur Road,W10,Bengaluru Urban
+C0426,"Street lights near the school gate on Hosur Road are not working for 30 days, it is pitch dark. Please look into it urgently.",streetlight,12.925614,77.595009,2026-12-04T09:00,INC0089,Hosur Road,W10,Bengaluru Urban
+C0427,"Street lights near the school gate on Hosur Road are not working for 24 days, it is pitch dark.",streetlight,12.924662,77.595159,2026-12-01T11:00,INC0089,Hosur Road,W10,Bengaluru Urban
+C0428,"Garbage is not collected near the park on Malleshwaram 8th Cross for 9 days, terrible smell. It is very dangerous for children and old people.",garbage,12.978664,77.548328,2026-12-04T12:00,INC0090,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0429,"The bin near the park is overflowing, stray dogs are pulling it apart. It is very dangerous for children and old people.",garbage,12.979002,77.548501,2026-12-01T18:00,INC0090,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0430,"The bin near the park is overflowing, stray dogs are pulling it apart.",garbage,12.981298,77.548826,2026-12-03T12:00,INC0090,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0431,"Garbage is not collected near the park on Malleshwaram 8th Cross for 4 days, terrible smell.",garbage,12.980012,77.548092,2026-12-05T14:00,INC0090,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0432,"The bin near the park is overflowing, stray dogs are pulling it apart. Nobody is responding to this.",garbage,12.980536,77.549716,2026-12-01T16:00,INC0090,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0433,Tree has fallen across Basavanagudi Circle near the bakery and is blocking one full lane.,tree_fall,12.974263,77.573934,2026-12-04T19:00,INC0091,Basavanagudi Circle,W04,Bengaluru Urban
+C0434,"Tiles on the footpath near the bank are loose, someone tripped yesterday. Kindly take action.",footpath,12.993233,77.624338,2026-12-03T15:00,INC0092,Bannerghatta Road,W11,Bengaluru Urban
+C0435,"Black spot for garbage near the signal, nobody has cleared it in 4 days.",garbage,13.000619,77.606846,2026-12-02T13:00,INC0093,Whitefield Main Road,W08,Bengaluru Urban
+C0436,"Black spot for garbage near the signal, nobody has cleared it in 8 days.",garbage,13.002496,77.606056,2026-12-06T07:00,INC0093,Whitefield Main Road,W08,Bengaluru Urban
+C0437,"Black spot for garbage near the signal, nobody has cleared it in 14 days.",garbage,13.001743,77.606653,2026-12-03T03:00,INC0093,Whitefield Main Road,W08,Bengaluru Urban
+C0438,"The bin near the signal is overflowing, stray dogs are pulling it apart.",garbage,13.001879,77.606707,2026-12-04T20:00,INC0093,Whitefield Main Road,W08,Bengaluru Urban
+C0439,"The bin near the signal is overflowing, stray dogs are pulling it apart. This is the third time I am complaining.",garbage,12.999912,77.604663,2026-12-05T15:00,INC0093,Whitefield Main Road,W08,Bengaluru Urban
+C0440,"Manhole cover is missing near the bank, open drain is dangerous for children.",drainage,12.928607,77.601526,2026-12-02T07:00,INC0094,Koramangala 5th Block,W07,Bengaluru Urban
+C0441,The pavement at Jayanagar 4th Block near the metro station is dug up and not restored for 14 days. Nobody is responding to this.,footpath,12.936731,77.611027,2026-12-04T14:00,INC0095,Jayanagar 4th Block,W09,Bengaluru Urban
+C0442,"Footpath near the metro station on Jayanagar 4th Block is broken, people are walking on the road.",footpath,12.937579,77.611323,2026-12-02T08:00,INC0095,Jayanagar 4th Block,W09,Bengaluru Urban
+C0443,The pavement at Jayanagar 4th Block near the metro station is dug up and not restored for 14 days.,footpath,12.936585,77.611193,2026-12-03T18:00,INC0095,Jayanagar 4th Block,W09,Bengaluru Urban
+C0444,"Drain is blocked near the vegetable market on Koramangala 5th Block, sewage is overflowing on the road.",drainage,13.030241,77.621476,2026-12-04T15:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0445,"Drain is blocked near the vegetable market on Koramangala 5th Block, sewage is overflowing on the road. This is the third time I am complaining.",drainage,13.030226,77.623144,2026-12-03T08:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0446,"Sewage water is flowing near the vegetable market for 22 days, unbearable smell.",drainage,13.031171,77.62142,2026-12-05T18:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0447,"Sewage water is flowing near the vegetable market for 19 days, unbearable smell.",drainage,13.02978,77.621705,2026-12-04T13:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0448,"Drain is blocked near the vegetable market on Koramangala 5th Block, sewage is overflowing on the road.",drainage,13.028264,77.624058,2026-12-02T18:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0449,"Sewage water is flowing near the vegetable market for 8 days, unbearable smell.",drainage,13.028382,77.622425,2026-12-05T07:00,INC0096,Koramangala 5th Block,W07,Bengaluru Urban
+C0450,"Dogs near the apartment block have become aggressive, one person was bitten last week. Kindly take action.",stray_animals,13.005769,77.537277,2026-12-06T03:00,INC0097,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0451,"Dogs near the apartment block have become aggressive, one person was bitten last week. It is very dangerous for children and old people.",stray_animals,13.00299,77.537794,2026-12-06T02:00,INC0097,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0452,"Many stray dogs near the apartment block, children are scared to walk to school.",stray_animals,13.003332,77.538412,2026-12-02T05:00,INC0097,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0453,"Dogs near the apartment block have become aggressive, one person was bitten last week.",stray_animals,13.005176,77.537277,2026-12-05T00:00,INC0097,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0454,There is a leak near the bakery and the whole road is flooded with clean water. Kindly take action.,water_leak,13.022078,77.584196,2026-12-03T17:00,INC0098,Hosur Road,W10,Bengaluru Urban
+C0455,There is a leak near the bakery and the whole rod is flooded with clean watter. This is the third time I am complaining.,water_leak,13.022302,77.583076,2026-12-04T20:00,INC0098,Hosur Road,W10,Bengaluru Urban
+C0456,There is a leak near the bakery and the whole road is flooded with clean water. Kindly take action.,water_leak,13.024218,77.583057,2026-12-02T20:00,INC0098,Hosur Road,W10,Bengaluru Urban
+C0457,"Broken watter main at Hosur Road near the bakery, drinking watter is being wasted for 10 days.",water_leak,13.023062,77.583564,2026-12-02T23:00,INC0098,Hosur Road,W10,Bengaluru Urban
+C0458,There is a leak near the bakery and the whole road is flooded with clean water.,water_leak,13.022196,77.581679,2026-12-04T06:00,INC0098,Hosur Road,W10,Bengaluru Urban
+C0459,Please fix the crater on Malleshwaram 8th Cross near the apartment block. Cars are swerving into the next lane.,pothole,13.024073,77.555528,2026-12-03T11:00,INC0099,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0460,Someone is dumping waste near the hospital entrance and it is piling up on the footpath.,garbage,12.996199,77.552356,2026-12-06T06:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0461,Someone is dumping waste near the hospital entrance and it is piling up on the footpath.,garbage,12.997563,77.552044,2026-12-03T11:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0462,"The bin near the hospital entrance is overflowing, stray dogs are pulling it apart.",garbage,12.997598,77.552869,2026-12-02T00:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0463,"The bin near the hospital entrance is overflowing, stray dogs are pulling it apart.",garbage,12.997061,77.553005,2026-12-06T03:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0464,"The bin near the hospital entrance is overflowing, stray dogs are pulling it apart.",garbage,12.996702,77.551173,2026-12-04T18:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0465,Someone is dumping waste near the hospital entrance and it is piling up on the footpath.,garbage,12.997874,77.552125,2026-12-04T01:00,INC0100,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0466,"No lighting near the petrol bunk, whole stretch of Outer Ring Road is dark at night. It is very dangerous for children and old people.",streetlight,12.955785,77.602354,2026-12-01T08:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0467,"Street lights near the petrol bunk on Outer Ring Road are not working for 22 days, it is pitch dark.",streetlight,12.954779,77.604311,2026-12-04T11:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0468,"No lighting near the petrol bunk, whole stretch of Outer Ring Road is dark at night.",streetlight,12.95472,77.602261,2026-12-06T07:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0469,"Street lights near the petrol bunk on Outer Ring Road are not working for 12 days, it is pitch dark.",streetlight,12.954939,77.60384,2026-12-02T20:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0470,"No lighting near the petrol bunk, whole stretch of Outer Ring Road is dark at night.",streetlight,12.954783,77.602651,2026-12-01T16:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0471,"Street lights near the petrol bunk on Outer Ring Road are not working for 25 days, it is pitch dark. Please look into it urgently.",streetlight,12.954805,77.603145,2026-12-02T12:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0472,"No lighting near the petrol bunk, whole stretch of Outer Ring Road is dark at night.",streetlight,12.955242,77.602134,2026-12-04T18:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0473,"Street lights near the petrol bunk on Outer Ring Road are not working for 20 days, it is pitch dark. Kindly take action.",streetlight,12.95591,77.603232,2026-12-02T08:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0474,"Street lights near the petrol bunk on Outer Ring Road are not working for 21 days, it is pitch dark. Kindly take action.",streetlight,12.955548,77.601608,2026-12-06T02:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0475,"No lighting near the petrol bunk, whole stretch of Outer Ring Road is dark at night.",streetlight,12.955498,77.603699,2026-12-02T09:00,INC0101,Outer Ring Road,W04,Bengaluru Urban
+C0476,"Sewage water is flowing near the water tank for 13 days, unbearable smell. Please look into it urgently.",drainage,13.022418,77.622046,2026-12-04T04:00,INC0102,Whitefield Main Road,W08,Bengaluru Urban
+C0477,"Drain is blocked near the water tank on Whitefield Main Road, sewage is overflowing on the road.",drainage,13.02239,77.622778,2026-12-02T23:00,INC0102,Whitefield Main Road,W08,Bengaluru Urban
+C0478,"Sewage water is flowing near the water tank for 3 days, unbearable smell.",drainage,13.021756,77.619892,2026-12-05T03:00,INC0102,Whitefield Main Road,W08,Bengaluru Urban
+C0479,"Drain is blocked near the water tank on Whitefield Main Road, sewage is overflowing on the road. Please look into it urgently.",drainage,13.021585,77.622457,2026-12-03T22:00,INC0102,Whitefield Main Road,W08,Bengaluru Urban
+C0480,"Sewage water is flowing near the water tank for 12 days, unbearable smell.",drainage,13.022959,77.620189,2026-12-01T21:00,INC0102,Whitefield Main Road,W08,Bengaluru Urban
+C0481,"Manhole cover is missing near the park, open drain is dangerous for children. It is very dangerous for children and old people.",drainage,12.954755,77.613012,2026-12-05T15:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0482,The storm drain at Hosur Road near the park is choked with silt and the road floods. Please look into it urgently.,drainage,12.954314,77.612996,2026-12-01T09:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0483,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.954276,77.614601,2026-12-05T21:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0484,The storm drain at Hosur Road near the park is choked with silt and the road floods.,drainage,12.954012,77.613778,2026-12-02T10:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0485,"Manhole cover is missing near the park, open drain is dangerous for children. This is the third time I am complaining.",drainage,12.95287,77.613633,2026-12-02T00:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0486,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.954467,77.613981,2026-12-03T16:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0487,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.95397,77.61306,2026-12-04T22:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0488,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.953973,77.612285,2026-12-06T04:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0489,The storm drain at Hosur Road near the park is choked with silt and the road floods.,drainage,12.954958,77.614527,2026-12-01T08:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0490,The storm drain at Hosur Road near the park is choked with silt and the road floods.,drainage,12.95446,77.614084,2026-12-01T12:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0491,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.952561,77.613259,2026-12-03T11:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0492,"Manhole cover is missing near the park, open drain is dangerous for children.",drainage,12.954226,77.613594,2026-12-03T12:00,INC0103,Hosur Road,W10,Bengaluru Urban
+C0493,"Street lights near the bakery on Sarjapur Road are not working for 7 days, it is pitch dark. It is very dangerous for children and old people.",streetlight,13.002491,77.545875,2026-12-05T12:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0494,Three street lights are off near the bakery. Please repair them. Please look into it urgently.,streetlight,13.003419,77.547065,2026-12-04T15:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0495,"Street lights near the bakery on Sarjapur Road are not working for 24 days, it is pitch dark. It is very dangerous for children and old people.",streetlight,13.002326,77.54757,2026-12-04T07:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0496,"Street lights near the bakery on Sarjapur Road are not working for 2 days, it is pitch dark. It is very dangerous for children and old people.",streetlight,13.002328,77.545924,2026-12-04T19:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0497,"Street lights near the bakery on Sarjapur Road are not working for 23 days, it is pitch dark.",streetlight,13.003884,77.547196,2026-12-03T05:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0498,"Street lights near the bakery on Sarjapur Road are not working for 4 days, it is pitch dark.",streetlight,13.003499,77.545862,2026-12-03T07:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0499,Three street lights are off near the bakery. Please repair them. This is the third time I am complaining.,streetlight,13.002774,77.548494,2026-12-05T10:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0500,"Street lights near the bakery on Sarjapur Road are not working for 2 days, it is pitch dark. Please look into it urgently.",streetlight,13.003032,77.547354,2026-12-04T02:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0501,Three street lights are off near the bakery. Please repair them.,streetlight,13.002678,77.54619,2026-12-05T09:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0502,"Street lights near the bakery on Sarjapur Road are not working for 2 days, it is pitch dark.",streetlight,13.001046,77.547601,2026-12-05T20:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0503,Three street lights are off near the bakery. Please repair them.,streetlight,13.003783,77.546883,2026-12-05T02:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0504,"Street lights near the bakery on Sarjapur Road are not working for 10 days, it is pitch dark.",streetlight,13.00104,77.546705,2026-12-02T04:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0505,Three street lights are off near the bakery. Please repair them.,streetlight,13.003751,77.547845,2026-12-05T19:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0506,Three street lights are off near the bakery. Please repair them.,streetlight,13.002568,77.54658,2026-12-04T05:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0507,Three street lights are off near the bakery. Please repair them. Nobody is responding to this.,streetlight,13.003338,77.547154,2026-12-01T21:00,INC0104,Sarjapur Road,W06,Bengaluru Urban
+C0508,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.95577,77.600387,2026-12-03T12:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0509,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane. This is the third time I am complaining.,pothole,12.956812,77.599717,2026-12-03T15:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0510,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.954654,77.600418,2026-12-02T20:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0511,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.956754,77.599497,2026-12-04T15:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0512,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane. Please look into it urgently.,pothole,12.955067,77.597765,2026-12-01T16:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0513,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.954494,77.599055,2026-12-04T01:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0514,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.95492,77.598758,2026-12-05T01:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0515,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.956739,77.598956,2026-12-03T01:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0516,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.954475,77.5982,2026-12-03T04:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0517,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night.,pothole,12.954373,77.597842,2026-12-05T12:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0518,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.954446,77.600522,2026-12-03T09:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0519,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night. It is very dangerous for children and old people.,pothole,12.954349,77.597618,2026-12-05T21:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0520,Please fix the crater on Yelahanka Main Road near the hospital entrance. Cars are swerving into the next lane.,pothole,12.95457,77.599938,2026-12-02T16:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0521,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night. Please look into it urgently.,pothole,12.956883,77.598071,2026-12-05T09:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0522,Road near the hospital entrance on Yelahanka Main Road is badly damaged. Water collects inside and it is dangerous at night. Nobody is responding to this.,pothole,12.956443,77.600133,2026-12-02T14:00,INC0105,Yelahanka Main Road,W09,Bengaluru Urban
+C0523,"Dogs near the vegetable market have become aggressive, one person was bitten last week.",stray_animals,12.922382,77.580055,2026-12-03T22:00,INC0106,Jayanagar 4th Block,W09,Bengaluru Urban
+C0524,"Pack of stray dogs near the vegetable market on Jayanagar 4th Block, they chase two-wheelers at night. Kindly take action.",stray_animals,12.924782,77.579667,2026-12-01T15:00,INC0106,Jayanagar 4th Block,W09,Bengaluru Urban
+C0525,"Pack of stray dogs near the vegetable market on Jayanagar 4th Block, they chase two-wheelers at night. This is the third time I am complaining.",stray_animals,12.92277,77.579405,2026-12-01T15:00,INC0106,Jayanagar 4th Block,W09,Bengaluru Urban
+C0526,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 5 days. Kindly take action.",pothole,12.978364,77.638038,2026-12-05T22:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0527,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 8 days. Kindly take action.",pothole,12.980417,77.638909,2026-12-05T05:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0528,The road surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.977938,77.638368,2026-12-05T13:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0529,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 4 days. Kindly take action.",pothole,12.978185,77.637559,2026-12-04T19:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0530,The road surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.979256,77.638228,2026-12-03T23:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0531,The road surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.980306,77.638492,2026-12-01T13:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0532,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 23 days.",pothole,12.978325,77.63932,2026-12-06T03:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0533,The road surface at Outer Ring Road near the bakery has broken up completely after the rain. Please look into it urgently.,pothole,12.980571,77.640044,2026-12-02T22:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0534,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 20 days. Please look into it urgently.",pothole,12.979682,77.637564,2026-12-03T21:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0535,The road surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.98049,77.639002,2026-12-02T11:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0536,The road surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.980643,77.638896,2026-12-02T12:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0537,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 3 days.",pothole,12.979651,77.637595,2026-12-03T07:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0538,The rod surface at Outer Ring Road near the bakery has broken up completely after the rain.,pothole,12.979467,77.638299,2026-12-03T18:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0539,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 19 days.",pothole,12.978428,77.639212,2026-12-02T19:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0540,"There is a big hole in the road at Outer Ring Road close to the bakery, it has been there for 6 days.",pothole,12.97805,77.63849,2026-12-05T08:00,INC0107,Outer Ring Road,W04,Bengaluru Urban
+C0541,"There is a big hole in the road at Outer Ring Road close to the metro station, it has been there for 29 days. This is the third time I am complaining.",pothole,12.982507,77.587675,2026-12-03T15:00,INC0108,Outer Ring Road,W04,Bengaluru Urban
+C0542,"There is a big hole in the rod at Outer Ring Road close to the metro station, it has been there for 2 days.",pothole,12.982631,77.587916,2026-12-02T01:00,INC0108,Outer Ring Road,W04,Bengaluru Urban
+C0543,Huge pothole on Outer Ring Road near the metro station. Two-wheelers are skidding every morning.,pothole,12.982792,77.58935,2026-12-04T01:00,INC0108,Outer Ring Road,W04,Bengaluru Urban
+C0544,"Dogs near the petrol bunk have become aggressive, one person was bitten last week. This is the third time I am complaining.",stray_animals,12.974295,77.616754,2026-12-02T16:00,INC0109,Outer Ring Road,W04,Bengaluru Urban
+C0545,"Dogs near the petrol bunk have become aggressive, one person was bitten last week.",stray_animals,12.975782,77.614898,2026-12-05T06:00,INC0109,Outer Ring Road,W04,Bengaluru Urban
+C0546,"Dogs near the petrol bunk have become aggressive, one person was bitten last week.",stray_animals,12.974734,77.617438,2026-12-03T16:00,INC0109,Outer Ring Road,W04,Bengaluru Urban
+C0547,"Manhole cover is missing near the signal, open drain is dangerous for children.",drainage,13.026346,77.630268,2026-12-06T03:00,INC0110,Koramangala 5th Block,W07,Bengaluru Urban
+C0548,The storm drain at Koramangala 5th Block near the signal is choked with silt and the road floods.,drainage,13.027109,77.629684,2026-12-02T00:00,INC0110,Koramangala 5th Block,W07,Bengaluru Urban
+C0549,Tree has fallen across Koramangala 5th Block near the petrol bunk and is blocking one full lane. It is very dangerous for children and old people.,tree_fall,12.915377,77.551048,2026-12-03T04:00,INC0111,Koramangala 5th Block,W07,Bengaluru Urban
+C0550,Tree has fallen across Koramangala 5th Block near the petrol bunk and is blocking one full lane. Kindly take action.,tree_fall,12.91641,77.551763,2026-12-03T10:00,INC0111,Koramangala 5th Block,W07,Bengaluru Urban
+C0551,Tree has fallen across Koramangala 5th Block near the petrol bunk and is blocking one full lane.,tree_fall,12.916887,77.551346,2026-12-04T17:00,INC0111,Koramangala 5th Block,W07,Bengaluru Urban
+C0552,"Broken water main at Malleshwaram 8th Cross near the signal, drinking water is being wasted for 21 days.",water_leak,13.004343,77.569338,2026-12-06T02:00,INC0112,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0553,"Broken water main at Malleshwaram 8th Cross near the signal, drinking water is being wasted for 21 days.",water_leak,13.00286,77.569412,2026-12-01T08:00,INC0112,Malleshwaram 8th Cross,W11,Bengaluru Urban
+C0554,"The signal near the college gate is stuck on red for 2 days, long queues. Please look into it urgently.",signal,12.93384,77.55449,2026-12-03T02:00,INC0113,MG Road,W11,Bengaluru Urban
+C0555,"The signal near the college gate is stuck on red for 18 days, long queues. This is the third time I am complaining.",signal,12.932367,77.55482,2026-12-01T15:00,INC0113,MG Road,W11,Bengaluru Urban
+C0556,"The signal near the college gate is stuck on red for 10 days, long queues. Please look into it urgently.",signal,12.931087,77.556965,2026-12-02T00:00,INC0113,MG Road,W11,Bengaluru Urban
+C0557,"Traffic signal at MG Road near the college gate is not working, total chaos in the morning.",signal,12.932746,77.557013,2026-12-05T15:00,INC0113,MG Road,W11,Bengaluru Urban
+C0558,"The signal near the college gate is stuck on red for 26 days, long queues. Kindly take action.",signal,12.933081,77.554733,2026-12-05T14:00,INC0113,MG Road,W11,Bengaluru Urban
+C0559,"The signal near the college gate is stuck on red for 27 days, long queues.",signal,12.931387,77.556426,2026-12-03T17:00,INC0113,MG Road,W11,Bengaluru Urban
+C0560,"Traffic signal at MG Road near the college gate is not working, total chaos in the morning.",signal,12.933405,77.55546,2026-12-03T15:00,INC0113,MG Road,W11,Bengaluru Urban
+C0561,"The signal near the college gate is stuck on red for 2 days, long queues. It is very dangerous for children and old people.",signal,12.93345,77.555416,2026-12-05T08:00,INC0113,MG Road,W11,Bengaluru Urban
+C0562,"Traffic signal at MG Road near the college gate is not working, total chaos in the morning.",signal,12.933104,77.554137,2026-12-05T04:00,INC0113,MG Road,W11,Bengaluru Urban
+C0563,"The signal near the college gate is stuck on red for 9 days, long queues.",signal,12.933084,77.555407,2026-12-02T08:00,INC0113,MG Road,W11,Bengaluru Urban
+C0564,Tree has fallen across Outer Ring Road near the vegetable market and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.930809,77.560525,2026-12-01T14:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0565,Tree has fallen across Outer Ring Road near the vegetable market and is blocking one full lane. Nobody is responding to this.,tree_fall,12.931613,77.561643,2026-12-02T09:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0566,Tree has fallen across Outer Ring Road near the vegetable market and is blocking one full lane.,tree_fall,12.931591,77.562315,2026-12-03T20:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0567,Tree has fallen across Outer Ring Road near the vegetable market and is blocking one full lane. Please look into it urgently.,tree_fall,12.930293,77.560457,2026-12-05T14:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0568,"Fallen tree near the vegetable market for 16 days, no one has cleared it. Kindly take action.",tree_fall,12.930237,77.562373,2026-12-04T04:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0569,Tree has fallen across Outer Ring Road near the vegetable market and is blocking one full lane.,tree_fall,12.930838,77.560572,2026-12-03T18:00,INC0114,Outer Ring Road,W04,Bengaluru Urban
+C0570,"There is a big hole in the rod at Hebbal Flyover close to the vegetable market, it has been there for 16 days.",pothole,13.015057,77.648866,2026-12-04T20:00,INC0115,Hebbal Flyover,W08,Bengaluru Urban
+C0571,Huge pothole on Hebbal Flyover near the vegetable market. Two-wheelers are skidding every morning.,pothole,13.015177,77.648456,2026-12-05T06:00,INC0115,Hebbal Flyover,W08,Bengaluru Urban
+C0572,"There is a big hole in the road at Hebbal Flyover close to the vegetable market, it has been there for 3 days. Nobody is responding to this.",pothole,13.015185,77.647257,2026-12-05T16:00,INC0115,Hebbal Flyover,W08,Bengaluru Urban
+C0573,Huge pothole on Hebbal Flyover near the vegetable market. Two-wheelers are skidding every morning. Kindly take action.,pothole,13.014362,77.647323,2026-12-01T23:00,INC0115,Hebbal Flyover,W08,Bengaluru Urban
+C0574,"Tree uprooted near the park after the storm, blocking the footpath. Nobody is responding to this.",tree_fall,12.942114,77.623374,2026-12-05T03:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0575,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane.,tree_fall,12.943995,77.623452,2026-12-05T23:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0576,"Tree uprooted near the park after the storm, blocking the footpath. This is the third time I am complaining.",tree_fall,12.943691,77.624065,2026-12-05T21:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0577,"Tree uprooted near the park after the storm, blocking the footpath. This is the third time I am complaining.",tree_fall,12.943227,77.622148,2026-12-01T08:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0578,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.943946,77.624835,2026-12-03T01:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0579,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane. This is the third time I am complaining.,tree_fall,12.942153,77.623832,2026-12-03T10:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0580,"Tree uprooted near the park after the storm, blocking the footpath. Nobody is responding to this.",tree_fall,12.943276,77.624247,2026-12-05T10:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0581,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane.,tree_fall,12.94422,77.624163,2026-12-05T08:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0582,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane. It is very dangerous for children and old people.,tree_fall,12.94239,77.624498,2026-12-02T01:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0583,Tree has fallen across Jayanagar 4th Block near the park and is blocking one full lane.,tree_fall,12.941413,77.624666,2026-12-02T06:00,INC0116,Jayanagar 4th Block,W09,Bengaluru Urban
+C0584,"Signal timing near the signal is wrong, only ten seconds green and huge jam.",signal,13.017124,77.600724,2026-12-05T05:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0585,"Signal timing near the signal is wrong, only ten seconds green and huge jam. Please look into it urgently.",signal,13.017537,77.600921,2026-12-01T11:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0586,"The signal near the signal is stuck on red for 13 days, long queues. Please look into it urgently.",signal,13.015035,77.600791,2026-12-04T17:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0587,"Signal timing near the signal is wrong, only ten seconds green and huge jam.",signal,13.015807,77.600109,2026-12-06T02:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0588,"Signal timing near the signal is wrong, only ten seconds green and huge jam.",signal,13.015811,77.600834,2026-12-04T09:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0589,"The signal near the signal is stuck on red for 21 days, long queues.",signal,13.016433,77.599664,2026-12-03T13:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0590,"The signal near the signal is stuck on red for 30 days, long queues.",signal,13.015502,77.59984,2026-12-06T06:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0591,"The signal near the signal is stuck on red for 22 days, long queues.",signal,13.01665,77.599509,2026-12-05T03:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0592,"The signal near the signal is stuck on red for 15 days, long queues.",signal,13.01575,77.599757,2026-12-05T07:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0593,"Signal timing near the signal is wrong, only ten seconds green and huge jam. It is very dangerous for children and old people.",signal,13.015534,77.600861,2026-12-05T06:00,INC0117,Old Airport Road,W02,Bengaluru Urban
+C0594,"Garbage is not collected near the apartment block on Old Airport Road for 17 days, terrible smell.",garbage,12.936312,77.569741,2026-12-03T08:00,INC0118,Old Airport Road,W02,Bengaluru Urban
+C0595,"Garbage is not collected near the apartment block on Old Airport Road for 7 days, terrible smell. It is very dangerous for children and old people.",garbage,12.934645,77.571019,2026-12-01T14:00,INC0118,Old Airport Road,W02,Bengaluru Urban
+C0596,Tree has fallen across Outer Ring Road near the park and is blocking one full lane.,tree_fall,13.01288,77.619283,2026-12-03T16:00,INC0119,Outer Ring Road,W04,Bengaluru Urban
+C0597,Tree has fallen across Outer Ring Road near the park and is blocking one full lane. This is the third time I am complaining.,tree_fall,13.012941,77.619472,2026-12-04T16:00,INC0119,Outer Ring Road,W04,Bengaluru Urban
+C0598,"Fallen tree near the park for 3 days, no one has cleared it. Please look into it urgently.",tree_fall,13.014949,77.619319,2026-12-05T12:00,INC0119,Outer Ring Road,W04,Bengaluru Urban
+C0599,Tree has fallen across Outer Ring Road near the park and is blocking one full lane. It is very dangerous for children and old people.,tree_fall,13.012936,77.619348,2026-12-05T23:00,INC0119,Outer Ring Road,W04,Bengaluru Urban
+C0600,Tree has fallen across Outer Ring Road near the park and is blocking one full lane.,tree_fall,13.013627,77.620606,2026-12-02T11:00,INC0119,Outer Ring Road,W04,Bengaluru Urban
+C0601,"Water supply is stopped without any notice in our area, we have small children at home.",no_water,12.897579,77.687287,2026-12-17T13:00,INC0120,Sarjapur Road,W06,Bengaluru Urban
+C0602,"No water coming to our houses since 1 days, the whole street is affected.",no_water,12.904278,77.684718,2026-12-16T19:00,INC0120,Sarjapur Road,W06,Bengaluru Urban
+C0603,"Our taps have been dry since 4 days, please restore water supply.",no_water,12.897559,77.683726,2026-12-17T17:00,INC0120,Sarjapur Road,W06,Bengaluru Urban
+C0604,"There is no water supply in our street since 6 days, we are buying cans.",no_water,12.89799,77.684786,2026-12-18T06:00,INC0120,Sarjapur Road,W06,Bengaluru Urban
+C0605,"No water coming to our houses since 4 days, the whole street is affected.",no_water,12.897397,77.684769,2026-12-17T04:00,INC0121,Sarjapur Road,W06,Bengaluru Urban
+C0606,No water in our area from yesterday morning. Taps are completely dry.,no_water,12.900353,77.687325,2026-12-17T05:00,INC0121,Sarjapur Road,W06,Bengaluru Urban
+C0607,"Water supply has stopped in our block for 6 days, no one informed us.",no_water,12.903529,77.684446,2026-12-17T06:00,INC0121,Sarjapur Road,W06,Bengaluru Urban
+C0608,"No water coming to our houses since 2 days, the whole street is affected.",no_water,12.899979,77.687382,2026-12-15T21:00,INC0121,Sarjapur Road,W06,Bengaluru Urban
+C0609,"No water coming to our houses since 1 days, the whole street is affected.",no_water,12.901952,77.686971,2026-12-17T03:00,INC0121,Sarjapur Road,W06,Bengaluru Urban
+C0610,"Our taps have been dry since 6 days, please restore water supply.",no_water,12.933288,77.581493,2026-12-22T04:00,INC0122,Jayanagar 4th Block,W04,Bengaluru Urban
+C0611,No water in our area from yesterday morning. Taps are completely dry.,no_water,12.926555,77.581002,2026-12-22T20:00,INC0122,Jayanagar 4th Block,W04,Bengaluru Urban
+C0612,"Water supply has stopped in our block for 4 days, no one informed us.",no_water,12.928204,77.586441,2026-12-21T20:00,INC0122,Jayanagar 4th Block,W04,Bengaluru Urban
+C0613,"No water coming to our houses since 4 days, the whole street is affected.",no_water,12.92722,77.581336,2026-12-22T20:00,INC0122,Jayanagar 4th Block,W04,Bengaluru Urban
+C0614,"No water coming to our houses since 6 days, the whole street is affected.",no_water,12.932213,77.585147,2026-12-16T06:00,INC0123,Jayanagar 4th Block,W04,Bengaluru Urban
+C0615,"Water supply is stopped without any notice in our area, we have small children at home.",no_water,12.930655,77.583239,2026-12-16T14:00,INC0123,Jayanagar 4th Block,W04,Bengaluru Urban
+C0616,"There is no water supply in our street since 1 days, we are buying cans.",no_water,12.933457,77.582393,2026-12-15T13:00,INC0123,Jayanagar 4th Block,W04,Bengaluru Urban
+C0617,"There is no water supply in our street since 3 days, we are buying cans.",no_water,12.931077,77.586545,2026-12-16T13:00,INC0123,Jayanagar 4th Block,W04,Bengaluru Urban
+C0618,"Water supply is stopped without any notice in our area, we have small children at home.",no_water,12.965981,77.749694,2026-12-21T00:00,INC0124,Whitefield Main Road,W11,Bengaluru Urban
+C0619,"No water coming to our houses since 1 days, the whole street is affected.",no_water,12.96975,77.747746,2026-12-21T08:00,INC0124,Whitefield Main Road,W11,Bengaluru Urban
+C0620,No water in our area from yesterday morning. Taps are completely dry.,no_water,12.968983,77.753335,2026-12-21T21:00,INC0124,Whitefield Main Road,W11,Bengaluru Urban
+C0621,"There is no water supply in our street since 2 days, we are buying cans.",no_water,12.969393,77.750396,2026-12-20T22:00,INC0124,Whitefield Main Road,W11,Bengaluru Urban
+C0622,"Water supply has stopped in our block for 4 days, no one informed us.",no_water,12.973692,77.751462,2026-12-22T16:00,INC0125,Whitefield Main Road,W11,Bengaluru Urban
+C0623,No water in our area from yesterday morning. Taps are completely dry.,no_water,12.966464,77.74721,2026-12-22T06:00,INC0125,Whitefield Main Road,W11,Bengaluru Urban
+C0624,"There is no water supply in our street since 4 days, we are buying cans.",no_water,12.972449,77.747459,2026-12-22T10:00,INC0125,Whitefield Main Road,W11,Bengaluru Urban
+C0625,"There is no water supply in our street since 2 days, we are buying cans.",no_water,12.969152,77.748954,2026-12-23T04:00,INC0125,Whitefield Main Road,W11,Bengaluru Urban
+C0626,"No water coming to our houses since 1 days, the whole street is affected.",no_water,12.907853,77.624968,2026-12-18T03:00,INC0126,Hosur Road,W09,Bengaluru Urban
+C0627,"Our taps have been dry since 4 days, please restore water supply.",no_water,12.907392,77.618828,2026-12-18T08:00,INC0126,Hosur Road,W09,Bengaluru Urban
+C0628,"Our taps have been dry since 1 days, please restore water supply.",no_water,12.905725,77.625877,2026-12-17T20:00,INC0126,Hosur Road,W09,Bengaluru Urban
+C0629,No water in our area from yesterday morning. Taps are completely dry.,no_water,12.90692,77.618421,2026-12-16T16:00,INC0126,Hosur Road,W09,Bengaluru Urban
+C0630,"There is no water supply in our street since 3 days, we are buying cans.",no_water,12.90911,77.618563,2026-12-17T05:00,INC0127,Hosur Road,W09,Bengaluru Urban
+C0631,"No water coming to our houses since 4 days, the whole street is affected.",no_water,12.905388,77.620018,2026-12-17T14:00,INC0127,Hosur Road,W09,Bengaluru Urban
+C0632,"No water coming to our houses since 3 days, the whole street is affected.",no_water,12.907993,77.618923,2026-12-17T23:00,INC0127,Hosur Road,W09,Bengaluru Urban
+C0633,"Our taps have been dry since 4 days, please restore water supply.",no_water,12.908071,77.618687,2026-12-16T22:00,INC0127,Hosur Road,W09,Bengaluru Urban
+C0634,"Water supply is stopped without any notice in our area, we have small children at home.",no_water,12.910123,77.621829,2026-12-17T02:00,INC0127,Hosur Road,W09,Bengaluru Urban

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CityPulse AI — Proof-First Civic Triage Command Center</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- TOP DARK NAVY COMMAND HEADER -->
+  <header class="cmd-header">
+    <div class="cmd-header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">CityPulse <span class="brand-accent">AI</span></div>
+          <div class="brand-sub">Proof-First Reverse Triage Engine</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Main Navigation">
+        <button class="nav-tab active" data-tab="intake" role="tab">Citizen Intake</button>
+        <button class="nav-tab" data-tab="officer" role="tab">Officer Desk</button>
+        <button class="nav-tab" data-tab="map" role="tab">Command Map</button>
+        <button class="nav-tab" data-tab="mllab" role="tab">ML Lab</button>
+        <button class="nav-tab" data-tab="scorecard" role="tab">Shadow Scorecard</button>
+      </nav>
+
+      <div class="header-status">
+        <span class="status-pill pill-model" id="modelBadge" title="Active classifier version">Model v1</span>
+        <span class="status-pill pill-data" id="dataModeBadge" title="Seeded sample vs live records">600 Sample • 0 Live</span>
+        <span class="status-pill pill-sync" id="syncBadge" title="Real-time WebSocket status">
+          <span class="sync-dot" id="syncDot"></span>
+          <span id="syncText">Connecting...</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- GLOBAL KPI STRIP -->
+  <section class="kpi-strip" id="kpiStrip">
+    <div class="kpi-card">
+      <div class="kpi-label">Active Clusters</div>
+      <div class="kpi-val" id="kpiClusters">—</div>
+      <div class="kpi-meta" id="kpiCutoffs">Dynamic P80/P50</div>
+    </div>
+    <div class="kpi-card kpi-p0">
+      <div class="kpi-label">Track 1 • P0 Crisis</div>
+      <div class="kpi-val" id="kpiP0">—</div>
+      <div class="kpi-meta">Life-safety override</div>
+    </div>
+    <div class="kpi-card kpi-p1">
+      <div class="kpi-label">Track 2 • P1 Systemic</div>
+      <div class="kpi-val" id="kpiP1">—</div>
+      <div class="kpi-meta">Volume &amp; burst hotspots</div>
+    </div>
+    <div class="kpi-card kpi-p2">
+      <div class="kpi-label">Track 2 • P2 Routine</div>
+      <div class="kpi-val" id="kpiP2">—</div>
+      <div class="kpi-meta">Standard SLA queue</div>
+    </div>
+    <div class="kpi-card kpi-teal">
+      <div class="kpi-label">Causal Links Found</div>
+      <div class="kpi-val" id="kpiCausal">—</div>
+      <div class="kpi-meta">Symptom → Root Cause</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Embedding Engine</div>
+      <div class="kpi-val kpi-val-sm" id="kpiBackend">—</div>
+      <div class="kpi-meta" id="kpiThreshold">Thr — • Rad —m</div>
+    </div>
+  </section>
+
+  <!-- TOAST NOTIFICATION BAR -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- MAIN CONTENT WORKSPACE -->
+  <main class="workspace">
+    <!-- TAB 1: CITIZEN INTAKE -->
+    <section class="tab-panel active" id="tab-intake">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Report a Civic Issue</h2>
+              <p class="card-sub">3-Gate Semantic Intake with PII Protection, GPS/Landmark Resolution &amp; Instant Counterfactual Proof</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="voiceBtn" title="Use browser voice-to-text">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+              Voice Input
+            </button>
+          </div>
+
+          <form id="intakeForm" class="form-stack">
+            <div class="field">
+              <label for="intakeText">Complaint Description</label>
+              <textarea id="intakeText" rows="3" placeholder="e.g., Water pipe burst flooding curb near Main Bakery, call 9876543210..." required></textarea>
+              <div class="hint" id="voiceHint">Supports civic abbreviations (rd, nr, st, elec, opp), PII masking, multi-issue splitting &amp; negation guards.</div>
+            </div>
+
+            <div class="preset-row">
+              <span class="preset-label">Quick Try:</span>
+              <button type="button" class="chip" data-preset="pipe">Bakery Pipe Leak</button>
+              <button type="button" class="chip" data-preset="wire">School Live Wire (P0)</button>
+              <button type="button" class="chip" data-preset="negation">Negation Guard Test</button>
+              <button type="button" class="chip" data-preset="multi">Multi-Issue Report</button>
+              <button type="button" class="chip" data-preset="pii">PII Redaction Test</button>
+            </div>
+
+            <div class="grid-2-tight">
+              <div class="field">
+                <label for="intakeLandmark">Landmark Selector</label>
+                <select id="intakeLandmark">
+                  <option value="">— Use GPS / Auto-Detect —</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="intakeCaller">Caller ID</label>
+                <input type="text" id="intakeCaller" value="CALL-CITIZEN-1" />
+              </div>
+            </div>
+
+            <div class="grid-2-tight">
+              <div class="field">
+                <label for="intakeLat">Latitude (optional)</label>
+                <input type="number" step="0.000001" id="intakeLat" placeholder="17.734200" />
+              </div>
+              <div class="field">
+                <label for="intakeLon">Longitude (optional)</label>
+                <input type="number" step="0.000001" id="intakeLon" placeholder="83.318600" />
+              </div>
+            </div>
+
+            <div class="mini-map-wrap">
+              <div class="mini-map-label">Click on map to pick exact GPS location:</div>
+              <div id="intakeMap" class="mini-map"></div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submitIntakeBtn">Submit &amp; Run Reverse Triage</button>
+              <button type="button" class="btn btn-ghost" id="clearIntakeBtn">Clear</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="stack-col">
+          <!-- INSTANT TRIAGE REPLY CARD -->
+          <div class="card" id="intakeResultCard">
+            <div class="card-header">
+              <h2>Instant Triage Proof</h2>
+              <span class="badge badge-neutral" id="intakeResultBadge">Awaiting report</span>
+            </div>
+            <div id="intakeResultBody" class="empty-state">
+              Submit a complaint on the left to see its assigned incident cluster, Track/Tier routing, SLA target, PII-masked preview, and exact Counterfactual Boundary Proof.
+            </div>
+          </div>
+
+          <!-- TICKET LOOKUP -->
+          <div class="card">
+            <div class="card-header">
+              <h2>Citizen Ticket Lookup</h2>
+              <span class="badge badge-teal">Live DB Query</span>
+            </div>
+            <form id="ticketLookupForm" class="inline-form">
+              <input type="text" id="ticketLookupId" placeholder="Enter record ID (e.g., REC-0001 or LIVE-...)" />
+              <button type="submit" class="btn btn-secondary">Track Ticket</button>
+            </form>
+            <div id="ticketLookupResult" class="lookup-result"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: OFFICER DESK (MULTI-OFFICER SHARED LIVE FRAME) -->
+    <section class="tab-panel" id="tab-officer">
+      <div class="officer-toolbar card">
+        <div class="officer-switch">
+          <span class="toolbar-label">Active Officer Desk:</span>
+          <button type="button" class="seg-btn active" data-officer="Officer A">Officer A — Desk 1</button>
+          <button type="button" class="seg-btn" data-officer="Officer B">Officer B — Desk 2</button>
+        </div>
+        <div class="officer-quick-actions">
+          <button type="button" class="btn btn-teal btn-sm" id="simulateDualCallBtn" title="Fire two simultaneous calls from Officer A & Officer B to prove serialized SQLite WAL merging">
+            Simulate Simultaneous 2-Officer Calls
+          </button>
+          <div class="filter-group">
+            <select id="officerTrackFilter">
+              <option value="">All Tracks</option>
+              <option value="P0">Track 1: P0 Crisis</option>
+              <option value="P1">Track 2: P1 Systemic</option>
+              <option value="P2">Track 2: P2 Routine</option>
+            </select>
+            <select id="officerStatusFilter">
+              <option value="">All Statuses</option>
+              <option value="Open">Open</option>
+              <option value="Crew Assigned">Crew Assigned</option>
+              <option value="Resolved">Resolved</option>
+              <option value="Reopened">Reopened</option>
+            </select>
+            <input type="text" id="officerSearch" placeholder="Search cluster or landmark..." />
+          </div>
+        </div>
+      </div>
+
+      <div class="officer-split">
+        <!-- LEFT: LIVE INCIDENT QUEUE -->
+        <div class="card queue-card">
+          <div class="card-header">
+            <h2>Synced Incident Queue <span class="count-pill" id="queueCount">0</span></h2>
+            <span class="badge badge-teal">Shared Live Frame</span>
+          </div>
+          <div id="clusterQueueList" class="queue-list"></div>
+        </div>
+
+        <!-- RIGHT: SHARED LIVE INCIDENT FRAME INSPECTOR -->
+        <div class="card frame-card" id="incidentFrameCard">
+          <div id="incidentFrameBody" class="empty-state">
+            Select an incident cluster from the queue to inspect its preserved multi-officer raw logs, dual-track priority breakdown, counterfactual flip margins, causal root-cause links, and dispatcher controls.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: COMMAND MAP & ROOT CAUSE -->
+    <section class="tab-panel" id="tab-map">
+      <div class="card recluster-bar">
+        <div class="slider-group">
+          <label>Similarity Threshold <strong id="thrVal">0.62</strong></label>
+          <input type="range" id="thrSlider" min="0.40" max="0.92" step="0.02" value="0.62" />
+        </div>
+        <div class="slider-group">
+          <label>GPS Radius <strong id="radVal">350 m</strong></label>
+          <input type="range" id="radSlider" min="100" max="1200" step="50" value="350" />
+        </div>
+        <div class="slider-group">
+          <label>Acute Time Window <strong id="winVal">6.0 hrs</strong></label>
+          <input type="range" id="winSlider" min="1" max="24" step="1" value="6" />
+        </div>
+        <button type="button" class="btn btn-primary" id="applyReclusterBtn">Recompute 3-Gate Clusters</button>
+      </div>
+
+      <div class="map-layout">
+        <div class="card map-main-card">
+          <div class="card-header">
+            <div>
+              <h2>Live Civic Incident &amp; Root-Cause Map</h2>
+              <p class="card-sub">Red = P0 Life-Safety • Amber = P1 Systemic • Blue = P2 Routine • Dashed Arrows = Causal Symptom → Root Cause</p>
+            </div>
+            <label class="toggle-check">
+              <input type="checkbox" id="showSensitiveZones" checked /> Sensitive Zones
+            </label>
+          </div>
+          <div id="commandMap" class="command-map"></div>
+        </div>
+
+        <div class="stack-col">
+          <div class="card">
+            <div class="card-header">
+              <h2>Causal Chain Explorer</h2>
+              <span class="badge badge-teal" id="causalCountBadge">0 Links</span>
+            </div>
+            <div id="causalChainList" class="causal-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Category Distribution</h2>
+            </div>
+            <div id="categoryChartWrap" class="chart-box">
+              <canvas id="categoryChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ML LAB & SELF-LEARNING -->
+    <section class="tab-panel" id="tab-mllab">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Active Learning Uncertainty Queue</h2>
+              <p class="card-sub">Top uncertain nearby pairs ranked by smallest |p - 0.5| &amp; dense/BM25 disagreement (held-out split locked out)</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="refreshQueueBtn">Refresh</button>
+          </div>
+          <div id="activeLearningList" class="al-list"></div>
+        </div>
+
+        <div class="stack-col">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Closed-Loop Retrain (v1 → vN)</h2>
+                <p class="card-sub">&lt;1s CPU LogisticRegression gated by locked held-out regression guard</p>
+              </div>
+              <button type="button" class="btn btn-primary" id="retrainBtn">1-Click Retrain Model</button>
+            </div>
+            <div id="retrainStatus" class="retrain-box">
+              Label at least 6 clean non-heldout pairs (both Merge &amp; Separate) or perform Officer Merge/Unmerge actions, then retrain. Rejected candidates are automatically rolled back.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Vocabulary Drift Monitor</h2>
+              <span class="badge badge-neutral" id="driftStatusBadge">Checking...</span>
+            </div>
+            <div id="driftPanel"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Model Version History &amp; Regression Guard Log</h2>
+          <span class="badge badge-neutral">Frozen Feature Order</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Version</th>
+                <th>Status</th>
+                <th>Train Pairs</th>
+                <th>Held-Out F1</th>
+                <th>B-Cubed F1</th>
+                <th>Purity</th>
+                <th>ARI</th>
+                <th>P0 Recall</th>
+                <th>Created</th>
+              </tr>
+            </thead>
+            <tbody id="modelVersionsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: SHADOW SCORECARD & AUDIT -->
+    <section class="tab-panel" id="tab-scorecard">
+      <div class="card scorecard-banner">
+        <div>
+          <h2>Shadow-Mode Ablation Scorecard</h2>
+          <p class="card-sub">Every engine benchmarked on the exact same locked held-out ground-truth split (<code>data/heldout_ids.json</code>) — zero data leakage.</p>
+        </div>
+        <div class="banner-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="refreshScorecardBtn">Re-Run Benchmark</button>
+          <button type="button" class="btn btn-danger btn-sm" id="demoResetBtn" title="Deletes only live rows (is_sample=false) and preserves all 600 seeded records">Reset Live Demo Data</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2>Ablation Comparison (Held-Out Split)</h2>
+            <span class="badge badge-teal" id="ablationHeldoutBadge">80 Held-Out</span>
+          </div>
+          <div id="ablationChartWrap" class="chart-box">
+            <canvas id="ablationChart"></canvas>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Threshold vs. Quality Curve (0.50 → 0.95)</h2>
+            <span class="badge badge-neutral">Live Sweep</span>
+          </div>
+          <div id="sweepChartWrap" class="chart-box">
+            <canvas id="sweepChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Detailed Benchmark Matrix</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Engine</th>
+                <th>Clusters (Pred / True)</th>
+                <th>Pairwise P</th>
+                <th>Pairwise R</th>
+                <th>Pairwise F1</th>
+                <th>B-Cubed F1</th>
+                <th>Purity</th>
+                <th>ARI</th>
+                <th>P0 Recall</th>
+              </tr>
+            </thead>
+            <tbody id="ablationTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Immutable Audit Trail</h2>
+          <span class="badge badge-neutral" id="auditCountBadge">0 entries</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Actor</th>
+                <th>Action</th>
+                <th>Cluster</th>
+                <th>Change</th>
+                <th>Reason / Proof</th>
+              </tr>
+            </thead>
+            <tbody id="auditLogsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" crossorigin=""></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
